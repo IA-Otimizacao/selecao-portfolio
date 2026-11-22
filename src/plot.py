@@ -59,7 +59,7 @@ GRAFICOS = [
         "eixo_y": "Total verdadeiro",
     },
     {
-        "titulo": "Capital - MV Sharpe",
+        "titulo": "Capital - Maximo Sharpe",
         "fontes": [
             {
                 "pasta": Path("./data/ensemble/16_capital_mv_sharpe"),
@@ -72,10 +72,10 @@ GRAFICOS = [
         ],
         "coluna_capital": "capital_total_mv_sharpe",
         "arquivo_saida": "capital_mv_sharpe.png",
-        "eixo_y": "Capital total MV Sharpe",
+        "eixo_y": "Capital total Maximo Sharpe",
     },
     {
-        "titulo": "Capital - MV minima variancia",
+        "titulo": "Capital - Minima variancia",
         "fontes": [
             {
                 "pasta": Path("./data/ensemble/17_capital_mv_min_variancia"),
@@ -88,7 +88,7 @@ GRAFICOS = [
         ],
         "coluna_capital": "capital_total_min_variancia",
         "arquivo_saida": "capital_mv_min_variancia.png",
-        "eixo_y": "Capital total MV minima variancia",
+        "eixo_y": "Capital total Minima variancia",
     },
 ]
 

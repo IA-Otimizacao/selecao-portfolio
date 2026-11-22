@@ -14,13 +14,13 @@ from src.plot import main as run_plot
 # ================= CONFIGURACAO DO PIPELINE =================
 # Use estas variaveis para rodar o fluxo completo ou testar apenas partes.
 RUN_PRE_PROCESS = False
-RUN_TRAIN = False
-RUN_ENSEMBLE = True
-RUN_PLOT = True
+RUN_TRAIN = True
+RUN_ENSEMBLE = False
+RUN_PLOT = False
 
 # None roda todos os ativos. Exemplo para testar apenas PETR4:
 # ATIVOS_TREINO = ["PETR4"]
-ATIVOS_TREINO = None
+ATIVOS_TREINO = ["EGIE3", "ITUB4"]
 
 
 def main():

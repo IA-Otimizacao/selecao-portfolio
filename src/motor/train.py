@@ -17,6 +17,7 @@ warnings.filterwarnings("ignore")
 
 targets = [1.01, 1.015, 1.02]
 janelas_tamanho = [60, 75, 90]
+DESLOCAMENTO_TESTE = 4
 
 parametros_rna = {
     'hidden_layer_sizes': [(10,), (10, 10), (20, 20)],
@@ -136,22 +137,22 @@ def salvar_progresso(file, registros_out, registros_in):
     registros_in.clear()
 
 
-def datas_esperadas(base_dados, janela):
+def datas_esperadas(base_dados, janela, deslocamento_teste=DESLOCAMENTO_TESTE):
     return set(
         pd.to_datetime(
-            base_dados['Exchange Date'].iloc[janela + 1:],
+            base_dados['Exchange Date'].iloc[janela + deslocamento_teste:],
             errors="coerce"
         ).dt.strftime("%Y-%m-%d")
     )
 
 
-def combinacao_completa(file, target, janela, base_dados):
+def combinacao_completa(file, target, janela, base_dados, deslocamento_teste=DESLOCAMENTO_TESTE):
     caminho_out = f"./data/train/outputs/target_previsto_{file}.csv"
 
     if not os.path.exists(caminho_out):
         return False
 
-    esperado = datas_esperadas(base_dados, janela)
+    esperado = datas_esperadas(base_dados, janela, deslocamento_teste=deslocamento_teste)
 
     if not esperado:
         return True
@@ -233,10 +234,18 @@ def main(ativos_especificos=None):
 
             for idx_janela, janela in enumerate(janelas_tamanho):
 
-                qtd_treinamentos = len(base_dados) - janela - 1
+                deslocamento_teste = DESLOCAMENTO_TESTE
+                qtd_treinamentos = len(base_dados) - janela - deslocamento_teste
 
-                if combinacao_completa(file, target, janela, base_dados):
+                if combinacao_completa(file, target, janela, base_dados, deslocamento_teste=deslocamento_teste):
                     print(f"✅ Já completo: {file} | target {target} | janela {janela}")
+                    continue
+
+                if qtd_treinamentos <= 0:
+                    print(
+                        f"⚠️ Sem observacoes suficientes: {file} | target {target} | "
+                        f"janela {janela} | gap {deslocamento_teste}"
+                    )
                     continue
 
                 print(f"▶ Treinando: {file} | target {target} | janela {janela} | {qtd_treinamentos} datas")
@@ -253,11 +262,12 @@ def main(ativos_especificos=None):
                     x_janela_atual = x_dados[i:i+janela]
                     y_janela_atual = y_dados[i:i+janela]
 
-                    x_teste = x_dados.iloc[i+janela:i+janela+1]
+                    idx_teste = i + janela + deslocamento_teste
+                    x_teste = x_dados.iloc[idx_teste:idx_teste+1]
 
                     data_inicio_janela = z_dados.at[i, 'Exchange Date']
                     data_final_janela = z_dados.at[i+janela-1, 'Exchange Date']
-                    data_atual = z_dados.at[i+janela+1, 'Exchange Date']
+                    data_atual = z_dados.at[idx_teste, 'Exchange Date']
 
                     if i == 0 or (i + 1) == qtd_treinamentos or (i + 1) % intervalo_log == 0:
                         percentual = ((i + 1) / qtd_treinamentos) * 100
@@ -268,9 +278,9 @@ def main(ativos_especificos=None):
 
                     ano_atual = data_atual.year
 
-                    resultado_real = z_dados.at[i+janela+1, 'resultado_real']
-                    target_real = z_dados.at[i+janela+1, 'target']
-                    y_real_atual = y_dados[i+janela+1]
+                    resultado_real = z_dados.at[idx_teste, 'resultado_real']
+                    target_real = z_dados.at[idx_teste, 'target']
+                    y_real_atual = y_dados[idx_teste]
 
                     # ================= FEATURE SELECTION =================
 

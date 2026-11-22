@@ -1,0 +1,1102 @@
+
+[executar] /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/01_treinar_rf75_original.py
+RF75 target 2% | gap=4 | 180 ativos | feature selection original
+[pular] ABEV3: previsão local completa já existe
+[pular] ACES4: previsão local completa já existe
+[pular] AEDU3: previsão local completa já existe
+[pular] AELP3: previsão local completa já existe
+[pular] AGEI3: previsão local completa já existe
+[pular] ALLL11: previsão local completa já existe
+[pular] ALOS3: previsão local completa já existe
+[pular] ALPA4: previsão local completa já existe
+[pular] AMBV4: previsão local completa já existe
+[pular] AMER3: previsão local completa já existe
+[pular] AMOB3: previsão local completa já existe
+[pular] ARCE3: previsão local completa já existe
+[pular] ARCZ6: previsão local completa já existe
+[pular] ASAI3: previsão local completa já existe
+[pular] ATMP3: previsão local completa já existe
+[pular] AURE3: previsão local completa já existe
+[pular] AZUL4: previsão local completa já existe
+  AZZA3: 353/353
+[ok] AZZA3: 353 previsões em 0.7 min
+  B3SA3: 500/4031
+  B3SA3: 1000/4031
+  B3SA3: 1500/4031
+  B3SA3: 2000/4031
+  B3SA3: 2500/4031
+  B3SA3: 3000/4031
+  B3SA3: 3500/4031
+  B3SA3: 4000/4031
+  B3SA3: 4031/4031
+[ok] B3SA3: 4031 previsões em 7.0 min
+  BBAS3: 500/4936
+  BBAS3: 1000/4936
+  BBAS3: 1500/4936
+  BBAS3: 2000/4936
+  BBAS3: 2500/4936
+  BBAS3: 3000/4936
+  BBAS3: 3500/4936
+  BBAS3: 4000/4936
+  BBAS3: 4500/4936
+  BBAS3: 4936/4936
+[ok] BBAS3: 4936 previsões em 7.2 min
+[ok] BBAS4: -79 previsões em 0.0 min
+  BBDC3: 500/2750
+  BBDC3: 1000/2750
+  BBDC3: 1500/2750
+  BBDC3: 2000/2750
+  BBDC3: 2500/2750
+  BBDC3: 2750/2750
+[ok] BBDC3: 2750 previsões em 3.8 min
+  BBDC4: 500/4936
+  BBDC4: 1000/4936
+  BBDC4: 1500/4936
+  BBDC4: 2000/4936
+  BBDC4: 2500/4936
+  BBDC4: 3000/4936
+  BBDC4: 3500/4936
+  BBDC4: 4000/4936
+  BBDC4: 4500/4936
+  BBDC4: 4936/4936
+[ok] BBDC4: 4936 previsões em 6.8 min
+  BBSE3: 500/2629
+  BBSE3: 1000/2629
+  BBSE3: 1500/2629
+  BBSE3: 2000/2629
+  BBSE3: 2500/2629
+  BBSE3: 2629/2629
+[ok] BBSE3: 2629 previsões em 4.3 min
+  BEEF3: 353/353
+[ok] BEEF3: 353 previsões em 0.5 min
+[ok] BELG4: -79 previsões em 0.0 min
+  BHIA3: 500/1301
+  BHIA3: 1000/1301
+  BHIA3: 1301/1301
+[ok] BHIA3: 1301 previsões em 1.7 min
+  BISA3: 500/948
+  BISA3: 948/948
+[ok] BISA3: 948 previsões em 1.4 min
+  BNCA3: 324/324
+[ok] BNCA3: 324 previsões em 0.4 min
+  BPAC11: 500/1310
+  BPAC11: 1000/1310
+  BPAC11: 1310/1310
+[ok] BPAC11: 1310 previsões em 1.8 min
+  BRAP4: 500/4936
+  BRAP4: 1000/4936
+  BRAP4: 1500/4936
+  BRAP4: 2000/4936
+  BRAP4: 2500/4936
+  BRAP4: 3000/4936
+  BRAP4: 3500/4936
+  BRAP4: 4000/4936
+  BRAP4: 4500/4936
+  BRAP4: 4936/4936
+[ok] BRAP4: 4936 previsões em 8.5 min
+  BRAV3: 353/353
+[ok] BRAV3: 353 previsões em 0.5 min
+  BRFS3: 500/4600
+  BRFS3: 1000/4600
+  BRFS3: 1500/4600
+  BRFS3: 2000/4600
+  BRFS3: 2500/4600
+  BRFS3: 3000/4600
+  BRFS3: 3500/4600
+  BRFS3: 4000/4600
+  BRFS3: 4500/4600
+  BRFS3: 4600/4600
+[ok] BRFS3: 4600 previsões em 7.9 min
+  BRKM5: 500/4936
+  BRKM5: 1000/4936
+  BRKM5: 1500/4936
+  BRKM5: 2000/4936
+  BRKM5: 2500/4936
+  BRKM5: 3000/4936
+  BRKM5: 3500/4936
+  BRKM5: 4000/4936
+  BRKM5: 4500/4936
+  BRKM5: 4936/4936
+[ok] BRKM5: 4936 previsões em 7.6 min
+  BRML3: 500/2839
+  BRML3: 1000/2839
+  BRML3: 1500/2839
+  BRML3: 2000/2839
+  BRML3: 2500/2839
+  BRML3: 2839/2839
+[ok] BRML3: 2839 previsões em 4.1 min
+  BRPR3: 440/440
+[ok] BRPR3: 440 previsões em 0.5 min
+  BRTP3: 500/1013
+  BRTP3: 1000/1013
+  BRTP3: 1013/1013
+[ok] BRTP3: 1013 previsões em 1.6 min
+  BRTP4: 500/1112
+  BRTP4: 1000/1112
+  BRTP4: 1112/1112
+[ok] BRTP4: 1112 previsões em 1.6 min
+  CASH3: 45/45
+[ok] CASH3: 45 previsões em 0.1 min
+  CESP5: 341/341
+[ok] CESP5: 341 previsões em 0.5 min
+  CESP6: 500/2500
+  CESP6: 1000/2500
+  CESP6: 1500/2500
+  CESP6: 2000/2500
+  CESP6: 2500/2500
+[ok] CESP6: 2500 previsões em 3.8 min
+  CGAS5: 500/1142
+  CGAS5: 1000/1142
+  CGAS5: 1142/1142
+[ok] CGAS5: 1142 previsões em 1.6 min
+  CIEL3: 500/3449
+  CIEL3: 1000/3449
+  CIEL3: 1500/3449
+  CIEL3: 2000/3449
+  CIEL3: 2500/3449
+  CIEL3: 3000/3449
+  CIEL3: 3449/3449
+[ok] CIEL3: 3449 previsões em 5.2 min
+  CLSC6: 500/1142
+  CLSC6: 1000/1142
+  CLSC6: 1142/1142
+[ok] CLSC6: 1142 previsões em 1.7 min
+  CMET4: 242/242
+[ok] CMET4: 242 previsões em 0.5 min
+  CMIG3: 500/507
+  CMIG3: 507/507
+[ok] CMIG3: 507 previsões em 0.6 min
+  CMIG4: 500/4936
+  CMIG4: 1000/4936
+  CMIG4: 1500/4936
+  CMIG4: 2000/4936
+  CMIG4: 2500/4936
+  CMIG4: 3000/4936
+  CMIG4: 3500/4936
+  CMIG4: 4000/4936
+  CMIG4: 4500/4936
+  CMIG4: 4936/4936
+[ok] CMIG4: 4936 previsões em 7.5 min
+  CMIN3: 353/353
+[ok] CMIN3: 353 previsões em 0.5 min
+  COGN3: 500/2750
+  COGN3: 1000/2750
+  COGN3: 1500/2750
+  COGN3: 2000/2750
+  COGN3: 2500/2750
+  COGN3: 2750/2750
+[ok] COGN3: 2750 previsões em 3.8 min
+  CPFE3: 500/3206
+  CPFE3: 1000/3206
+  CPFE3: 1500/3206
+  CPFE3: 2000/3206
+  CPFE3: 2500/3206
+  CPFE3: 3000/3206
+  CPFE3: 3206/3206
+[ok] CPFE3: 3206 previsões em 4.3 min
+  CPLE6: 500/4768
+  CPLE6: 1000/4768
+  CPLE6: 1500/4768
+  CPLE6: 2000/4768
+  CPLE6: 2500/4768
+  CPLE6: 3000/4768
+  CPLE6: 3500/4768
+  CPLE6: 4000/4768
+  CPLE6: 4500/4768
+  CPLE6: 4768/4768
+[ok] CPLE6: 4768 previsões em 8.1 min
+  CRFB3: 353/353
+[ok] CRFB3: 353 previsões em 0.5 min
+  CRTP5: 219/219
+[ok] CRTP5: 219 previsões em 0.3 min
+  CRUZ3: 500/2575
+  CRUZ3: 1000/2575
+  CRUZ3: 1500/2575
+  CRUZ3: 2000/2575
+  CRUZ3: 2500/2575
+  CRUZ3: 2575/2575
+[ok] CRUZ3: 2575 previsões em 4.5 min
+  CSAN3: 500/4336
+  CSAN3: 1000/4336
+  CSAN3: 1500/4336
+  CSAN3: 2000/4336
+  CSAN3: 2500/4336
+  CSAN3: 3000/4336
+  CSAN3: 3500/4336
+  CSAN3: 4000/4336
+  CSAN3: 4336/4336
+[ok] CSAN3: 4336 previsões em 6.6 min
+  CSNA3: 500/4936
+  CSNA3: 1000/4936
+  CSNA3: 1500/4936
+  CSNA3: 2000/4936
+  CSNA3: 2500/4936
+  CSNA3: 3000/4936
+  CSNA3: 3500/4936
+  CSNA3: 4000/4936
+  CSNA3: 4500/4936
+  CSNA3: 4936/4936
+[ok] CSNA3: 4936 previsões em 7.1 min
+  CSTB4: 123/123
+[ok] CSTB4: 123 previsões em 0.1 min
+  CTAX4: 175/175
+[ok] CTAX4: 175 previsões em 0.4 min
+  CTIP3: 500/1035
+  CTIP3: 1000/1035
+  CTIP3: 1035/1035
+[ok] CTIP3: 1035 previsões em 1.8 min
+  CVCB3: 500/1483
+  CVCB3: 1000/1483
+  CVCB3: 1483/1483
+[ok] CVCB3: 1483 previsões em 2.4 min
+  CYRE3: 500/4336
+  CYRE3: 1000/4336
+  CYRE3: 1500/4336
+  CYRE3: 2000/4336
+  CYRE3: 2500/4336
+  CYRE3: 3000/4336
+  CYRE3: 3500/4336
+  CYRE3: 4000/4336
+  CYRE3: 4336/4336
+[ok] CYRE3: 4336 previsões em 6.5 min
+  DASA3: 483/483
+[ok] DASA3: 483 previsões em 0.6 min
+  DURA4: 422/422
+[ok] DURA4: 422 previsões em 0.5 min
+  DXCO3: 500/1816
+  DXCO3: 1000/1816
+  DXCO3: 1500/1816
+  DXCO3: 1816/1816
+[ok] DXCO3: 1816 previsões em 2.7 min
+[ok] EBTP3: -79 previsões em 0.0 min
+  EBTP4: 368/368
+[ok] EBTP4: 368 previsões em 0.6 min
+  ECOR3: 500/2183
+  ECOR3: 1000/2183
+  ECOR3: 1500/2183
+  ECOR3: 2000/2183
+  ECOR3: 2183/2183
+[ok] ECOR3: 2183 previsões em 3.2 min
+  EGIE3: 500/2701
+  EGIE3: 1000/2701
+  EGIE3: 1500/2701
+  EGIE3: 2000/2701
+  EGIE3: 2500/2701
+  EGIE3: 2701/2701
+[ok] EGIE3: 2701 previsões em 3.5 min
+  ELET3: 500/4628
+  ELET3: 1000/4628
+  ELET3: 1500/4628
+  ELET3: 2000/4628
+  ELET3: 2500/4628
+  ELET3: 3000/4628
+  ELET3: 3500/4628
+  ELET3: 4000/4628
+  ELET3: 4500/4628
+  ELET3: 4628/4628
+[ok] ELET3: 4628 previsões em 7.4 min
+  ELET6: 500/4423
+  ELET6: 1000/4423
+  ELET6: 1500/4423
+  ELET6: 2000/4423
+  ELET6: 2500/4423
+  ELET6: 3000/4423
+  ELET6: 3500/4423
+  ELET6: 4000/4423
+  ELET6: 4423/4423
+[ok] ELET6: 4423 previsões em 6.1 min
+  ELPL4: 500/1948
+  ELPL4: 1000/1948
+  ELPL4: 1500/1948
+  ELPL4: 1948/1948
+[ok] ELPL4: 1948 previsões em 2.7 min
+  ELPL5: 341/341
+[ok] ELPL5: 341 previsões em 0.7 min
+  EMBR3: 500/4936
+  EMBR3: 1000/4936
+  EMBR3: 1500/4936
+  EMBR3: 2000/4936
+  EMBR3: 2500/4936
+  EMBR3: 3000/4936
+  EMBR3: 3500/4936
+  EMBR3: 4000/4936
+  EMBR3: 4500/4936
+  EMBR3: 4936/4936
+[ok] EMBR3: 4936 previsões em 6.7 min
+  EMBR4: 263/263
+[ok] EMBR4: 263 previsões em 0.4 min
+  ENBR3: 500/2304
+  ENBR3: 1000/2304
+  ENBR3: 1500/2304
+  ENBR3: 2000/2304
+  ENBR3: 2304/2304
+[ok] ENBR3: 2304 previsões em 3.3 min
+  ENEV3: 500/1228
+  ENEV3: 1000/1228
+  ENEV3: 1228/1228
+[ok] ENEV3: 1228 previsões em 1.6 min
+  ENGI11: 353/353
+[ok] ENGI11: 353 previsões em 0.4 min
+  EQTL3: 500/2268
+  EQTL3: 1000/2268
+  EQTL3: 1500/2268
+  EQTL3: 2000/2268
+  EQTL3: 2268/2268
+[ok] EQTL3: 2268 previsões em 3.6 min
+  EVEN3: 268/268
+[ok] EVEN3: 268 previsões em 0.3 min
+  EZTC3: 353/353
+[ok] EZTC3: 353 previsões em 0.5 min
+  FIBR3: 500/2226
+  FIBR3: 1000/2226
+  FIBR3: 1500/2226
+  FIBR3: 2000/2226
+  FIBR3: 2226/2226
+[ok] FIBR3: 2226 previsões em 3.0 min
+  FLRY3: 500/1723
+  FLRY3: 1000/1723
+  FLRY3: 1500/1723
+  FLRY3: 1723/1723
+[ok] FLRY3: 1723 previsões em 2.6 min
+  GFSA3: 500/1910
+  GFSA3: 1000/1910
+  GFSA3: 1500/1910
+  GFSA3: 1910/1910
+[ok] GFSA3: 1910 previsões em 3.3 min
+  GGBR4: 500/4936
+  GGBR4: 1000/4936
+  GGBR4: 1500/4936
+  GGBR4: 2000/4936
+  GGBR4: 2500/4936
+  GGBR4: 3000/4936
+  GGBR4: 3500/4936
+  GGBR4: 4000/4936
+  GGBR4: 4500/4936
+  GGBR4: 4936/4936
+[ok] GGBR4: 4936 previsões em 7.8 min
+  GNDI3: 500/864
+  GNDI3: 864/864
+[ok] GNDI3: 864 previsões em 0.8 min
+  GOAU4: 500/4770
+  GOAU4: 1000/4770
+  GOAU4: 1500/4770
+  GOAU4: 2000/4770
+  GOAU4: 2500/4770
+  GOAU4: 3000/4770
+  GOAU4: 3500/4770
+  GOAU4: 4000/4770
+  GOAU4: 4500/4770
+  GOAU4: 4770/4770
+[ok] GOAU4: 4770 previsões em 7.4 min
+  GOLL4: 500/3294
+  GOLL4: 1000/3294
+  GOLL4: 1500/3294
+  GOLL4: 2000/3294
+  GOLL4: 2500/3294
+  GOLL4: 3000/3294
+  GOLL4: 3294/3294
+[ok] GOLL4: 3294 previsões em 5.2 min
+  HAPV3: 353/353
+[ok] HAPV3: 353 previsões em 0.4 min
+  HGTX3: 500/1283
+  HGTX3: 1000/1283
+  HGTX3: 1283/1283
+[ok] HGTX3: 1283 previsões em 1.5 min
+  HYPE3: 500/3454
+  HYPE3: 1000/3454
+  HYPE3: 1500/3454
+  HYPE3: 2000/3454
+  HYPE3: 2500/3454
+  HYPE3: 3000/3454
+  HYPE3: 3454/3454
+[ok] HYPE3: 3454 previsões em 5.0 min
+  IGTA3: 500/1277
+  IGTA3: 1000/1277
+  IGTA3: 1277/1277
+[ok] IGTA3: 1277 previsões em 1.9 min
+  IGTI11: 353/353
+[ok] IGTI11: 353 previsões em 0.5 min
+  IRBR3: 500/1396
+  IRBR3: 1000/1396
+  IRBR3: 1396/1396
+[ok] IRBR3: 1396 previsões em 1.7 min
+  ISAE4: 500/2522
+  ISAE4: 1000/2522
+  ISAE4: 1500/2522
+  ISAE4: 2000/2522
+  ISAE4: 2500/2522
+  ISAE4: 2522/2522
+[ok] ISAE4: 2522 previsões em 3.7 min
+  ITSA4: 500/4936
+  ITSA4: 1000/4936
+  ITSA4: 1500/4936
+  ITSA4: 2000/4936
+  ITSA4: 2500/4936
+  ITSA4: 3000/4936
+  ITSA4: 3500/4936
+  ITSA4: 4000/4936
+  ITSA4: 4500/4936
+  ITSA4: 4936/4936
+[ok] ITSA4: 4936 previsões em 7.4 min
+  ITUB4: 500/4936
+  ITUB4: 1000/4936
+  ITUB4: 1500/4936
+  ITUB4: 2000/4936
+  ITUB4: 2500/4936
+  ITUB4: 3000/4936
+  ITUB4: 3500/4936
+  ITUB4: 4000/4936
+  ITUB4: 4500/4936
+  ITUB4: 4936/4936
+[ok] ITUB4: 4936 previsões em 7.9 min
+  JBSS3: 500/4031
+  JBSS3: 1000/4031
+  JBSS3: 1500/4031
+  JBSS3: 2000/4031
+  JBSS3: 2500/4031
+  JBSS3: 3000/4031
+  JBSS3: 3500/4031
+  JBSS3: 4000/4031
+  JBSS3: 4031/4031
+[ok] JBSS3: 4031 previsões em 6.3 min
+  JHSF3: 500/782
+  JHSF3: 782/782
+[ok] JHSF3: 782 previsões em 1.3 min
+  KLBN11: 500/2629
+  KLBN11: 1000/2629
+  KLBN11: 1500/2629
+  KLBN11: 2000/2629
+  KLBN11: 2500/2629
+  KLBN11: 2629/2629
+[ok] KLBN11: 2629 previsões em 4.2 min
+  KLBN4: 500/2214
+  KLBN4: 1000/2214
+  KLBN4: 1500/2214
+  KLBN4: 2000/2214
+  KLBN4: 2214/2214
+[ok] KLBN4: 2214 previsões em 3.5 min
+  LAME4: 500/3825
+  LAME4: 1000/3825
+  LAME4: 1500/3825
+  LAME4: 2000/3825
+  LAME4: 2500/3825
+  LAME4: 3000/3825
+  LAME4: 3500/3825
+  LAME4: 3825/3825
+[ok] LAME4: 3825 previsões em 5.4 min
+  LCAM3: 500/782
+  LCAM3: 782/782
+[ok] LCAM3: 782 previsões em 0.7 min
+  LIGT3: 500/2575
+  LIGT3: 1000/2575
+  LIGT3: 1500/2575
+  LIGT3: 2000/2575
+  LIGT3: 2500/2575
+  LIGT3: 2575/2575
+[ok] LIGT3: 2575 previsões em 4.1 min
+[ok] LOGG3: -8 previsões em 0.0 min
+  LREN3: 500/4336
+  LREN3: 1000/4336
+  LREN3: 1500/4336
+  LREN3: 2000/4336
+  LREN3: 2500/4336
+  LREN3: 3000/4336
+  LREN3: 3500/4336
+  LREN3: 4000/4336
+  LREN3: 4336/4336
+[ok] LREN3: 4336 previsões em 6.6 min
+  LWSA3: 353/353
+[ok] LWSA3: 353 previsões em 0.5 min
+  MGLU3: 500/1723
+  MGLU3: 1000/1723
+  MGLU3: 1500/1723
+  MGLU3: 1723/1723
+[ok] MGLU3: 1723 previsões em 2.8 min
+  MMXM3: 500/1228
+  MMXM3: 1000/1228
+  MMXM3: 1228/1228
+[ok] MMXM3: 1228 previsões em 1.8 min
+  MOTV3: 500/4600
+  MOTV3: 1000/4600
+  MOTV3: 1500/4600
+  MOTV3: 2000/4600
+  MOTV3: 2500/4600
+  MOTV3: 3000/4600
+  MOTV3: 3500/4600
+  MOTV3: 4000/4600
+  MOTV3: 4500/4600
+  MOTV3: 4600/4600
+[ok] MOTV3: 4600 previsões em 7.3 min
+  MRFG3: 500/3502
+  MRFG3: 1000/3502
+  MRFG3: 1500/3502
+  MRFG3: 2000/3502
+  MRFG3: 2500/3502
+  MRFG3: 3000/3502
+  MRFG3: 3500/3502
+  MRFG3: 3502/3502
+[ok] MRFG3: 3502 previsões em 5.3 min
+  MRVE3: 500/3701
+  MRVE3: 1000/3701
+  MRVE3: 1500/3701
+  MRVE3: 2000/3701
+  MRVE3: 2500/3701
+  MRVE3: 3000/3701
+  MRVE3: 3500/3701
+  MRVE3: 3701/3701
+[ok] MRVE3: 3701 previsões em 5.5 min
+  MULT3: 500/2461
+  MULT3: 1000/2461
+  MULT3: 1500/2461
+  MULT3: 2000/2461
+  MULT3: 2461/2461
+[ok] MULT3: 2461 previsões em 3.9 min
+  NETC4: 500/1341
+  NETC4: 1000/1341
+  NETC4: 1341/1341
+[ok] NETC4: 1341 previsões em 2.0 min
+  NTCO3: 500/4502
+  NTCO3: 1000/4502
+  NTCO3: 1500/4502
+  NTCO3: 2000/4502
+  NTCO3: 2500/4502
+  NTCO3: 3000/4502
+  NTCO3: 3500/4502
+  NTCO3: 4000/4502
+  NTCO3: 4500/4502
+  NTCO3: 4502/4502
+[ok] NTCO3: 4502 previsões em 7.1 min
+  OGXP3: 500/858
+  OGXP3: 858/858
+[ok] OGXP3: 858 previsões em 1.0 min
+  OIBR3: 500/771
+  OIBR3: 771/771
+[ok] OIBR3: 771 previsões em 1.0 min
+  OIBR4: 500/773
+  OIBR4: 773/773
+[ok] OIBR4: 773 previsões em 1.4 min
+  PCAR3: 353/353
+[ok] PCAR3: 353 previsões em 0.4 min
+  PCAR4: 500/4054
+  PCAR4: 1000/4054
+  PCAR4: 1500/4054
+  PCAR4: 2000/4054
+  PCAR4: 2500/4054
+  PCAR4: 3000/4054
+  PCAR4: 3500/4054
+  PCAR4: 4000/4054
+  PCAR4: 4054/4054
+[ok] PCAR4: 4054 previsões em 5.8 min
+  PDGR3: 500/1340
+  PDGR3: 1000/1340
+  PDGR3: 1340/1340
+[ok] PDGR3: 1340 previsões em 2.1 min
+  PETR3: 500/4936
+  PETR3: 1000/4936
+  PETR3: 1500/4936
+  PETR3: 2000/4936
+  PETR3: 2500/4936
+  PETR3: 3000/4936
+  PETR3: 3500/4936
+  PETR3: 4000/4936
+  PETR3: 4500/4936
+  PETR3: 4936/4936
+[ok] PETR3: 4936 previsões em 7.7 min
+  PETR4: 500/4936
+  PETR4: 1000/4936
+  PETR4: 1500/4936
+  PETR4: 2000/4936
+  PETR4: 2500/4936
+  PETR4: 3000/4936
+  PETR4: 3500/4936
+  PETR4: 4000/4936
+  PETR4: 4500/4936
+  PETR4: 4936/4936
+[ok] PETR4: 4936 previsões em 7.6 min
+  PETZ3: 353/353
+[ok] PETZ3: 353 previsões em 0.5 min
+  POMO4: 100/100
+[ok] POMO4: 100 previsões em 0.1 min
+  PRIO3: 353/353
+[ok] PRIO3: 353 previsões em 0.7 min
+  PRML3: 500/979
+  PRML3: 979/979
+[ok] PRML3: 979 previsões em 1.3 min
+  PRTX3: 21/21
+[ok] PRTX3: 21 previsões em 0.0 min
+  PTIP4: 500/662
+  PTIP4: 662/662
+[ok] PTIP4: 662 previsões em 1.2 min
+  QUAL3: 500/2183
+  QUAL3: 1000/2183
+  QUAL3: 1500/2183
+  QUAL3: 2000/2183
+  QUAL3: 2183/2183
+[ok] QUAL3: 2183 previsões em 3.9 min
+  RADL3: 500/2268
+  RADL3: 1000/2268
+  RADL3: 1500/2268
+  RADL3: 2000/2268
+  RADL3: 2268/2268
+[ok] RADL3: 2268 previsões em 2.9 min
+  RAIL3: 500/3500
+  RAIL3: 1000/3500
+  RAIL3: 1500/3500
+  RAIL3: 2000/3500
+  RAIL3: 2500/3500
+  RAIL3: 3000/3500
+  RAIL3: 3500/3500
+[ok] RAIL3: 3500 previsões em 4.6 min
+  RAIZ4: 353/353
+[ok] RAIZ4: 353 previsões em 0.5 min
+  RDCD3: 500/923
+  RDCD3: 923/923
+[ok] RDCD3: 923 previsões em 1.4 min
+  RDOR3: 353/353
+[ok] RDOR3: 353 previsões em 0.5 min
+  RECV3: 215/215
+[ok] RECV3: 215 previsões em 0.3 min
+  RENT3: 500/3205
+  RENT3: 1000/3205
+  RENT3: 1500/3205
+  RENT3: 2000/3205
+  RENT3: 2500/3205
+  RENT3: 3000/3205
+  RENT3: 3205/3205
+[ok] RENT3: 3205 previsões em 5.3 min
+  RSID3: 500/1477
+  RSID3: 1000/1477
+  RSID3: 1477/1477
+[ok] RSID3: 1477 previsões em 2.3 min
+  SANB11: 500/3502
+  SANB11: 1000/3502
+  SANB11: 1500/3502
+  SANB11: 2000/3502
+  SANB11: 2500/3502
+  SANB11: 3000/3502
+  SANB11: 3500/3502
+  SANB11: 3502/3502
+[ok] SANB11: 3502 previsões em 4.8 min
+  SAPR11: 147/147
+[ok] SAPR11: 147 previsões em 0.3 min
+  SBSP3: 500/4936
+  SBSP3: 1000/4936
+  SBSP3: 1500/4936
+  SBSP3: 2000/4936
+  SBSP3: 2500/4936
+  SBSP3: 3000/4936
+  SBSP3: 3500/4936
+  SBSP3: 4000/4936
+  SBSP3: 4500/4936
+  SBSP3: 4936/4936
+[ok] SBSP3: 4936 previsões em 8.8 min
+  SDIA4: 500/909
+  SDIA4: 909/909
+[ok] SDIA4: 909 previsões em 1.2 min
+  SLCE3: 353/353
+[ok] SLCE3: 353 previsões em 0.7 min
+  SMLE3: 420/420
+[ok] SMLE3: 420 previsões em 0.6 min
+  SMLS3: 500/1309
+  SMLS3: 1000/1309
+  SMLS3: 1309/1309
+[ok] SMLS3: 1309 previsões em 1.4 min
+  SMTO3: 353/353
+[ok] SMTO3: 353 previsões em 0.4 min
+  SOMA3: 171/171
+[ok] SOMA3: 171 previsões em 0.2 min
+  SUBA3: 17/17
+[ok] SUBA3: 17 previsões em 0.0 min
+  SUZB3: 500/1754
+  SUZB3: 1000/1754
+  SUZB3: 1500/1754
+  SUZB3: 1754/1754
+[ok] SUZB3: 1754 previsões em 2.8 min
+  SUZB5: 500/1189
+  SUZB5: 1000/1189
+  SUZB5: 1189/1189
+[ok] SUZB5: 1189 previsões em 1.5 min
+  SYNE3: 164/164
+[ok] SYNE3: 164 previsões em 0.2 min
+  TAEE11: 500/1755
+  TAEE11: 1000/1755
+  TAEE11: 1500/1755
+  TAEE11: 1755/1755
+[ok] TAEE11: 1755 previsões em 2.9 min
+  TAMM4: 500/1372
+  TAMM4: 1000/1372
+  TAMM4: 1372/1372
+[ok] TAMM4: 1372 previsões em 2.4 min
+  TCOC4: 219/219
+[ok] TCOC4: 219 previsões em 0.2 min
+  TCSL4: 500/1534
+  TCSL4: 1000/1534
+  TCSL4: 1500/1534
+  TCSL4: 1534/1534
+[ok] TCSL4: 1534 previsões em 2.0 min
+  TESA3: 500/899
+  TESA3: 899/899
+[ok] TESA3: 899 previsões em 1.3 min
+  TIMS3: 500/4936
+  TIMS3: 1000/4936
+  TIMS3: 1500/4936
+  TIMS3: 2000/4936
+  TIMS3: 2500/4936
+  TIMS3: 3000/4936
+  TIMS3: 3500/4936
+  TIMS3: 4000/4936
+  TIMS3: 4500/4936
+  TIMS3: 4936/4936
+[ok] TIMS3: 4936 previsões em 7.8 min
+  TLCP4: 219/219
+[ok] TLCP4: 219 previsões em 0.3 min
+  TMAR5: 500/1704
+  TMAR5: 1000/1704
+  TMAR5: 1500/1704
+  TMAR5: 1704/1704
+[ok] TMAR5: 1704 previsões em 3.0 min
+  TMCP4: 500/812
+  TMCP4: 812/812
+[ok] TMCP4: 812 previsões em 1.3 min
+[ok] TNEP4: -53 previsões em 0.0 min
+  TNLP3: 500/1704
+  TNLP3: 1000/1704
+  TNLP3: 1500/1704
+  TNLP3: 1704/1704
+[ok] TNLP3: 1704 previsões em 2.8 min
+  TNLP4: 500/1704
+  TNLP4: 1000/1704
+  TNLP4: 1500/1704
+  TNLP4: 1704/1704
+[ok] TNLP4: 1704 previsões em 2.4 min
+  TOTS3: 353/353
+[ok] TOTS3: 353 previsões em 0.4 min
+  UBBR11: 500/790
+  UBBR11: 790/790
+[ok] UBBR11: 790 previsões em 1.0 min
+  UGPA3: 500/3297
+  UGPA3: 1000/3297
+  UGPA3: 1500/3297
+  UGPA3: 2000/3297
+  UGPA3: 2500/3297
+  UGPA3: 3000/3297
+  UGPA3: 3297/3297
+[ok] UGPA3: 3297 previsões em 5.0 min
+  UGPA4: 500/789
+  UGPA4: 789/789
+[ok] UGPA4: 789 previsões em 1.2 min
+  USIM3: 500/1309
+  USIM3: 1000/1309
+  USIM3: 1309/1309
+[ok] USIM3: 1309 previsões em 2.1 min
+  USIM5: 500/4936
+  USIM5: 1000/4936
+  USIM5: 1500/4936
+  USIM5: 2000/4936
+  USIM5: 2500/4936
+  USIM5: 3000/4936
+  USIM5: 3500/4936
+  USIM5: 4000/4936
+  USIM5: 4500/4936
+  USIM5: 4936/4936
+[ok] USIM5: 4936 previsões em 7.7 min
+  VALE3: 500/4936
+  VALE3: 1000/4936
+  VALE3: 1500/4936
+  VALE3: 2000/4936
+  VALE3: 2500/4936
+  VALE3: 3000/4936
+  VALE3: 3500/4936
+  VALE3: 4000/4936
+  VALE3: 4500/4936
+  VALE3: 4936/4936
+[ok] VALE3: 4936 previsões em 7.2 min
+  VALE5: 500/3088
+  VALE5: 1000/3088
+  VALE5: 1500/3088
+  VALE5: 2000/3088
+  VALE5: 2500/3088
+  VALE5: 3000/3088
+  VALE5: 3088/3088
+[ok] VALE5: 3088 previsões em 4.2 min
+  VAMO3: 215/215
+[ok] VAMO3: 215 previsões em 0.2 min
+  VBBR3: 500/1396
+  VBBR3: 1000/1396
+  VBBR3: 1396/1396
+[ok] VBBR3: 1396 previsões em 2.7 min
+  VCPA4: 500/1047
+  VCPA4: 1000/1047
+  VCPA4: 1047/1047
+[ok] VCPA4: 1047 previsões em 1.6 min
+  VIVA3: 89/89
+[ok] VIVA3: 89 previsões em 0.1 min
+  VIVO4: 500/1495
+  VIVO4: 1000/1495
+  VIVO4: 1495/1495
+[ok] VIVO4: 1495 previsões em 2.0 min
+  VIVT3: 353/353
+[ok] VIVT3: 353 previsões em 0.5 min
+  VIVT4: 500/4490
+  VIVT4: 1000/4490
+  VIVT4: 1500/4490
+  VIVT4: 2000/4490
+  VIVT4: 2500/4490
+  VIVT4: 3000/4490
+  VIVT4: 3500/4490
+  VIVT4: 4000/4490
+  VIVT4: 4490/4490
+[ok] VIVT4: 4490 previsões em 6.2 min
+  VVAR11: 147/147
+[ok] VVAR11: 147 previsões em 0.2 min
+  WEGE3: 500/2217
+  WEGE3: 1000/2217
+  WEGE3: 1500/2217
+  WEGE3: 2000/2217
+  WEGE3: 2217/2217
+[ok] WEGE3: 2217 previsões em 3.8 min
+  YDUQ3: 500/2629
+  YDUQ3: 1000/2629
+  YDUQ3: 1500/2629
+  YDUQ3: 2000/2629
+  YDUQ3: 2500/2629
+  YDUQ3: 2629/2629
+[ok] YDUQ3: 2629 previsões em 4.6 min
+
+[executar] /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/02_preparar_operacoes.py
+  operações: 1/180 - ABEV3.csv.gz
+  operações: 2/180 - ACES4.csv.gz
+  operações: 3/180 - AEDU3.csv.gz
+  [ignorar] AELP3: sem histórico suficiente para previsões
+  operações: 4/180 - AELP3.csv.gz
+  [ignorar] AGEI3: sem histórico suficiente para previsões
+  operações: 5/180 - AGEI3.csv.gz
+  operações: 6/180 - ALLL11.csv.gz
+  operações: 7/180 - ALOS3.csv.gz
+  operações: 8/180 - ALPA4.csv.gz
+  operações: 9/180 - AMBV4.csv.gz
+  operações: 10/180 - AMER3.csv.gz
+  [ignorar] AMOB3: sem histórico suficiente para previsões
+  operações: 11/180 - AMOB3.csv.gz
+  operações: 12/180 - ARCE3.csv.gz
+  operações: 13/180 - ARCZ6.csv.gz
+  operações: 14/180 - ASAI3.csv.gz
+  operações: 15/180 - ATMP3.csv.gz
+  [ignorar] AURE3: sem histórico suficiente para previsões
+  operações: 16/180 - AURE3.csv.gz
+  operações: 17/180 - AZUL4.csv.gz
+  operações: 18/180 - AZZA3.csv.gz
+  operações: 19/180 - B3SA3.csv.gz
+  operações: 20/180 - BBAS3.csv.gz
+  [ignorar] BBAS4: sem histórico suficiente para previsões
+  operações: 21/180 - BBAS4.csv.gz
+  operações: 22/180 - BBDC3.csv.gz
+  operações: 23/180 - BBDC4.csv.gz
+  operações: 24/180 - BBSE3.csv.gz
+  operações: 25/180 - BEEF3.csv.gz
+  [ignorar] BELG4: sem histórico suficiente para previsões
+  operações: 26/180 - BELG4.csv.gz
+  operações: 27/180 - BHIA3.csv.gz
+  operações: 28/180 - BISA3.csv.gz
+  operações: 29/180 - BNCA3.csv.gz
+  operações: 30/180 - BPAC11.csv.gz
+  operações: 31/180 - BRAP4.csv.gz
+  operações: 32/180 - BRAV3.csv.gz
+  operações: 33/180 - BRFS3.csv.gz
+  operações: 34/180 - BRKM5.csv.gz
+  operações: 35/180 - BRML3.csv.gz
+  operações: 36/180 - BRPR3.csv.gz
+  operações: 37/180 - BRTP3.csv.gz
+  operações: 38/180 - BRTP4.csv.gz
+  operações: 39/180 - CASH3.csv.gz
+  operações: 40/180 - CESP5.csv.gz
+  operações: 41/180 - CESP6.csv.gz
+  operações: 42/180 - CGAS5.csv.gz
+  operações: 43/180 - CIEL3.csv.gz
+  operações: 44/180 - CLSC6.csv.gz
+  operações: 45/180 - CMET4.csv.gz
+  operações: 46/180 - CMIG3.csv.gz
+  operações: 47/180 - CMIG4.csv.gz
+  operações: 48/180 - CMIN3.csv.gz
+  operações: 49/180 - COGN3.csv.gz
+  operações: 50/180 - CPFE3.csv.gz
+  operações: 51/180 - CPLE6.csv.gz
+  operações: 52/180 - CRFB3.csv.gz
+  operações: 53/180 - CRTP5.csv.gz
+  operações: 54/180 - CRUZ3.csv.gz
+  operações: 55/180 - CSAN3.csv.gz
+  operações: 56/180 - CSNA3.csv.gz
+  operações: 57/180 - CSTB4.csv.gz
+  operações: 58/180 - CTAX4.csv.gz
+  operações: 59/180 - CTIP3.csv.gz
+  operações: 60/180 - CVCB3.csv.gz
+  operações: 61/180 - CYRE3.csv.gz
+  operações: 62/180 - DASA3.csv.gz
+  operações: 63/180 - DURA4.csv.gz
+  operações: 64/180 - DXCO3.csv.gz
+  [ignorar] EBTP3: sem histórico suficiente para previsões
+  operações: 65/180 - EBTP3.csv.gz
+  operações: 66/180 - EBTP4.csv.gz
+  operações: 67/180 - ECOR3.csv.gz
+  operações: 68/180 - EGIE3.csv.gz
+  operações: 69/180 - ELET3.csv.gz
+  operações: 70/180 - ELET6.csv.gz
+  operações: 71/180 - ELPL4.csv.gz
+  operações: 72/180 - ELPL5.csv.gz
+  operações: 73/180 - EMBR3.csv.gz
+  operações: 74/180 - EMBR4.csv.gz
+  operações: 75/180 - ENBR3.csv.gz
+  operações: 76/180 - ENEV3.csv.gz
+  operações: 77/180 - ENGI11.csv.gz
+  operações: 78/180 - EQTL3.csv.gz
+  operações: 79/180 - EVEN3.csv.gz
+  operações: 80/180 - EZTC3.csv.gz
+  operações: 81/180 - FIBR3.csv.gz
+  operações: 82/180 - FLRY3.csv.gz
+  operações: 83/180 - GFSA3.csv.gz
+  operações: 84/180 - GGBR4.csv.gz
+  operações: 85/180 - GNDI3.csv.gz
+  operações: 86/180 - GOAU4.csv.gz
+  operações: 87/180 - GOLL4.csv.gz
+  operações: 88/180 - HAPV3.csv.gz
+  operações: 89/180 - HGTX3.csv.gz
+  operações: 90/180 - HYPE3.csv.gz
+  operações: 91/180 - IGTA3.csv.gz
+  operações: 92/180 - IGTI11.csv.gz
+  operações: 93/180 - IRBR3.csv.gz
+  operações: 94/180 - ISAE4.csv.gz
+  operações: 95/180 - ITSA4.csv.gz
+  operações: 96/180 - ITUB4.csv.gz
+  operações: 97/180 - JBSS3.csv.gz
+  operações: 98/180 - JHSF3.csv.gz
+  operações: 99/180 - KLBN11.csv.gz
+  operações: 100/180 - KLBN4.csv.gz
+  operações: 101/180 - LAME4.csv.gz
+  operações: 102/180 - LCAM3.csv.gz
+  operações: 103/180 - LIGT3.csv.gz
+  [ignorar] LOGG3: sem histórico suficiente para previsões
+  operações: 104/180 - LOGG3.csv.gz
+  operações: 105/180 - LREN3.csv.gz
+  operações: 106/180 - LWSA3.csv.gz
+  operações: 107/180 - MGLU3.csv.gz
+  operações: 108/180 - MMXM3.csv.gz
+  operações: 109/180 - MOTV3.csv.gz
+  operações: 110/180 - MRFG3.csv.gz
+  operações: 111/180 - MRVE3.csv.gz
+  operações: 112/180 - MULT3.csv.gz
+  operações: 113/180 - NETC4.csv.gz
+  operações: 114/180 - NTCO3.csv.gz
+  operações: 115/180 - OGXP3.csv.gz
+  operações: 116/180 - OIBR3.csv.gz
+  operações: 117/180 - OIBR4.csv.gz
+  operações: 118/180 - PCAR3.csv.gz
+  operações: 119/180 - PCAR4.csv.gz
+  operações: 120/180 - PDGR3.csv.gz
+  operações: 121/180 - PETR3.csv.gz
+  operações: 122/180 - PETR4.csv.gz
+  operações: 123/180 - PETZ3.csv.gz
+  operações: 124/180 - POMO4.csv.gz
+  operações: 125/180 - PRIO3.csv.gz
+  operações: 126/180 - PRML3.csv.gz
+  operações: 127/180 - PRTX3.csv.gz
+  operações: 128/180 - PTIP4.csv.gz
+  operações: 129/180 - QUAL3.csv.gz
+  operações: 130/180 - RADL3.csv.gz
+  operações: 131/180 - RAIL3.csv.gz
+  operações: 132/180 - RAIZ4.csv.gz
+  operações: 133/180 - RDCD3.csv.gz
+  operações: 134/180 - RDOR3.csv.gz
+  operações: 135/180 - RECV3.csv.gz
+  operações: 136/180 - RENT3.csv.gz
+  operações: 137/180 - RSID3.csv.gz
+  operações: 138/180 - SANB11.csv.gz
+  operações: 139/180 - SAPR11.csv.gz
+  operações: 140/180 - SBSP3.csv.gz
+  operações: 141/180 - SDIA4.csv.gz
+  operações: 142/180 - SLCE3.csv.gz
+  operações: 143/180 - SMLE3.csv.gz
+  operações: 144/180 - SMLS3.csv.gz
+  operações: 145/180 - SMTO3.csv.gz
+  operações: 146/180 - SOMA3.csv.gz
+  operações: 147/180 - SUBA3.csv.gz
+  operações: 148/180 - SUZB3.csv.gz
+  operações: 149/180 - SUZB5.csv.gz
+  operações: 150/180 - SYNE3.csv.gz
+  operações: 151/180 - TAEE11.csv.gz
+  operações: 152/180 - TAMM4.csv.gz
+  operações: 153/180 - TCOC4.csv.gz
+  operações: 154/180 - TCSL4.csv.gz
+  operações: 155/180 - TESA3.csv.gz
+  operações: 156/180 - TIMS3.csv.gz
+  operações: 157/180 - TLCP4.csv.gz
+  operações: 158/180 - TMAR5.csv.gz
+  operações: 159/180 - TMCP4.csv.gz
+  [ignorar] TNEP4: sem histórico suficiente para previsões
+  operações: 160/180 - TNEP4.csv.gz
+  operações: 161/180 - TNLP3.csv.gz
+  operações: 162/180 - TNLP4.csv.gz
+  operações: 163/180 - TOTS3.csv.gz
+  operações: 164/180 - UBBR11.csv.gz
+  operações: 165/180 - UGPA3.csv.gz
+  operações: 166/180 - UGPA4.csv.gz
+  operações: 167/180 - USIM3.csv.gz
+  operações: 168/180 - USIM5.csv.gz
+  operações: 169/180 - VALE3.csv.gz
+  operações: 170/180 - VALE5.csv.gz
+  operações: 171/180 - VAMO3.csv.gz
+  operações: 172/180 - VBBR3.csv.gz
+  operações: 173/180 - VCPA4.csv.gz
+  operações: 174/180 - VIVA3.csv.gz
+  operações: 175/180 - VIVO4.csv.gz
+  operações: 176/180 - VIVT3.csv.gz
+  operações: 177/180 - VIVT4.csv.gz
+  operações: 178/180 - VVAR11.csv.gz
+  operações: 179/180 - WEGE3.csv.gz
+  operações: 180/180 - YDUQ3.csv.gz
+[ok] /Users/ercibrito/Documents/selecao-portfolio/data/estudos/rf75_target2_gap4_original/resultados/02_operacoes/rf75_target_1_02_sinais_operacoes.csv.gz (319040 linhas)
+
+[executar] /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/03_markowitz_min_variancia.py
+  Markowitz: 250/4936 - 2006-05-19 - min_variancia
+  Markowitz: 500/4936 - 2007-05-24 - min_variancia
+  Markowitz: 750/4936 - 2008-06-03 - min_variancia
+  Markowitz: 1000/4936 - 2009-06-03 - min_variancia
+  Markowitz: 1250/4936 - 2010-06-10 - min_variancia
+  Markowitz: 1500/4936 - 2011-06-13 - min_variancia
+  Markowitz: 1750/4936 - 2012-06-13 - min_variancia
+  Markowitz: 2000/4936 - 2013-06-20 - min_variancia
+  Markowitz: 2250/4936 - 2014-06-25 - min_variancia
+  Markowitz: 2500/4936 - 2015-06-26 - min_variancia
+  Markowitz: 2750/4936 - 2016-07-01 - min_variancia
+  Markowitz: 3000/4936 - 2017-07-04 - min_variancia
+  Markowitz: 3250/4936 - 2018-07-10 - min_variancia
+  Markowitz: 3500/4936 - 2019-07-17 - min_variancia
+  Markowitz: 3750/4936 - 2020-07-17 - min_variancia
+  Markowitz: 4000/4936 - 2021-07-22 - min_variancia
+  Markowitz: 4250/4936 - 2022-07-22 - min_variancia
+  Markowitz: 4500/4936 - 2023-07-24 - min_variancia
+  Markowitz: 4750/4936 - 2024-07-24 - min_variancia
+  Markowitz: 4936/4936 - 2025-04-24 - min_variancia
+[ok] /Users/ercibrito/Documents/selecao-portfolio/data/estudos/rf75_target2_gap4_original/resultados/03_markowitz/rf75_target_1_02_pesos_min_variancia.csv.gz (38503 linhas)
+
+[executar] /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/04_simular_capital.py
+  capital: 500/4936 - 2007-05-24 - 141.18
+  capital: 1000/4936 - 2009-06-03 - 217.18
+  capital: 1500/4936 - 2011-06-13 - 274.85
+  capital: 2000/4936 - 2013-06-20 - 343.36
+  capital: 2500/4936 - 2015-06-26 - 441.43
+  capital: 3000/4936 - 2017-07-04 - 487.93
+  capital: 3500/4936 - 2019-07-17 - 564.52
+  capital: 4000/4936 - 2021-07-22 - 761.33
+  capital: 4500/4936 - 2023-07-24 - 742.58
+  capital: 4936/4936 - 2025-04-24 - 797.26
+[ok] /Users/ercibrito/Documents/selecao-portfolio/data/estudos/rf75_target2_gap4_original/resultados/04_capital/rf75_target_1_02_capital_corrigido.csv
+
+[executar] /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/05_comparar_capitais.py
+                         cenario data_inicial data_final  capital_inicial  capital_final  retorno_acumulado_pct  drawdown_maximo_pct  volatilidade_diaria_pct           origem_previsoes
+   legado_deslocamento_incorreto   2005-06-07 2025-04-16            100.0    9736.209104            9636.209104           -19.921130                 0.701359 resultado legado existente
+             corrigido_embargo_4   2005-05-19 2025-04-24            100.0     797.257894             697.257894           -23.423331                 0.733102    retreino local completo
+   legado_periodo_comum_base_100   2005-06-07 2025-04-16            100.0    9736.209104            9636.209104           -19.921130                 0.701359 resultado legado existente
+corrigido_periodo_comum_base_100   2005-06-07 2025-04-16            100.0     758.495744             658.495744           -23.423331                 0.733176    retreino local completo
+[ok] /Users/ercibrito/Documents/selecao-portfolio/data/estudos/rf75_target2_gap4_original/resultados/05_relatorios/comparacao_capital_legado_vs_corrigido.csv
+
+[concluído] resultados em /Users/ercibrito/Documents/selecao-portfolio/data/estudos/rf75_target2_gap4_original
