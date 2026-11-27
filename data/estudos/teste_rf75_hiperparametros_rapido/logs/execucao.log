@@ -1,0 +1,170 @@
+
+$ /opt/anaconda3/bin/python -u /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/teste_rf75_hiperparametros_rapido/treinar.py --fase tudo --n-jobs 1 --raiz /Users/ercibrito/Documents/selecao-portfolio/data/estudos/teste_rf75_hiperparametros_rapido --ativos B3SA3 BBDC4 BRKM5 CPLE6 CSAN3 CSNA3 CYRE3 EMBR3 JBSS3 LREN3
+[B3SA3] validacao mensal: 0/300
+  B3SA3: 50/300
+  B3SA3: 100/300
+  B3SA3: 150/300
+  B3SA3: 200/300
+  B3SA3: 250/300
+  B3SA3: 300/300
+[B3SA3] validacao completa em 0.3 min
+[BBDC4] validacao mensal: 0/300
+  BBDC4: 50/300
+  BBDC4: 100/300
+  BBDC4: 150/300
+  BBDC4: 200/300
+  BBDC4: 250/300
+  BBDC4: 300/300
+[BBDC4] validacao completa em 0.3 min
+[BRKM5] validacao mensal: 0/300
+  BRKM5: 50/300
+  BRKM5: 100/300
+  BRKM5: 150/300
+  BRKM5: 200/300
+  BRKM5: 250/300
+  BRKM5: 300/300
+[BRKM5] validacao completa em 0.3 min
+[CPLE6] validacao mensal: 0/260
+  CPLE6: 50/260
+  CPLE6: 100/260
+  CPLE6: 150/260
+  CPLE6: 200/260
+  CPLE6: 250/260
+[CPLE6] validacao completa em 0.2 min
+[CSAN3] validacao mensal: 0/300
+  CSAN3: 50/300
+  CSAN3: 100/300
+  CSAN3: 150/300
+  CSAN3: 200/300
+  CSAN3: 250/300
+  CSAN3: 300/300
+[CSAN3] validacao completa em 0.3 min
+[CSNA3] validacao mensal: 0/300
+  CSNA3: 50/300
+  CSNA3: 100/300
+  CSNA3: 150/300
+  CSNA3: 200/300
+  CSNA3: 250/300
+  CSNA3: 300/300
+[CSNA3] validacao completa em 0.3 min
+[CYRE3] validacao mensal: 0/300
+  CYRE3: 50/300
+  CYRE3: 100/300
+  CYRE3: 150/300
+  CYRE3: 200/300
+  CYRE3: 250/300
+  CYRE3: 300/300
+[CYRE3] validacao completa em 0.3 min
+[EMBR3] validacao mensal: 0/300
+  EMBR3: 50/300
+  EMBR3: 100/300
+  EMBR3: 150/300
+  EMBR3: 200/300
+  EMBR3: 250/300
+  EMBR3: 300/300
+[EMBR3] validacao completa em 0.3 min
+[JBSS3] validacao mensal: 0/300
+  JBSS3: 50/300
+  JBSS3: 100/300
+  JBSS3: 150/300
+  JBSS3: 200/300
+  JBSS3: 250/300
+  JBSS3: 300/300
+[JBSS3] validacao completa em 0.3 min
+[LREN3] validacao mensal: 0/300
+  LREN3: 50/300
+  LREN3: 100/300
+  LREN3: 150/300
+  LREN3: 200/300
+  LREN3: 250/300
+  LREN3: 300/300
+[LREN3] validacao completa em 0.3 min
+[escolha global congelada] moderada_d5_folha3_sqrt | score liquido=0.002196
+[B3SA3] holdout: 0/1318
+  B3SA3: 250/1318 | 2021-01-04
+  B3SA3: 500/1318 | 2022-01-06
+  B3SA3: 750/1318 | 2023-01-05
+  B3SA3: 1000/1318 | 2024-01-09
+  B3SA3: 1250/1318 | 2025-01-08
+[B3SA3] holdout completo em 1.1 min
+[BBDC4] holdout: 0/1318
+  BBDC4: 250/1318 | 2021-01-04
+  BBDC4: 500/1318 | 2022-01-06
+  BBDC4: 750/1318 | 2023-01-05
+  BBDC4: 1000/1318 | 2024-01-09
+  BBDC4: 1250/1318 | 2025-01-08
+[BBDC4] holdout completo em 1.1 min
+[BRKM5] holdout: 0/1318
+  BRKM5: 250/1318 | 2021-01-04
+  BRKM5: 500/1318 | 2022-01-06
+  BRKM5: 750/1318 | 2023-01-05
+  BRKM5: 1000/1318 | 2024-01-09
+  BRKM5: 1250/1318 | 2025-01-08
+[BRKM5] holdout completo em 1.1 min
+[CPLE6] holdout: 0/1317
+  CPLE6: 250/1317 | 2021-01-05
+  CPLE6: 500/1317 | 2022-01-07
+  CPLE6: 750/1317 | 2023-01-06
+  CPLE6: 1000/1317 | 2024-01-10
+  CPLE6: 1250/1317 | 2025-01-09
+[CPLE6] holdout completo em 1.1 min
+[CSAN3] holdout: 0/1318
+  CSAN3: 250/1318 | 2021-01-04
+  CSAN3: 500/1318 | 2022-01-06
+  CSAN3: 750/1318 | 2023-01-05
+  CSAN3: 1000/1318 | 2024-01-09
+  CSAN3: 1250/1318 | 2025-01-08
+[CSAN3] holdout completo em 1.1 min
+[CSNA3] holdout: 0/1318
+  CSNA3: 250/1318 | 2021-01-04
+  CSNA3: 500/1318 | 2022-01-06
+  CSNA3: 750/1318 | 2023-01-05
+  CSNA3: 1000/1318 | 2024-01-09
+  CSNA3: 1250/1318 | 2025-01-08
+[CSNA3] holdout completo em 1.0 min
+[CYRE3] holdout: 0/1318
+  CYRE3: 250/1318 | 2021-01-04
+  CYRE3: 500/1318 | 2022-01-06
+  CYRE3: 750/1318 | 2023-01-05
+  CYRE3: 1000/1318 | 2024-01-09
+  CYRE3: 1250/1318 | 2025-01-08
+[CYRE3] holdout completo em 1.0 min
+[EMBR3] holdout: 0/1318
+  EMBR3: 250/1318 | 2021-01-04
+  EMBR3: 500/1318 | 2022-01-06
+  EMBR3: 750/1318 | 2023-01-05
+  EMBR3: 1000/1318 | 2024-01-09
+  EMBR3: 1250/1318 | 2025-01-08
+[EMBR3] holdout completo em 1.0 min
+[JBSS3] holdout: 0/1318
+  JBSS3: 250/1318 | 2021-01-04
+  JBSS3: 500/1318 | 2022-01-06
+  JBSS3: 750/1318 | 2023-01-05
+  JBSS3: 1000/1318 | 2024-01-09
+  JBSS3: 1250/1318 | 2025-01-08
+[JBSS3] holdout completo em 1.1 min
+[LREN3] holdout: 0/1318
+  LREN3: 250/1318 | 2021-01-04
+  LREN3: 500/1318 | 2022-01-06
+  LREN3: 750/1318 | 2023-01-05
+  LREN3: 1000/1318 | 2024-01-09
+  LREN3: 1250/1318 | 2025-01-08
+[LREN3] holdout completo em 1.1 min
+
+$ /opt/anaconda3/bin/python -u /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/teste_rf75_hiperparametros_rapido/avaliar.py --raiz /Users/ercibrito/Documents/selecao-portfolio/data/estudos/teste_rf75_hiperparametros_rapido --ativos B3SA3 BBDC4 BRKM5 CPLE6 CSAN3 CSNA3 CYRE3 EMBR3 JBSS3 LREN3
+Vencedor congelado: moderada_d5_folha3_sqrt
+        periodo ativo        estrategia  observacoes_pareadas  sinais  taxa_sinais  acuracia  precision  retorno_medio_sinal  retorno_por_oportunidade  retorno_liquido_10bps_por_oportunidade  profit_factor
+2020_2025_total TODOS novo_regularizado                 13179    9994     0.758328  0.590257   0.649790            -0.000353                 -0.000267                               -0.001026       0.973984
+2020_2025_total TODOS     baseline_rf75                 13179    9015     0.684043  0.573792   0.654021             0.000005                  0.000003                               -0.000681       1.000363
+Relatorios: /Users/ercibrito/Documents/selecao-portfolio/data/estudos/teste_rf75_hiperparametros_rapido/04_relatorios
+
+$ /opt/anaconda3/bin/python -u /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/teste_rf75_hiperparametros_rapido/capital.py --raiz /Users/ercibrito/Documents/selecao-portfolio/data/estudos/teste_rf75_hiperparametros_rapido --ativos B3SA3 BBDC4 BRKM5 CPLE6 CSAN3 CSNA3 CYRE3 EMBR3 JBSS3 LREN3
+
+Comparacao de capital concluida:
+                      cenario  capital_final  drawdown_maximo_pct  sinais_modelo  entradas_liberadas
+hiperparametros_regularizados      92.370400           -37.324528           9994                4379
+           rf75_gap4_original     126.356404           -33.286322           9015                4010
+
+Resultados: /Users/ercibrito/Documents/selecao-portfolio/data/estudos/teste_rf75_hiperparametros_rapido/05_capital_mv75
+
+[concluido] /Users/ercibrito/Documents/selecao-portfolio/data/estudos/teste_rf75_hiperparametros_rapido/CONCLUIDO.txt

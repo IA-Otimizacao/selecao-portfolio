@@ -1,0 +1,9 @@
+Experimento: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo
+Saida isolada: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+
+$ /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python -u /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/pos_processamento_corrigido/teste_smoke.py
+OK: individuais preservados, total9, parcial5, empate precision e causalidade validados
+  capital: 6/6 - 2020-01-09 - R$ 95.00
+  capital: 7/7 - 2020-02-11 - R$ 100.00
+OK: sinal t, compra t+1, gaps neutros legados, saida no 4o pregao e MV75 validados
+SMOKE_OK: causalidade, votos, empates, operacao e MV75

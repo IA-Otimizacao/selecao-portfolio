@@ -1,0 +1,5 @@
+Experimento: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo
+Saida isolada: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+
+$ /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python -u /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/pos_processamento_corrigido/simular_capital.py --raiz-experimento /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo --raiz-saida /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+[fase concluida] capital em 0.0 min

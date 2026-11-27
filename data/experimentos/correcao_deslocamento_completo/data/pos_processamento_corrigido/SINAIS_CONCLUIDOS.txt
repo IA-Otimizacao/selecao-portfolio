@@ -1,0 +1,3 @@
+2026-11-27 09:22:24
+ativos_incluidos=170
+ativos_excluidos=2

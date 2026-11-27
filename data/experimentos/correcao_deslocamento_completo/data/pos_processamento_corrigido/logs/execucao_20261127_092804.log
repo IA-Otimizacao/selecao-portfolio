@@ -1,0 +1,74 @@
+Experimento: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo
+Saida isolada: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+
+$ /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python -u /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/pos_processamento_corrigido/simular_capital.py --raiz-experimento /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo --raiz-saida /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+Ativos: 170 | estrategias: 12 | targets: 3 | cenarios: 36
+  precos raw: 25/170
+  precos raw: 50/170
+  precos raw: 75/170
+  precos raw: 100/170
+  precos raw: 125/170
+  precos raw: 150/170
+  precos raw: 170/170
+[cenario] RNA_60__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4947 - 2006-04-28 - minima_variancia
+  MV75: 500/4947 - 2007-05-04 - minima_variancia
+  MV75: 750/4947 - 2008-05-13 - minima_variancia
+  MV75: 1000/4947 - 2009-05-14 - minima_variancia
+  MV75: 1250/4947 - 2010-05-20 - minima_variancia
+  MV75: 1500/4947 - 2011-05-24 - minima_variancia
+  MV75: 1750/4947 - 2012-05-23 - minima_variancia
+  MV75: 2000/4947 - 2013-05-31 - minima_variancia
+  MV75: 2250/4947 - 2014-06-03 - minima_variancia
+  MV75: 2500/4947 - 2015-06-08 - minima_variancia
+  MV75: 2750/4947 - 2016-06-13 - minima_variancia
+  MV75: 3000/4947 - 2017-06-13 - minima_variancia
+  MV75: 3250/4947 - 2018-06-19 - minima_variancia
+  MV75: 3500/4947 - 2019-06-26 - minima_variancia
+  MV75: 3750/4947 - 2020-06-29 - minima_variancia
+  MV75: 4000/4947 - 2021-07-01 - minima_variancia
+  MV75: 4250/4947 - 2022-07-04 - minima_variancia
+  MV75: 4500/4947 - 2023-07-04 - minima_variancia
+  MV75: 4750/4947 - 2024-07-04 - minima_variancia
+  MV75: 4947/4947 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 168.47
+  capital: 1500/4951 - 2011-05-23 - R$ 360.11
+  capital: 2250/4951 - 2014-06-02 - R$ 614.28
+  capital: 3000/4951 - 2017-06-12 - R$ 929.56
+  capital: 3750/4951 - 2020-06-26 - R$ 1284.94
+  capital: 4500/4951 - 2023-07-03 - R$ 1465.22
+  capital: 4951/4951 - 2025-04-24 - R$ 1767.53
+[ok] RNA_60__target_1_01: capital final R$ 1767.53 | 2.0 min
+[cenario] RandomForest_60__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4947 - 2006-04-28 - minima_variancia
+  MV75: 500/4947 - 2007-05-04 - minima_variancia
+  MV75: 750/4947 - 2008-05-13 - minima_variancia
+  MV75: 1000/4947 - 2009-05-14 - minima_variancia
+  MV75: 1250/4947 - 2010-05-20 - minima_variancia
+  MV75: 1500/4947 - 2011-05-24 - minima_variancia
+  MV75: 1750/4947 - 2012-05-23 - minima_variancia
+  MV75: 2000/4947 - 2013-05-31 - minima_variancia
+  MV75: 2250/4947 - 2014-06-03 - minima_variancia
+  MV75: 2500/4947 - 2015-06-08 - minima_variancia
+  MV75: 2750/4947 - 2016-06-13 - minima_variancia
+  MV75: 3000/4947 - 2017-06-13 - minima_variancia
+  MV75: 3250/4947 - 2018-06-19 - minima_variancia
+  MV75: 3500/4947 - 2019-06-26 - minima_variancia
+  MV75: 3750/4947 - 2020-06-29 - minima_variancia
+  MV75: 4000/4947 - 2021-07-01 - minima_variancia
+  MV75: 4250/4947 - 2022-07-04 - minima_variancia
+  MV75: 4500/4947 - 2023-07-04 - minima_variancia

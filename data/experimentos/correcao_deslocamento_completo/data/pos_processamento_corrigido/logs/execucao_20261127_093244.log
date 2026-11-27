@@ -1,0 +1,456 @@
+Experimento: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo
+Saida isolada: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+
+$ /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python -u /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/pos_processamento_corrigido/simular_capital.py --raiz-experimento /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo --raiz-saida /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+Ativos: 170 | estrategias: 12 | targets: 3 | cenarios: 36
+  precos raw: 25/170
+  precos raw: 50/170
+  precos raw: 75/170
+  precos raw: 100/170
+  precos raw: 125/170
+  precos raw: 150/170
+  precos raw: 170/170
+[recalcular] RNA_60__target_1_01: fonte ou parametros mudaram
+[cenario] RNA_60__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4947 - 2006-04-28 - minima_variancia
+  MV75: 500/4947 - 2007-05-04 - minima_variancia
+  MV75: 750/4947 - 2008-05-13 - minima_variancia
+  MV75: 1000/4947 - 2009-05-14 - minima_variancia
+  MV75: 1250/4947 - 2010-05-20 - minima_variancia
+  MV75: 1500/4947 - 2011-05-24 - minima_variancia
+  MV75: 1750/4947 - 2012-05-23 - minima_variancia
+  MV75: 2000/4947 - 2013-05-31 - minima_variancia
+  MV75: 2250/4947 - 2014-06-03 - minima_variancia
+  MV75: 2500/4947 - 2015-06-08 - minima_variancia
+  MV75: 2750/4947 - 2016-06-13 - minima_variancia
+  MV75: 3000/4947 - 2017-06-13 - minima_variancia
+  MV75: 3250/4947 - 2018-06-19 - minima_variancia
+  MV75: 3500/4947 - 2019-06-26 - minima_variancia
+  MV75: 3750/4947 - 2020-06-29 - minima_variancia
+  MV75: 4000/4947 - 2021-07-01 - minima_variancia
+  MV75: 4250/4947 - 2022-07-04 - minima_variancia
+  MV75: 4500/4947 - 2023-07-04 - minima_variancia
+  MV75: 4750/4947 - 2024-07-04 - minima_variancia
+  MV75: 4947/4947 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 168.47
+  capital: 1500/4951 - 2011-05-23 - R$ 360.14
+  capital: 2250/4951 - 2014-06-02 - R$ 614.33
+  capital: 3000/4951 - 2017-06-12 - R$ 930.76
+  capital: 3750/4951 - 2020-06-26 - R$ 1328.73
+  capital: 4500/4951 - 2023-07-03 - R$ 1534.02
+  capital: 4951/4951 - 2025-04-24 - R$ 1848.98
+[ok] RNA_60__target_1_01: capital final R$ 1848.98 | 2.0 min
+[cenario] RandomForest_60__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4947 - 2006-04-28 - minima_variancia
+  MV75: 500/4947 - 2007-05-04 - minima_variancia
+  MV75: 750/4947 - 2008-05-13 - minima_variancia
+  MV75: 1000/4947 - 2009-05-14 - minima_variancia
+  MV75: 1250/4947 - 2010-05-20 - minima_variancia
+  MV75: 1500/4947 - 2011-05-24 - minima_variancia
+  MV75: 1750/4947 - 2012-05-23 - minima_variancia
+  MV75: 2000/4947 - 2013-05-31 - minima_variancia
+  MV75: 2250/4947 - 2014-06-03 - minima_variancia
+  MV75: 2500/4947 - 2015-06-08 - minima_variancia
+  MV75: 2750/4947 - 2016-06-13 - minima_variancia
+  MV75: 3000/4947 - 2017-06-13 - minima_variancia
+  MV75: 3250/4947 - 2018-06-19 - minima_variancia
+  MV75: 3500/4947 - 2019-06-26 - minima_variancia
+  MV75: 3750/4947 - 2020-06-29 - minima_variancia
+  MV75: 4000/4947 - 2021-07-01 - minima_variancia
+  MV75: 4250/4947 - 2022-07-04 - minima_variancia
+  MV75: 4500/4947 - 2023-07-04 - minima_variancia
+  MV75: 4750/4947 - 2024-07-04 - minima_variancia
+  MV75: 4947/4947 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 178.85
+  capital: 1500/4951 - 2011-05-23 - R$ 341.92
+  capital: 2250/4951 - 2014-06-02 - R$ 550.48
+  capital: 3000/4951 - 2017-06-12 - R$ 865.49
+  capital: 3750/4951 - 2020-06-26 - R$ 1292.37
+  capital: 4500/4951 - 2023-07-03 - R$ 1492.16
+  capital: 4951/4951 - 2025-04-24 - R$ 1649.60
+[ok] RandomForest_60__target_1_01: capital final R$ 1649.60 | 1.9 min
+[cenario] SVC_60__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4947 - 2006-04-28 - minima_variancia
+  MV75: 500/4947 - 2007-05-04 - minima_variancia
+  MV75: 750/4947 - 2008-05-13 - minima_variancia
+  MV75: 1000/4947 - 2009-05-14 - minima_variancia
+  MV75: 1250/4947 - 2010-05-20 - minima_variancia
+  MV75: 1500/4947 - 2011-05-24 - minima_variancia
+  MV75: 1750/4947 - 2012-05-23 - minima_variancia
+  MV75: 2000/4947 - 2013-05-31 - minima_variancia
+  MV75: 2250/4947 - 2014-06-03 - minima_variancia
+  MV75: 2500/4947 - 2015-06-08 - minima_variancia
+  MV75: 2750/4947 - 2016-06-13 - minima_variancia
+  MV75: 3000/4947 - 2017-06-13 - minima_variancia
+  MV75: 3250/4947 - 2018-06-19 - minima_variancia
+  MV75: 3500/4947 - 2019-06-26 - minima_variancia
+  MV75: 3750/4947 - 2020-06-29 - minima_variancia
+  MV75: 4000/4947 - 2021-07-01 - minima_variancia
+  MV75: 4250/4947 - 2022-07-04 - minima_variancia
+  MV75: 4500/4947 - 2023-07-04 - minima_variancia
+  MV75: 4750/4947 - 2024-07-04 - minima_variancia
+  MV75: 4947/4947 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 173.53
+  capital: 1500/4951 - 2011-05-23 - R$ 364.53
+  capital: 2250/4951 - 2014-06-02 - R$ 632.37
+  capital: 3000/4951 - 2017-06-12 - R$ 996.67
+  capital: 3750/4951 - 2020-06-26 - R$ 1523.04
+  capital: 4500/4951 - 2023-07-03 - R$ 1862.74
+  capital: 4951/4951 - 2025-04-24 - R$ 2191.36
+[ok] SVC_60__target_1_01: capital final R$ 2191.36 | 2.3 min
+[cenario] RNA_75__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4932 - 2006-05-22 - minima_variancia
+  MV75: 500/4932 - 2007-05-25 - minima_variancia
+  MV75: 750/4932 - 2008-06-04 - minima_variancia
+  MV75: 1000/4932 - 2009-06-04 - minima_variancia
+  MV75: 1250/4932 - 2010-06-11 - minima_variancia
+  MV75: 1500/4932 - 2011-06-14 - minima_variancia
+  MV75: 1750/4932 - 2012-06-14 - minima_variancia
+  MV75: 2000/4932 - 2013-06-21 - minima_variancia
+  MV75: 2250/4932 - 2014-06-26 - minima_variancia
+  MV75: 2500/4932 - 2015-06-29 - minima_variancia
+  MV75: 2750/4932 - 2016-07-04 - minima_variancia
+  MV75: 3000/4932 - 2017-07-05 - minima_variancia
+  MV75: 3250/4932 - 2018-07-11 - minima_variancia
+  MV75: 3500/4932 - 2019-07-18 - minima_variancia
+  MV75: 3750/4932 - 2020-07-20 - minima_variancia
+  MV75: 4000/4932 - 2021-07-23 - minima_variancia
+  MV75: 4250/4932 - 2022-07-25 - minima_variancia
+  MV75: 4500/4932 - 2023-07-25 - minima_variancia
+  MV75: 4750/4932 - 2024-07-25 - minima_variancia
+  MV75: 4932/4932 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 184.85
+  capital: 1500/4951 - 2011-05-23 - R$ 393.29
+  capital: 2250/4951 - 2014-06-02 - R$ 719.78
+  capital: 3000/4951 - 2017-06-12 - R$ 1040.92
+  capital: 3750/4951 - 2020-06-26 - R$ 1501.16
+  capital: 4500/4951 - 2023-07-03 - R$ 1749.00
+  capital: 4951/4951 - 2025-04-24 - R$ 1986.39
+[ok] RNA_75__target_1_01: capital final R$ 1986.39 | 2.3 min
+[cenario] RandomForest_75__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4932 - 2006-05-22 - minima_variancia
+  MV75: 500/4932 - 2007-05-25 - minima_variancia
+  MV75: 750/4932 - 2008-06-04 - minima_variancia
+  MV75: 1000/4932 - 2009-06-04 - minima_variancia
+  MV75: 1250/4932 - 2010-06-11 - minima_variancia
+  MV75: 1500/4932 - 2011-06-14 - minima_variancia
+  MV75: 1750/4932 - 2012-06-14 - minima_variancia
+  MV75: 2000/4932 - 2013-06-21 - minima_variancia
+  MV75: 2250/4932 - 2014-06-26 - minima_variancia
+  MV75: 2500/4932 - 2015-06-29 - minima_variancia
+  MV75: 2750/4932 - 2016-07-04 - minima_variancia
+  MV75: 3000/4932 - 2017-07-05 - minima_variancia
+  MV75: 3250/4932 - 2018-07-11 - minima_variancia
+  MV75: 3500/4932 - 2019-07-18 - minima_variancia
+  MV75: 3750/4932 - 2020-07-20 - minima_variancia
+  MV75: 4000/4932 - 2021-07-23 - minima_variancia
+  MV75: 4250/4932 - 2022-07-25 - minima_variancia
+  MV75: 4500/4932 - 2023-07-25 - minima_variancia
+  MV75: 4750/4932 - 2024-07-25 - minima_variancia
+  MV75: 4932/4932 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 184.90
+  capital: 1500/4951 - 2011-05-23 - R$ 359.79
+  capital: 2250/4951 - 2014-06-02 - R$ 563.31
+  capital: 3000/4951 - 2017-06-12 - R$ 903.17
+  capital: 3750/4951 - 2020-06-26 - R$ 1354.94
+  capital: 4500/4951 - 2023-07-03 - R$ 1610.88
+  capital: 4951/4951 - 2025-04-24 - R$ 1841.70
+[ok] RandomForest_75__target_1_01: capital final R$ 1841.70 | 2.0 min
+[cenario] SVC_75__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4932 - 2006-05-22 - minima_variancia
+  MV75: 500/4932 - 2007-05-25 - minima_variancia
+  MV75: 750/4932 - 2008-06-04 - minima_variancia
+  MV75: 1000/4932 - 2009-06-04 - minima_variancia
+  MV75: 1250/4932 - 2010-06-11 - minima_variancia
+  MV75: 1500/4932 - 2011-06-14 - minima_variancia
+  MV75: 1750/4932 - 2012-06-14 - minima_variancia
+  MV75: 2000/4932 - 2013-06-21 - minima_variancia
+  MV75: 2250/4932 - 2014-06-26 - minima_variancia
+  MV75: 2500/4932 - 2015-06-29 - minima_variancia
+  MV75: 2750/4932 - 2016-07-04 - minima_variancia
+  MV75: 3000/4932 - 2017-07-05 - minima_variancia
+  MV75: 3250/4932 - 2018-07-11 - minima_variancia
+  MV75: 3500/4932 - 2019-07-18 - minima_variancia
+  MV75: 3750/4932 - 2020-07-20 - minima_variancia
+  MV75: 4000/4932 - 2021-07-23 - minima_variancia
+  MV75: 4250/4932 - 2022-07-25 - minima_variancia
+  MV75: 4500/4932 - 2023-07-25 - minima_variancia
+  MV75: 4750/4932 - 2024-07-25 - minima_variancia
+  MV75: 4932/4932 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 186.62
+  capital: 1500/4951 - 2011-05-23 - R$ 383.36
+  capital: 2250/4951 - 2014-06-02 - R$ 681.64
+  capital: 3000/4951 - 2017-06-12 - R$ 1051.25
+  capital: 3750/4951 - 2020-06-26 - R$ 1566.38
+  capital: 4500/4951 - 2023-07-03 - R$ 1877.41
+  capital: 4951/4951 - 2025-04-24 - R$ 2219.55
+[ok] SVC_75__target_1_01: capital final R$ 2219.55 | 2.4 min
+[cenario] RNA_90__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4917 - 2006-06-12 - minima_variancia
+  MV75: 500/4917 - 2007-06-18 - minima_variancia
+  MV75: 750/4917 - 2008-06-25 - minima_variancia
+  MV75: 1000/4917 - 2009-06-26 - minima_variancia
+  MV75: 1250/4917 - 2010-07-02 - minima_variancia
+  MV75: 1500/4917 - 2011-07-06 - minima_variancia
+  MV75: 1750/4917 - 2012-07-05 - minima_variancia
+  MV75: 2000/4917 - 2013-07-15 - minima_variancia
+  MV75: 2250/4917 - 2014-07-18 - minima_variancia
+  MV75: 2500/4917 - 2015-07-21 - minima_variancia
+  MV75: 2750/4917 - 2016-07-25 - minima_variancia
+  MV75: 3000/4917 - 2017-07-26 - minima_variancia
+  MV75: 3250/4917 - 2018-08-01 - minima_variancia
+  MV75: 3500/4917 - 2019-08-08 - minima_variancia
+  MV75: 3750/4917 - 2020-08-10 - minima_variancia
+  MV75: 4000/4917 - 2021-08-13 - minima_variancia
+  MV75: 4250/4917 - 2022-08-15 - minima_variancia
+  MV75: 4500/4917 - 2023-08-15 - minima_variancia
+  MV75: 4750/4917 - 2024-08-15 - minima_variancia
+  MV75: 4917/4917 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 177.74
+  capital: 1500/4951 - 2011-05-23 - R$ 383.02
+  capital: 2250/4951 - 2014-06-02 - R$ 672.62
+  capital: 3000/4951 - 2017-06-12 - R$ 985.69
+  capital: 3750/4951 - 2020-06-26 - R$ 1431.06
+  capital: 4500/4951 - 2023-07-03 - R$ 1754.97
+  capital: 4951/4951 - 2025-04-24 - R$ 2017.84
+[ok] RNA_90__target_1_01: capital final R$ 2017.84 | 2.3 min
+[cenario] RandomForest_90__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4917 - 2006-06-12 - minima_variancia
+  MV75: 500/4917 - 2007-06-18 - minima_variancia
+  MV75: 750/4917 - 2008-06-25 - minima_variancia
+  MV75: 1000/4917 - 2009-06-26 - minima_variancia
+  MV75: 1250/4917 - 2010-07-02 - minima_variancia
+  MV75: 1500/4917 - 2011-07-06 - minima_variancia
+  MV75: 1750/4917 - 2012-07-05 - minima_variancia
+  MV75: 2000/4917 - 2013-07-15 - minima_variancia
+  MV75: 2250/4917 - 2014-07-18 - minima_variancia
+  MV75: 2500/4917 - 2015-07-21 - minima_variancia
+  MV75: 2750/4917 - 2016-07-25 - minima_variancia
+  MV75: 3000/4917 - 2017-07-26 - minima_variancia
+  MV75: 3250/4917 - 2018-08-01 - minima_variancia
+  MV75: 3500/4917 - 2019-08-08 - minima_variancia
+  MV75: 3750/4917 - 2020-08-10 - minima_variancia
+  MV75: 4000/4917 - 2021-08-13 - minima_variancia
+  MV75: 4250/4917 - 2022-08-15 - minima_variancia
+  MV75: 4500/4917 - 2023-08-15 - minima_variancia
+  MV75: 4750/4917 - 2024-08-15 - minima_variancia
+  MV75: 4917/4917 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 169.09
+  capital: 1500/4951 - 2011-05-23 - R$ 330.57
+  capital: 2250/4951 - 2014-06-02 - R$ 509.07
+  capital: 3000/4951 - 2017-06-12 - R$ 824.67
+  capital: 3750/4951 - 2020-06-26 - R$ 1178.28
+  capital: 4500/4951 - 2023-07-03 - R$ 1366.96
+  capital: 4951/4951 - 2025-04-24 - R$ 1622.86
+[ok] RandomForest_90__target_1_01: capital final R$ 1622.86 | 2.1 min
+[cenario] SVC_90__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4917 - 2006-06-12 - minima_variancia
+  MV75: 500/4917 - 2007-06-18 - minima_variancia
+  MV75: 750/4917 - 2008-06-25 - minima_variancia
+  MV75: 1000/4917 - 2009-06-26 - minima_variancia
+  MV75: 1250/4917 - 2010-07-02 - minima_variancia
+  MV75: 1500/4917 - 2011-07-06 - minima_variancia
+  MV75: 1750/4917 - 2012-07-05 - minima_variancia
+  MV75: 2000/4917 - 2013-07-15 - minima_variancia
+  MV75: 2250/4917 - 2014-07-18 - minima_variancia
+  MV75: 2500/4917 - 2015-07-21 - minima_variancia
+  MV75: 2750/4917 - 2016-07-25 - minima_variancia
+  MV75: 3000/4917 - 2017-07-26 - minima_variancia
+  MV75: 3250/4917 - 2018-08-01 - minima_variancia
+  MV75: 3500/4917 - 2019-08-08 - minima_variancia
+  MV75: 3750/4917 - 2020-08-10 - minima_variancia
+  MV75: 4000/4917 - 2021-08-13 - minima_variancia
+  MV75: 4250/4917 - 2022-08-15 - minima_variancia
+  MV75: 4500/4917 - 2023-08-15 - minima_variancia
+  MV75: 4750/4917 - 2024-08-15 - minima_variancia
+  MV75: 4917/4917 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 180.02
+  capital: 1500/4951 - 2011-05-23 - R$ 374.26
+  capital: 2250/4951 - 2014-06-02 - R$ 668.35
+  capital: 3000/4951 - 2017-06-12 - R$ 1060.28
+  capital: 3750/4951 - 2020-06-26 - R$ 1626.41
+  capital: 4500/4951 - 2023-07-03 - R$ 1980.24
+  capital: 4951/4951 - 2025-04-24 - R$ 2300.93
+[ok] SVC_90__target_1_01: capital final R$ 2300.93 | 2.6 min
+[cenario] ensemble_total__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4917 - 2006-06-12 - minima_variancia
+  MV75: 500/4917 - 2007-06-18 - minima_variancia
+  MV75: 750/4917 - 2008-06-25 - minima_variancia
+  MV75: 1000/4917 - 2009-06-26 - minima_variancia
+  MV75: 1250/4917 - 2010-07-02 - minima_variancia
+  MV75: 1500/4917 - 2011-07-06 - minima_variancia
+  MV75: 1750/4917 - 2012-07-05 - minima_variancia
+  MV75: 2000/4917 - 2013-07-15 - minima_variancia
+  MV75: 2250/4917 - 2014-07-18 - minima_variancia
+  MV75: 2500/4917 - 2015-07-21 - minima_variancia
+  MV75: 2750/4917 - 2016-07-25 - minima_variancia
+  MV75: 3000/4917 - 2017-07-26 - minima_variancia
+  MV75: 3250/4917 - 2018-08-01 - minima_variancia
+  MV75: 3500/4917 - 2019-08-08 - minima_variancia
+  MV75: 3750/4917 - 2020-08-10 - minima_variancia
+  MV75: 4000/4917 - 2021-08-13 - minima_variancia
+  MV75: 4250/4917 - 2022-08-15 - minima_variancia
+  MV75: 4500/4917 - 2023-08-15 - minima_variancia
+  MV75: 4750/4917 - 2024-08-15 - minima_variancia
+  MV75: 4917/4917 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 163.88
+  capital: 1500/4951 - 2011-05-23 - R$ 335.72
+  capital: 2250/4951 - 2014-06-02 - R$ 501.24
+  capital: 3000/4951 - 2017-06-12 - R$ 713.01
+  capital: 3750/4951 - 2020-06-26 - R$ 934.22
+  capital: 4500/4951 - 2023-07-03 - R$ 1031.87
+  capital: 4951/4951 - 2025-04-24 - R$ 1119.76
+[ok] ensemble_total__target_1_01: capital final R$ 1119.76 | 2.0 min
+[cenario] ensemble_parcial__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4917 - 2006-06-12 - minima_variancia
+  MV75: 500/4917 - 2007-06-18 - minima_variancia
+  MV75: 750/4917 - 2008-06-25 - minima_variancia
+  MV75: 1000/4917 - 2009-06-26 - minima_variancia
+  MV75: 1250/4917 - 2010-07-02 - minima_variancia
+  MV75: 1500/4917 - 2011-07-06 - minima_variancia
+  MV75: 1750/4917 - 2012-07-05 - minima_variancia
+  MV75: 2000/4917 - 2013-07-15 - minima_variancia
+  MV75: 2250/4917 - 2014-07-18 - minima_variancia
+  MV75: 2500/4917 - 2015-07-21 - minima_variancia
+  MV75: 2750/4917 - 2016-07-25 - minima_variancia
+  MV75: 3000/4917 - 2017-07-26 - minima_variancia
+  MV75: 3250/4917 - 2018-08-01 - minima_variancia
+  MV75: 3500/4917 - 2019-08-08 - minima_variancia
+  MV75: 3750/4917 - 2020-08-10 - minima_variancia
+  MV75: 4000/4917 - 2021-08-13 - minima_variancia
+  MV75: 4250/4917 - 2022-08-15 - minima_variancia
+  MV75: 4500/4917 - 2023-08-15 - minima_variancia
+  MV75: 4750/4917 - 2024-08-15 - minima_variancia
+  MV75: 4917/4917 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 178.11
+  capital: 1500/4951 - 2011-05-23 - R$ 364.74
+  capital: 2250/4951 - 2014-06-02 - R$ 585.32
+  capital: 3000/4951 - 2017-06-12 - R$ 900.91
+  capital: 3750/4951 - 2020-06-26 - R$ 1405.71
+  capital: 4500/4951 - 2023-07-03 - R$ 1620.05
+  capital: 4951/4951 - 2025-04-24 - R$ 1844.10
+[ok] ensemble_parcial__target_1_01: capital final R$ 1844.10 | 2.7 min
+[cenario] ensemble_precision__target_1_01
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170
+  operacoes: 170/170
+  MV75: 250/4917 - 2006-06-12 - minima_variancia
+  MV75: 500/4917 - 2007-06-18 - minima_variancia
+  MV75: 750/4917 - 2008-06-25 - minima_variancia
+  MV75: 1000/4917 - 2009-06-26 - minima_variancia
+  MV75: 1250/4917 - 2010-07-02 - minima_variancia
+  MV75: 1500/4917 - 2011-07-06 - minima_variancia
+  MV75: 1750/4917 - 2012-07-05 - minima_variancia
+  MV75: 2000/4917 - 2013-07-15 - minima_variancia
+  MV75: 2250/4917 - 2014-07-18 - minima_variancia
+  MV75: 2500/4917 - 2015-07-21 - minima_variancia
+  MV75: 2750/4917 - 2016-07-25 - minima_variancia
+  MV75: 3000/4917 - 2017-07-26 - minima_variancia
+  MV75: 3250/4917 - 2018-08-01 - minima_variancia
+  MV75: 3500/4917 - 2019-08-08 - minima_variancia
+  MV75: 3750/4917 - 2020-08-10 - minima_variancia
+  MV75: 4000/4917 - 2021-08-13 - minima_variancia
+  MV75: 4250/4917 - 2022-08-15 - minima_variancia
+  MV75: 4500/4917 - 2023-08-15 - minima_variancia
+  MV75: 4750/4917 - 2024-08-15 - minima_variancia
+  MV75: 4917/4917 - 2025-04-17 - minima_variancia
+  capital: 750/4951 - 2008-05-12 - R$ 171.06
+  capital: 1500/4951 - 2011-05-23 - R$ 349.64
+  capital: 2250/4951 - 2014-06-02 - R$ 532.75
+  capital: 3000/4951 - 2017-06-12 - R$ 802.19
+  capital: 3750/4951 - 2020-06-26 - R$ 1205.12
+  capital: 4500/4951 - 2023-07-03 - R$ 1419.68
+  capital: 4951/4951 - 2025-04-24 - R$ 1606.27
+[ok] ensemble_precision__target_1_01: capital final R$ 1606.27 | 2.3 min
+[pular] RNA_60__target_1_015: cenario ja concluido
+[pular] RandomForest_60__target_1_015: cenario ja concluido
+[pular] SVC_60__target_1_015: cenario ja concluido
+[pular] RNA_75__target_1_015: cenario ja concluido
+[cenario] RandomForest_75__target_1_015
+  operacoes: 25/170
+  operacoes: 50/170
+  operacoes: 75/170
+  operacoes: 100/170
+  operacoes: 125/170
+  operacoes: 150/170

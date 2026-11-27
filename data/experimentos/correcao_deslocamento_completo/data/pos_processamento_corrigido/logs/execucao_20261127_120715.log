@@ -1,0 +1,124 @@
+Experimento: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo
+Saida isolada: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+[retomada] sinais ja concluida; marcador: /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido/SINAIS_CONCLUIDOS.txt
+
+$ /Users/ercibrito/Documents/selecao-portfolio/.venv/bin/python -u /Users/ercibrito/Documents/selecao-portfolio/correcao_deslocamento/pos_processamento_corrigido/simular_capital.py --raiz-experimento /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo --raiz-saida /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido
+Ativos: 170 | estrategias: 12 | targets: 3 | alocacoes: 3 | cenarios: 108
+  precos raw: 25/170
+  precos raw: 50/170
+  precos raw: 75/170
+  precos raw: 100/170
+  precos raw: 125/170
+  precos raw: 150/170
+  precos raw: 170/170
+[pular] RNA_60__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_60__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] SVC_60__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] RNA_75__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_75__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] SVC_75__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] RNA_90__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_90__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] SVC_90__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] ensemble_total__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] ensemble_parcial__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] ensemble_precision__target_1_01__alocacao_1_n: cenario ja concluido
+[pular] RNA_60__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_60__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] SVC_60__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] RNA_75__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_75__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] SVC_75__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] RNA_90__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_90__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] SVC_90__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] ensemble_total__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] ensemble_parcial__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] ensemble_precision__target_1_015__alocacao_1_n: cenario ja concluido
+[pular] RNA_60__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_60__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] SVC_60__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] RNA_75__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_75__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] SVC_75__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] RNA_90__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] RandomForest_90__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] SVC_90__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] ensemble_total__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] ensemble_parcial__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] ensemble_precision__target_1_02__alocacao_1_n: cenario ja concluido
+[pular] RNA_60__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_60__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_60__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_75__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_75__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_75__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_90__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_90__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_90__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_total__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_parcial__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_precision__target_1_01__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_60__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_60__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_60__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_75__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_75__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_75__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_90__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_90__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_90__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_total__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_parcial__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_precision__target_1_015__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_60__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_60__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_60__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_75__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_75__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_75__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_90__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] RandomForest_90__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] SVC_90__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_total__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_parcial__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] ensemble_precision__target_1_02__alocacao_max_sharpe: cenario ja concluido
+[pular] RNA_60__target_1_01: cenario ja concluido
+[pular] RandomForest_60__target_1_01: cenario ja concluido
+[pular] SVC_60__target_1_01: cenario ja concluido
+[pular] RNA_75__target_1_01: cenario ja concluido
+[pular] RandomForest_75__target_1_01: cenario ja concluido
+[pular] SVC_75__target_1_01: cenario ja concluido
+[pular] RNA_90__target_1_01: cenario ja concluido
+[pular] RandomForest_90__target_1_01: cenario ja concluido
+[pular] SVC_90__target_1_01: cenario ja concluido
+[pular] ensemble_total__target_1_01: cenario ja concluido
+[pular] ensemble_parcial__target_1_01: cenario ja concluido
+[pular] ensemble_precision__target_1_01: cenario ja concluido
+[pular] RNA_60__target_1_015: cenario ja concluido
+[pular] RandomForest_60__target_1_015: cenario ja concluido
+[pular] SVC_60__target_1_015: cenario ja concluido
+[pular] RNA_75__target_1_015: cenario ja concluido
+[pular] RandomForest_75__target_1_015: cenario ja concluido
+[pular] SVC_75__target_1_015: cenario ja concluido
+[pular] RNA_90__target_1_015: cenario ja concluido
+[pular] RandomForest_90__target_1_015: cenario ja concluido
+[pular] SVC_90__target_1_015: cenario ja concluido
+[pular] ensemble_total__target_1_015: cenario ja concluido
+[pular] ensemble_parcial__target_1_015: cenario ja concluido
+[pular] ensemble_precision__target_1_015: cenario ja concluido
+[pular] RNA_60__target_1_02: cenario ja concluido
+[pular] RandomForest_60__target_1_02: cenario ja concluido
+[pular] SVC_60__target_1_02: cenario ja concluido
+[pular] RNA_75__target_1_02: cenario ja concluido
+[pular] RandomForest_75__target_1_02: cenario ja concluido
+[pular] SVC_75__target_1_02: cenario ja concluido
+[pular] RNA_90__target_1_02: cenario ja concluido
+[pular] RandomForest_90__target_1_02: cenario ja concluido
+[pular] SVC_90__target_1_02: cenario ja concluido
+[pular] ensemble_total__target_1_02: cenario ja concluido
+[pular] ensemble_parcial__target_1_02: cenario ja concluido
+[pular] ensemble_precision__target_1_02: cenario ja concluido
+[pipeline de capital concluido] /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido/CAPITAL_CONCLUIDO.txt
+[fase concluida] capital em 0.0 min
+[pipeline concluido] /Users/ercibrito/Documents/selecao-portfolio/data/experimentos/correcao_deslocamento_completo/data/pos_processamento_corrigido/CONCLUIDO.txt
