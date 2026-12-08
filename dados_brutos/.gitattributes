@@ -1,0 +1,2 @@
+ibov/ibov_completo_tratado.csv -text
+raw/refinitiv/*.csv -text
