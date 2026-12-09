@@ -1,0 +1,2286 @@
+2026-12-08 21:39:40,527 maquina-3 | target 2.0% | 175 ativos | 2005-01-03 a 2025-04-24
+2026-12-08 21:39:40,619 Treino: 3675 blocos, 0 prontos, 3675 pendentes, 6 workers
+2026-12-08 21:39:47,236 Treino 1/3675 blocos | 0/335202 ativo-pregões | decorrido 0h00m06s | ETA aguardando primeiros treinos
+2026-12-08 21:40:07,246 Treino 1/3675 blocos | 0/335202 ativo-pregões | decorrido 0h00m26s | ETA aguardando primeiros treinos
+2026-12-08 21:40:28,818 Treino 3/3675 blocos | 496/335202 ativo-pregões | decorrido 0h00m48s | ETA 9h02m05s
+2026-12-08 21:40:53,515 Treino 7/3675 blocos | 1504/335202 ativo-pregões | decorrido 0h01m12s | ETA 4h29m33s
+2026-12-08 21:41:15,036 Treino 9/3675 blocos | 2008/335202 ativo-pregões | decorrido 0h01m34s | ETA 4h21m06s
+2026-12-08 21:41:40,514 Treino 13/3675 blocos | 3016/335202 ativo-pregões | decorrido 0h01m59s | ETA 3h40m05s
+2026-12-08 21:42:01,524 Treino 15/3675 blocos | 3520/335202 ativo-pregões | decorrido 0h02m20s | ETA 3h41m17s
+2026-12-08 21:42:27,128 Treino 20/3675 blocos | 4528/335202 ativo-pregões | decorrido 0h02m46s | ETA 3h22m39s
+2026-12-08 21:42:47,468 Treino 23/3675 blocos | 5273/335202 ativo-pregões | decorrido 0h03m06s | ETA 3h14m50s
+2026-12-08 21:43:13,494 Treino 26/3675 blocos | 6029/335202 ativo-pregões | decorrido 0h03m32s | ETA 3h13m42s
+2026-12-08 21:43:35,739 Treino 30/3675 blocos | 7037/335202 ativo-pregões | decorrido 0h03m55s | ETA 3h02m44s
+2026-12-08 21:44:00,431 Treino 32/3675 blocos | 7541/335202 ativo-pregões | decorrido 0h04m19s | ETA 3h08m08s
+2026-12-08 21:44:21,851 Treino 36/3675 blocos | 8549/335202 ativo-pregões | decorrido 0h04m41s | ETA 2h59m05s
+2026-12-08 21:44:47,021 Treino 39/3675 blocos | 9053/335202 ativo-pregões | decorrido 0h05m06s | ETA 3h03m58s
+2026-12-08 21:45:08,106 Treino 44/3675 blocos | 10302/335202 ativo-pregões | decorrido 0h05m27s | ETA 2h52m08s
+2026-12-08 21:45:33,930 Treino 45/3675 blocos | 10554/335202 ativo-pregões | decorrido 0h05m53s | ETA 3h01m08s
+2026-12-08 21:46:00,311 Treino 51/3675 blocos | 12066/335202 ativo-pregões | decorrido 0h06m19s | ETA 2h49m28s
+2026-12-08 21:46:20,326 Treino 51/3675 blocos | 12066/335202 ativo-pregões | decorrido 0h06m39s | ETA 2h58m24s
+2026-12-08 21:46:47,095 Treino 57/3675 blocos | 13578/335202 ativo-pregões | decorrido 0h07m06s | ETA 2h48m21s
+2026-12-08 21:47:07,110 Treino 57/3675 blocos | 13578/335202 ativo-pregões | decorrido 0h07m26s | ETA 2h56m16s
+2026-12-08 21:47:30,641 Treino 64/3675 blocos | 15087/335202 ativo-pregões | decorrido 0h07m50s | ETA 2h46m12s
+2026-12-08 21:47:50,657 Treino 64/3675 blocos | 15087/335202 ativo-pregões | decorrido 0h08m10s | ETA 2h53m17s
+2026-12-08 21:48:16,932 Treino 70/3675 blocos | 16591/335202 ativo-pregões | decorrido 0h08m36s | ETA 2h45m15s
+2026-12-08 21:48:36,942 Treino 70/3675 blocos | 16591/335202 ativo-pregões | decorrido 0h08m56s | ETA 2h51m39s
+2026-12-08 21:49:03,487 Treino 76/3675 blocos | 18103/335202 ativo-pregões | decorrido 0h09m22s | ETA 2h44m19s
+2026-12-08 21:49:23,502 Treino 76/3675 blocos | 18103/335202 ativo-pregões | decorrido 0h09m42s | ETA 2h50m09s
+2026-12-08 21:49:50,192 Treino 83/3675 blocos | 19615/335202 ativo-pregões | decorrido 0h10m09s | ETA 2h43m27s
+2026-12-08 21:50:10,208 Treino 83/3675 blocos | 19615/335202 ativo-pregões | decorrido 0h10m29s | ETA 2h48m49s
+2026-12-08 21:50:36,585 Treino 89/3675 blocos | 21116/335202 ativo-pregões | decorrido 0h10m55s | ETA 2h42m37s
+2026-12-08 21:50:56,600 Treino 89/3675 blocos | 21116/335202 ativo-pregões | decorrido 0h11m15s | ETA 2h47m34s
+2026-12-08 21:51:23,363 Treino 95/3675 blocos | 22628/335202 ativo-pregões | decorrido 0h11m42s | ETA 2h41m47s
+2026-12-08 21:51:55,934 Treino 97/3675 blocos | 23132/335202 ativo-pregões | decorrido 0h12m15s | ETA 2h45m19s
+2026-12-08 21:52:28,776 Treino 103/3675 blocos | 24392/335202 ativo-pregões | decorrido 0h12m48s | ETA 2h43m08s
+2026-12-08 21:52:55,870 Treino 108/3675 blocos | 25641/335202 ativo-pregões | decorrido 0h13m15s | ETA 2h40m00s
+2026-12-08 21:53:28,080 Treino 110/3675 blocos | 26145/335202 ativo-pregões | decorrido 0h13m47s | ETA 2h43m01s
+2026-12-08 21:54:01,470 Treino 115/3675 blocos | 27405/335202 ativo-pregões | decorrido 0h14m20s | ETA 2h41m08s
+2026-12-08 21:54:28,105 Treino 120/3675 blocos | 28665/335202 ativo-pregões | decorrido 0h14m47s | ETA 2h38m10s
+2026-12-08 21:54:48,106 Treino 121/3675 blocos | 28917/335202 ativo-pregões | decorrido 0h15m07s | ETA 2h40m11s
+2026-12-08 21:55:14,098 Treino 127/3675 blocos | 30174/335202 ativo-pregões | decorrido 0h15m33s | ETA 2h37m16s
+2026-12-08 21:55:46,678 Treino 129/3675 blocos | 30670/335202 ativo-pregões | decorrido 0h16m06s | ETA 2h39m52s
+2026-12-08 21:56:19,068 Treino 134/3675 blocos | 31930/335202 ativo-pregões | decorrido 0h16m38s | ETA 2h38m03s
+2026-12-08 21:56:46,887 Treino 139/3675 blocos | 33190/335202 ativo-pregões | decorrido 0h17m06s | ETA 2h35m38s
+2026-12-08 21:57:18,439 Treino 141/3675 blocos | 33694/335202 ativo-pregões | decorrido 0h17m37s | ETA 2h37m45s
+2026-12-08 21:57:51,413 Treino 147/3675 blocos | 34954/335202 ativo-pregões | decorrido 0h18m10s | ETA 2h36m09s
+2026-12-08 21:58:21,029 Treino 152/3675 blocos | 36203/335202 ativo-pregões | decorrido 0h18m40s | ETA 2h34m13s
+2026-12-08 21:58:52,252 Treino 154/3675 blocos | 36707/335202 ativo-pregões | decorrido 0h19m11s | ETA 2h36m04s
+2026-12-08 21:59:26,027 Treino 159/3675 blocos | 37967/335202 ativo-pregões | decorrido 0h19m45s | ETA 2h34m40s
+2026-12-08 21:59:54,921 Treino 165/3675 blocos | 39227/335202 ativo-pregões | decorrido 0h20m14s | ETA 2h32m42s
+2026-12-08 22:00:26,905 Treino 167/3675 blocos | 39731/335202 ativo-pregões | decorrido 0h20m46s | ETA 2h34m28s
+2026-12-08 22:00:59,396 Treino 172/3675 blocos | 40980/335202 ativo-pregões | decorrido 0h21m18s | ETA 2h33m01s
+2026-12-08 22:01:27,563 Treino 177/3675 blocos | 42240/335202 ativo-pregões | decorrido 0h21m46s | ETA 2h31m04s
+2026-12-08 22:01:59,090 Treino 179/3675 blocos | 42744/335202 ativo-pregões | decorrido 0h22m18s | ETA 2h32m37s
+2026-12-08 22:02:30,380 Treino 184/3675 blocos | 44004/335202 ativo-pregões | decorrido 0h22m49s | ETA 2h31m04s
+2026-12-08 22:02:57,646 Treino 190/3675 blocos | 45261/335202 ativo-pregões | decorrido 0h23m17s | ETA 2h29m09s
+2026-12-08 22:03:30,866 Treino 192/3675 blocos | 45757/335202 ativo-pregões | decorrido 0h23m50s | ETA 2h30m47s
+2026-12-08 22:04:00,190 Treino 197/3675 blocos | 47017/335202 ativo-pregões | decorrido 0h24m19s | ETA 2h29m06s
+2026-12-08 22:04:20,430 Treino 200/3675 blocos | 47773/335202 ativo-pregões | decorrido 0h24m39s | ETA 2h28m23s
+2026-12-08 22:04:46,311 Treino 203/3675 blocos | 48529/335202 ativo-pregões | decorrido 0h25m05s | ETA 2h28m14s
+2026-12-08 22:05:06,671 Treino 207/3675 blocos | 49285/335202 ativo-pregões | decorrido 0h25m26s | ETA 2h27m33s
+2026-12-08 22:05:32,010 Treino 210/3675 blocos | 50041/335202 ativo-pregões | decorrido 0h25m51s | ETA 2h27m20s
+2026-12-08 22:05:52,783 Treino 213/3675 blocos | 50786/335202 ativo-pregões | decorrido 0h26m12s | ETA 2h26m44s
+2026-12-08 22:06:17,962 Treino 216/3675 blocos | 51542/335202 ativo-pregões | decorrido 0h26m37s | ETA 2h26m30s
+2026-12-08 22:06:38,693 Treino 219/3675 blocos | 52298/335202 ativo-pregões | decorrido 0h26m58s | ETA 2h25m52s
+2026-12-08 22:07:04,694 Treino 222/3675 blocos | 53054/335202 ativo-pregões | decorrido 0h27m24s | ETA 2h25m43s
+2026-12-08 22:07:24,830 Treino 225/3675 blocos | 53810/335202 ativo-pregões | decorrido 0h27m44s | ETA 2h25m02s
+2026-12-08 22:07:50,882 Treino 229/3675 blocos | 54566/335202 ativo-pregões | decorrido 0h28m10s | ETA 2h24m53s
+2026-12-08 22:08:21,545 Treino 234/3675 blocos | 55815/335202 ativo-pregões | decorrido 0h28m40s | ETA 2h23m34s
+2026-12-08 22:08:52,404 Treino 236/3675 blocos | 56319/335202 ativo-pregões | decorrido 0h29m11s | ETA 2h24m34s
+2026-12-08 22:09:23,031 Treino 241/3675 blocos | 57579/335202 ativo-pregões | decorrido 0h29m42s | ETA 2h23m14s
+2026-12-08 22:09:54,317 Treino 246/3675 blocos | 58839/335202 ativo-pregões | decorrido 0h30m13s | ETA 2h21m58s
+2026-12-08 22:10:24,683 Treino 249/3675 blocos | 59343/335202 ativo-pregões | decorrido 0h30m44s | ETA 2h22m52s
+2026-12-08 22:10:53,963 Treino 254/3675 blocos | 60592/335202 ativo-pregões | decorrido 0h31m13s | ETA 2h21m30s
+2026-12-08 22:11:14,641 Treino 258/3675 blocos | 61600/335202 ativo-pregões | decorrido 0h31m34s | ETA 2h20m12s
+2026-12-08 22:11:40,452 Treino 260/3675 blocos | 62104/335202 ativo-pregões | decorrido 0h31m59s | ETA 2h20m42s
+2026-12-08 22:12:00,937 Treino 264/3675 blocos | 63112/335202 ativo-pregões | decorrido 0h32m20s | ETA 2h19m25s
+2026-12-08 22:12:26,862 Treino 266/3675 blocos | 63616/335202 ativo-pregões | decorrido 0h32m46s | ETA 2h19m54s
+2026-12-08 22:12:46,887 Treino 270/3675 blocos | 64372/335202 ativo-pregões | decorrido 0h33m06s | ETA 2h19m16s
+2026-12-08 22:13:12,715 Treino 273/3675 blocos | 65128/335202 ativo-pregões | decorrido 0h33m32s | ETA 2h19m03s
+2026-12-08 22:13:33,363 Treino 276/3675 blocos | 65873/335202 ativo-pregões | decorrido 0h33m52s | ETA 2h18m31s
+2026-12-08 22:13:58,970 Treino 279/3675 blocos | 66629/335202 ativo-pregões | decorrido 0h34m18s | ETA 2h18m16s
+2026-12-08 22:14:19,737 Treino 282/3675 blocos | 67385/335202 ativo-pregões | decorrido 0h34m39s | ETA 2h17m43s
+2026-12-08 22:14:44,759 Treino 285/3675 blocos | 68141/335202 ativo-pregões | decorrido 0h35m04s | ETA 2h17m26s
+2026-12-08 22:15:05,805 Treino 288/3675 blocos | 68897/335202 ativo-pregões | decorrido 0h35m25s | ETA 2h16m54s
+2026-12-08 22:15:30,892 Treino 292/3675 blocos | 69653/335202 ativo-pregões | decorrido 0h35m50s | ETA 2h16m37s
+2026-12-08 22:15:50,894 Treino 295/3675 blocos | 70406/335202 ativo-pregões | decorrido 0h36m10s | ETA 2h16m02s
+2026-12-08 22:16:17,251 Treino 298/3675 blocos | 71154/335202 ativo-pregões | decorrido 0h36m36s | ETA 2h15m51s
+2026-12-08 22:16:37,272 Treino 302/3675 blocos | 72162/335202 ativo-pregões | decorrido 0h36m56s | ETA 2h14m39s
+2026-12-08 22:17:03,438 Treino 304/3675 blocos | 72666/335202 ativo-pregões | decorrido 0h37m22s | ETA 2h15m03s
+2026-12-08 22:17:23,519 Treino 308/3675 blocos | 73674/335202 ativo-pregões | decorrido 0h37m42s | ETA 2h13m52s
+2026-12-08 22:17:50,150 Treino 310/3675 blocos | 74178/335202 ativo-pregões | decorrido 0h38m09s | ETA 2h14m16s
+2026-12-08 22:18:23,973 Treino 316/3675 blocos | 75435/335202 ativo-pregões | decorrido 0h38m43s | ETA 2h13m20s
+2026-12-08 22:18:54,389 Treino 320/3675 blocos | 76435/335202 ativo-pregões | decorrido 0h39m13s | ETA 2h12m48s
+2026-12-08 22:19:20,092 Treino 323/3675 blocos | 77191/335202 ativo-pregões | decorrido 0h39m39s | ETA 2h12m33s
+2026-12-08 22:19:40,651 Treino 326/3675 blocos | 77947/335202 ativo-pregões | decorrido 0h40m00s | ETA 2h12m01s
+2026-12-08 22:20:05,900 Treino 329/3675 blocos | 78703/335202 ativo-pregões | decorrido 0h40m25s | ETA 2h11m44s
+2026-12-08 22:20:26,611 Treino 333/3675 blocos | 79459/335202 ativo-pregões | decorrido 0h40m46s | ETA 2h11m12s
+2026-12-08 22:20:50,969 Treino 337/3675 blocos | 80293/335202 ativo-pregões | decorrido 0h41m10s | ETA 2h10m42s
+2026-12-08 22:21:12,406 Treino 339/3675 blocos | 80794/335202 ativo-pregões | decorrido 0h41m31s | ETA 2h10m46s
+2026-12-08 22:21:37,256 Treino 343/3675 blocos | 81802/335202 ativo-pregões | decorrido 0h41m56s | ETA 2h09m55s
+2026-12-08 22:21:58,940 Treino 345/3675 blocos | 82306/335202 ativo-pregões | decorrido 0h42m18s | ETA 2h09m59s
+2026-12-08 22:22:23,083 Treino 349/3675 blocos | 83314/335202 ativo-pregões | decorrido 0h42m42s | ETA 2h09m07s
+2026-12-08 22:22:45,318 Treino 351/3675 blocos | 83818/335202 ativo-pregões | decorrido 0h43m04s | ETA 2h09m12s
+2026-12-08 22:23:09,312 Treino 356/3675 blocos | 84826/335202 ativo-pregões | decorrido 0h43m28s | ETA 2h08m20s
+2026-12-08 22:23:30,430 Treino 358/3675 blocos | 85327/335202 ativo-pregões | decorrido 0h43m49s | ETA 2h08m21s
+2026-12-08 22:23:55,994 Treino 362/3675 blocos | 86327/335202 ativo-pregões | decorrido 0h44m15s | ETA 2h07m35s
+2026-12-08 22:24:16,789 Treino 364/3675 blocos | 86831/335202 ativo-pregões | decorrido 0h44m36s | ETA 2h07m35s
+2026-12-08 22:24:41,911 Treino 368/3675 blocos | 87839/335202 ativo-pregões | decorrido 0h45m01s | ETA 2h06m47s
+2026-12-08 22:25:03,061 Treino 371/3675 blocos | 88427/335202 ativo-pregões | decorrido 0h45m22s | ETA 2h06m37s
+2026-12-08 22:25:25,310 Treino 374/3675 blocos | 88931/335202 ativo-pregões | decorrido 0h45m44s | ETA 2h06m40s
+2026-12-08 22:25:48,544 Treino 378/3675 blocos | 89939/335202 ativo-pregões | decorrido 0h46m07s | ETA 2h05m48s
+2026-12-08 22:26:10,233 Treino 380/3675 blocos | 90432/335202 ativo-pregões | decorrido 0h46m29s | ETA 2h05m50s
+2026-12-08 22:26:34,712 Treino 384/3675 blocos | 91440/335202 ativo-pregões | decorrido 0h46m54s | ETA 2h05m01s
+2026-12-08 22:26:55,432 Treino 387/3675 blocos | 91944/335202 ativo-pregões | decorrido 0h47m14s | ETA 2h05m00s
+2026-12-08 22:27:19,804 Treino 392/3675 blocos | 93148/335202 ativo-pregões | decorrido 0h47m39s | ETA 2h03m49s
+2026-12-08 22:27:41,805 Treino 393/3675 blocos | 93400/335202 ativo-pregões | decorrido 0h48m01s | ETA 2h04m19s
+2026-12-08 22:28:04,063 Treino 400/3675 blocos | 94568/335202 ativo-pregões | decorrido 0h48m23s | ETA 2h03m08s
+2026-12-08 22:28:26,713 Treino 402/3675 blocos | 95069/335202 ativo-pregões | decorrido 0h48m46s | ETA 2h03m11s
+2026-12-08 22:28:52,003 Treino 407/3675 blocos | 96329/335202 ativo-pregões | decorrido 0h49m11s | ETA 2h01m58s
+2026-12-08 22:29:12,830 Treino 408/3675 blocos | 96581/335202 ativo-pregões | decorrido 0h49m32s | ETA 2h02m23s
+2026-12-08 22:29:38,165 Treino 413/3675 blocos | 97841/335202 ativo-pregões | decorrido 0h49m57s | ETA 2h01m12s
+2026-12-08 22:29:59,494 Treino 414/3675 blocos | 98093/335202 ativo-pregões | decorrido 0h50m18s | ETA 2h01m37s
+2026-12-08 22:30:24,594 Treino 421/3675 blocos | 99353/335202 ativo-pregões | decorrido 0h50m44s | ETA 2h00m26s
+2026-12-08 22:30:57,467 Treino 423/3675 blocos | 99762/335202 ativo-pregões | decorrido 0h51m16s | ETA 2h01m01s
+2026-12-08 22:31:23,535 Treino 429/3675 blocos | 101274/335202 ativo-pregões | decorrido 0h51m42s | ETA 1h59m27s
+2026-12-08 22:31:43,550 Treino 429/3675 blocos | 101274/335202 ativo-pregões | decorrido 0h52m02s | ETA 2h00m13s
+2026-12-08 22:32:09,264 Treino 435/3675 blocos | 102786/335202 ativo-pregões | decorrido 0h52m28s | ETA 1h58m39s
+2026-12-08 22:32:29,276 Treino 435/3675 blocos | 102786/335202 ativo-pregões | decorrido 0h52m48s | ETA 1h59m24s
+2026-12-08 22:32:54,884 Treino 444/3675 blocos | 104357/335202 ativo-pregões | decorrido 0h53m14s | ETA 1h57m46s
+2026-12-08 22:33:14,898 Treino 444/3675 blocos | 104357/335202 ativo-pregões | decorrido 0h53m34s | ETA 1h58m30s
+2026-12-08 22:33:41,266 Treino 450/3675 blocos | 105869/335202 ativo-pregões | decorrido 0h54m00s | ETA 1h56m59s
+2026-12-08 22:34:01,279 Treino 450/3675 blocos | 105869/335202 ativo-pregões | decorrido 0h54m20s | ETA 1h57m43s
+2026-12-08 22:34:27,870 Treino 456/3675 blocos | 107381/335202 ativo-pregões | decorrido 0h54m47s | ETA 1h56m14s
+2026-12-08 22:34:47,885 Treino 456/3675 blocos | 107381/335202 ativo-pregões | decorrido 0h55m07s | ETA 1h56m56s
+2026-12-08 22:35:13,238 Treino 463/3675 blocos | 108890/335202 ativo-pregões | decorrido 0h55m32s | ETA 1h55m26s
+2026-12-08 22:35:33,253 Treino 463/3675 blocos | 108890/335202 ativo-pregões | decorrido 0h55m52s | ETA 1h56m08s
+2026-12-08 22:35:58,986 Treino 469/3675 blocos | 110394/335202 ativo-pregões | decorrido 0h56m18s | ETA 1h54m39s
+2026-12-08 22:36:21,784 Treino 471/3675 blocos | 110898/335202 ativo-pregões | decorrido 0h56m41s | ETA 1h54m39s
+2026-12-08 22:36:45,440 Treino 480/3675 blocos | 112465/335202 ativo-pregões | decorrido 0h57m04s | ETA 1h53m02s
+2026-12-08 22:37:07,765 Treino 483/3675 blocos | 113221/335202 ativo-pregões | decorrido 0h57m27s | ETA 1h52m38s
+2026-12-08 22:37:31,697 Treino 486/3675 blocos | 113969/335202 ativo-pregões | decorrido 0h57m51s | ETA 1h52m18s
+2026-12-08 22:37:53,401 Treino 489/3675 blocos | 114725/335202 ativo-pregões | decorrido 0h58m12s | ETA 1h51m52s
+2026-12-08 22:38:15,853 Treino 493/3675 blocos | 115316/335202 ativo-pregões | decorrido 0h58m35s | ETA 1h51m42s
+2026-12-08 22:38:52,378 Treino 498/3675 blocos | 116480/335202 ativo-pregões | decorrido 0h59m11s | ETA 1h51m09s
+2026-12-08 22:39:22,557 Treino 506/3675 blocos | 117740/335202 ativo-pregões | decorrido 0h59m41s | ETA 1h50m15s
+2026-12-08 22:39:50,139 Treino 509/3675 blocos | 118389/335202 ativo-pregões | decorrido 1h00m09s | ETA 1h50m10s
+2026-12-08 22:40:16,129 Treino 513/3675 blocos | 119397/335202 ativo-pregões | decorrido 1h00m35s | ETA 1h49m31s
+2026-12-08 22:40:36,612 Treino 515/3675 blocos | 119901/335202 ativo-pregões | decorrido 1h00m56s | ETA 1h49m24s
+2026-12-08 22:41:02,445 Treino 519/3675 blocos | 120909/335202 ativo-pregões | decorrido 1h01m21s | ETA 1h48m45s
+2026-12-08 22:41:23,236 Treino 524/3675 blocos | 121413/335202 ativo-pregões | decorrido 1h01m42s | ETA 1h48m39s
+2026-12-08 22:41:47,977 Treino 529/3675 blocos | 122566/335202 ativo-pregões | decorrido 1h02m07s | ETA 1h47m46s
+2026-12-08 22:42:07,992 Treino 529/3675 blocos | 122566/335202 ativo-pregões | decorrido 1h02m27s | ETA 1h48m21s
+2026-12-08 22:42:34,363 Treino 535/3675 blocos | 124078/335202 ativo-pregões | decorrido 1h02m53s | ETA 1h47m01s
+2026-12-08 22:42:54,377 Treino 535/3675 blocos | 124078/335202 ativo-pregões | decorrido 1h03m13s | ETA 1h47m35s
+2026-12-08 22:43:20,823 Treino 541/3675 blocos | 125590/335202 ativo-pregões | decorrido 1h03m40s | ETA 1h46m16s
+2026-12-08 22:43:40,876 Treino 544/3675 blocos | 125590/335202 ativo-pregões | decorrido 1h04m00s | ETA 1h46m49s
+2026-12-08 22:44:18,385 Treino 550/3675 blocos | 126995/335202 ativo-pregões | decorrido 1h04m37s | ETA 1h45m57s
+2026-12-08 22:44:42,787 Treino 555/3675 blocos | 128255/335202 ativo-pregões | decorrido 1h05m02s | ETA 1h44m56s
+2026-12-08 22:45:04,549 Treino 556/3675 blocos | 128507/335202 ativo-pregões | decorrido 1h05m23s | ETA 1h45m11s
+2026-12-08 22:45:29,467 Treino 561/3675 blocos | 129767/335202 ativo-pregões | decorrido 1h05m48s | ETA 1h44m11s
+2026-12-08 22:46:00,860 Treino 566/3675 blocos | 130333/335202 ativo-pregões | decorrido 1h06m20s | ETA 1h44m16s
+2026-12-08 22:46:28,435 Treino 571/3675 blocos | 131590/335202 ativo-pregões | decorrido 1h06m47s | ETA 1h43m21s
+2026-12-08 22:46:52,046 Treino 573/3675 blocos | 132094/335202 ativo-pregões | decorrido 1h07m11s | ETA 1h43m18s
+2026-12-08 22:47:14,778 Treino 577/3675 blocos | 133100/335202 ativo-pregões | decorrido 1h07m34s | ETA 1h42m35s
+2026-12-08 22:47:37,716 Treino 588/3675 blocos | 134258/335202 ativo-pregões | decorrido 1h07m57s | ETA 1h41m42s
+2026-12-08 22:48:15,909 Treino 593/3675 blocos | 135518/335202 ativo-pregões | decorrido 1h08m35s | ETA 1h41m03s
+2026-12-08 22:48:42,245 Treino 599/3675 blocos | 137030/335202 ativo-pregões | decorrido 1h09m01s | ETA 1h39m49s
+2026-12-08 22:49:02,261 Treino 599/3675 blocos | 137030/335202 ativo-pregões | decorrido 1h09m21s | ETA 1h40m18s
+2026-12-08 22:49:29,239 Treino 609/3675 blocos | 138542/335202 ativo-pregões | decorrido 1h09m48s | ETA 1h39m05s
+2026-12-08 22:49:56,789 Treino 611/3675 blocos | 138889/335202 ativo-pregões | decorrido 1h10m16s | ETA 1h39m19s
+2026-12-08 22:50:24,188 Treino 616/3675 blocos | 140146/335202 ativo-pregões | decorrido 1h10m43s | ETA 1h38m26s
+2026-12-08 22:50:44,367 Treino 618/3675 blocos | 140650/335202 ativo-pregões | decorrido 1h11m03s | ETA 1h38m17s
+2026-12-08 22:51:10,906 Treino 622/3675 blocos | 141658/335202 ativo-pregões | decorrido 1h11m30s | ETA 1h37m41s
+2026-12-08 22:51:31,700 Treino 625/3675 blocos | 142414/335202 ativo-pregões | decorrido 1h11m51s | ETA 1h37m16s
+2026-12-08 22:51:57,352 Treino 632/3675 blocos | 143253/335202 ativo-pregões | decorrido 1h12m16s | ETA 1h36m50s
+2026-12-08 22:52:19,320 Treino 635/3675 blocos | 144006/335202 ativo-pregões | decorrido 1h12m38s | ETA 1h36m27s
+2026-12-08 22:52:44,468 Treino 638/3675 blocos | 144762/335202 ativo-pregões | decorrido 1h13m03s | ETA 1h36m07s
+2026-12-08 22:53:05,894 Treino 641/3675 blocos | 145518/335202 ativo-pregões | decorrido 1h13m25s | ETA 1h35m42s
+2026-12-08 22:53:30,970 Treino 653/3675 blocos | 146598/335202 ativo-pregões | decorrido 1h13m50s | ETA 1h34m59s
+2026-12-08 22:53:52,649 Treino 656/3675 blocos | 147354/335202 ativo-pregões | decorrido 1h14m12s | ETA 1h34m35s
+2026-12-08 22:54:18,034 Treino 659/3675 blocos | 148110/335202 ativo-pregões | decorrido 1h14m37s | ETA 1h34m15s
+2026-12-08 22:54:39,134 Treino 662/3675 blocos | 148866/335202 ativo-pregões | decorrido 1h14m58s | ETA 1h33m50s
+2026-12-08 22:55:04,008 Treino 665/3675 blocos | 149622/335202 ativo-pregões | decorrido 1h15m23s | ETA 1h33m30s
+2026-12-08 22:55:25,799 Treino 674/3675 blocos | 150378/335202 ativo-pregões | decorrido 1h15m45s | ETA 1h33m06s
+2026-12-08 22:55:50,631 Treino 678/3675 blocos | 151204/335202 ativo-pregões | decorrido 1h16m10s | ETA 1h32m41s
+2026-12-08 22:56:11,813 Treino 680/3675 blocos | 151705/335202 ativo-pregões | decorrido 1h16m31s | ETA 1h32m33s
+2026-12-08 22:56:37,434 Treino 684/3675 blocos | 152713/335202 ativo-pregões | decorrido 1h16m56s | ETA 1h31m57s
+2026-12-08 22:56:57,889 Treino 686/3675 blocos | 153217/335202 ativo-pregões | decorrido 1h17m17s | ETA 1h31m47s
+2026-12-08 22:57:20,037 Treino 696/3675 blocos | 154043/335202 ativo-pregões | decorrido 1h17m39s | ETA 1h31m19s
+2026-12-08 22:57:40,180 Treino 698/3675 blocos | 154547/335202 ativo-pregões | decorrido 1h17m59s | ETA 1h31m10s
+2026-12-08 22:58:03,561 Treino 701/3675 blocos | 155300/335202 ativo-pregões | decorrido 1h18m22s | ETA 1h30m47s
+2026-12-08 22:58:26,700 Treino 704/3675 blocos | 156056/335202 ativo-pregões | decorrido 1h18m46s | ETA 1h30m25s
+2026-12-08 22:58:49,960 Treino 707/3675 blocos | 156812/335202 ativo-pregões | decorrido 1h19m09s | ETA 1h30m02s
+2026-12-08 22:59:13,042 Treino 717/3675 blocos | 157636/335202 ativo-pregões | decorrido 1h19m32s | ETA 1h29m35s
+2026-12-08 22:59:36,211 Treino 720/3675 blocos | 158392/335202 ativo-pregões | decorrido 1h19m55s | ETA 1h29m13s
+2026-12-08 22:59:59,525 Treino 723/3675 blocos | 159145/335202 ativo-pregões | decorrido 1h20m18s | ETA 1h28m51s
+2026-12-08 23:00:21,887 Treino 726/3675 blocos | 159901/335202 ativo-pregões | decorrido 1h20m41s | ETA 1h28m27s
+2026-12-08 23:00:42,371 Treino 728/3675 blocos | 160405/335202 ativo-pregões | decorrido 1h21m01s | ETA 1h28m17s
+2026-12-08 23:01:07,821 Treino 739/3675 blocos | 161435/335202 ativo-pregões | decorrido 1h21m27s | ETA 1h27m40s
+2026-12-08 23:01:28,732 Treino 741/3675 blocos | 161939/335202 ativo-pregões | decorrido 1h21m48s | ETA 1h27m31s
+2026-12-08 23:01:53,407 Treino 745/3675 blocos | 162944/335202 ativo-pregões | decorrido 1h22m12s | ETA 1h26m54s
+2026-12-08 23:02:15,001 Treino 747/3675 blocos | 163448/335202 ativo-pregões | decorrido 1h22m34s | ETA 1h26m46s
+2026-12-08 23:02:39,362 Treino 751/3675 blocos | 164456/335202 ativo-pregões | decorrido 1h22m58s | ETA 1h26m09s
+2026-12-08 23:03:01,513 Treino 759/3675 blocos | 164960/335202 ativo-pregões | decorrido 1h23m20s | ETA 1h26m01s
+2026-12-08 23:03:29,298 Treino 764/3675 blocos | 166154/335202 ativo-pregões | decorrido 1h23m48s | ETA 1h25m16s
+2026-12-08 23:03:50,555 Treino 766/3675 blocos | 166658/335202 ativo-pregões | decorrido 1h24m09s | ETA 1h25m07s
+2026-12-08 23:04:15,015 Treino 770/3675 blocos | 167666/335202 ativo-pregões | decorrido 1h24m34s | ETA 1h24m30s
+2026-12-08 23:04:37,113 Treino 772/3675 blocos | 168170/335202 ativo-pregões | decorrido 1h24m56s | ETA 1h24m22s
+2026-12-08 23:05:00,727 Treino 785/3675 blocos | 169372/335202 ativo-pregões | decorrido 1h25m20s | ETA 1h23m33s
+2026-12-08 23:05:20,735 Treino 785/3675 blocos | 169372/335202 ativo-pregões | decorrido 1h25m40s | ETA 1h23m52s
+2026-12-08 23:05:46,172 Treino 791/3675 blocos | 170884/335202 ativo-pregões | decorrido 1h26m05s | ETA 1h22m47s
+2026-12-08 23:06:06,185 Treino 791/3675 blocos | 170884/335202 ativo-pregões | decorrido 1h26m25s | ETA 1h23m06s
+2026-12-08 23:06:32,355 Treino 800/3675 blocos | 172396/335202 ativo-pregões | decorrido 1h26m51s | ETA 1h22m01s
+2026-12-08 23:06:59,614 Treino 802/3675 blocos | 172793/335202 ativo-pregões | decorrido 1h27m19s | ETA 1h22m04s
+2026-12-08 23:07:28,909 Treino 810/3675 blocos | 174120/335202 ativo-pregões | decorrido 1h27m48s | ETA 1h21m13s
+2026-12-08 23:07:50,480 Treino 813/3675 blocos | 174831/335202 ativo-pregões | decorrido 1h28m09s | ETA 1h20m52s
+2026-12-08 23:08:15,405 Treino 820/3675 blocos | 175587/335202 ativo-pregões | decorrido 1h28m34s | ETA 1h20m31s
+2026-12-08 23:08:49,348 Treino 823/3675 blocos | 176180/335202 ativo-pregões | decorrido 1h29m08s | ETA 1h20m27s
+2026-12-08 23:09:14,755 Treino 829/3675 blocos | 177692/335202 ativo-pregões | decorrido 1h29m34s | ETA 1h19m23s
+2026-12-08 23:09:37,609 Treino 834/3675 blocos | 177944/335202 ativo-pregões | decorrido 1h29m57s | ETA 1h19m29s
+2026-12-08 23:10:01,644 Treino 848/3675 blocos | 179356/335202 ativo-pregões | decorrido 1h30m21s | ETA 1h18m30s
+2026-12-08 23:10:21,649 Treino 848/3675 blocos | 179356/335202 ativo-pregões | decorrido 1h30m41s | ETA 1h18m47s
+2026-12-08 23:10:48,125 Treino 854/3675 blocos | 180868/335202 ativo-pregões | decorrido 1h31m07s | ETA 1h17m45s
+2026-12-08 23:11:08,138 Treino 854/3675 blocos | 180868/335202 ativo-pregões | decorrido 1h31m27s | ETA 1h18m02s
+2026-12-08 23:11:34,502 Treino 861/3675 blocos | 182380/335202 ativo-pregões | decorrido 1h31m53s | ETA 1h17m00s
+2026-12-08 23:11:54,515 Treino 861/3675 blocos | 182380/335202 ativo-pregões | decorrido 1h32m13s | ETA 1h17m17s
+2026-12-08 23:12:21,302 Treino 867/3675 blocos | 183881/335202 ativo-pregões | decorrido 1h32m40s | ETA 1h16m16s
+2026-12-08 23:12:41,680 Treino 869/3675 blocos | 184385/335202 ativo-pregões | decorrido 1h33m01s | ETA 1h16m05s
+2026-12-08 23:13:02,438 Treino 887/3675 blocos | 185246/335202 ativo-pregões | decorrido 1h33m21s | ETA 1h15m34s
+2026-12-08 23:13:27,612 Treino 890/3675 blocos | 185915/335202 ativo-pregões | decorrido 1h33m47s | ETA 1h15m18s
+2026-12-08 23:13:48,535 Treino 893/3675 blocos | 186671/335202 ativo-pregões | decorrido 1h34m07s | ETA 1h14m53s
+2026-12-08 23:14:14,079 Treino 896/3675 blocos | 187427/335202 ativo-pregões | decorrido 1h34m33s | ETA 1h14m33s
+2026-12-08 23:14:35,122 Treino 912/3675 blocos | 188656/335202 ativo-pregões | decorrido 1h34m54s | ETA 1h13m43s
+2026-12-08 23:15:04,597 Treino 915/3675 blocos | 189365/335202 ativo-pregões | decorrido 1h35m24s | ETA 1h13m28s
+2026-12-08 23:15:26,137 Treino 919/3675 blocos | 190373/335202 ativo-pregões | decorrido 1h35m45s | ETA 1h12m51s
+2026-12-08 23:15:50,096 Treino 931/3675 blocos | 190951/335202 ativo-pregões | decorrido 1h36m09s | ETA 1h12m38s
+2026-12-08 23:16:24,172 Treino 935/3675 blocos | 191956/335202 ativo-pregões | decorrido 1h36m43s | ETA 1h12m10s
+2026-12-08 23:16:49,994 Treino 939/3675 blocos | 192964/335202 ativo-pregões | decorrido 1h37m09s | ETA 1h11m36s
+2026-12-08 23:17:11,315 Treino 952/3675 blocos | 193794/335202 ativo-pregões | decorrido 1h37m30s | ETA 1h11m09s
+2026-12-08 23:17:35,101 Treino 955/3675 blocos | 194547/335202 ativo-pregões | decorrido 1h37m54s | ETA 1h10m47s
+2026-12-08 23:17:56,435 Treino 957/3675 blocos | 195051/335202 ativo-pregões | decorrido 1h38m15s | ETA 1h10m36s
+2026-12-08 23:18:21,731 Treino 961/3675 blocos | 196059/335202 ativo-pregões | decorrido 1h38m41s | ETA 1h10m02s
+2026-12-08 23:18:43,124 Treino 973/3675 blocos | 196630/335202 ativo-pregões | decorrido 1h39m02s | ETA 1h09m47s
+2026-12-08 23:19:16,824 Treino 976/3675 blocos | 197383/335202 ativo-pregões | decorrido 1h39m36s | ETA 1h09m32s
+2026-12-08 23:19:39,201 Treino 981/3675 blocos | 198643/335202 ativo-pregões | decorrido 1h39m58s | ETA 1h08m43s
+2026-12-08 23:20:00,979 Treino 986/3675 blocos | 198994/335202 ativo-pregões | decorrido 1h40m20s | ETA 1h08m40s
+2026-12-08 23:20:24,400 Treino 991/3675 blocos | 200251/335202 ativo-pregões | decorrido 1h40m43s | ETA 1h07m52s
+2026-12-08 23:20:44,415 Treino 991/3675 blocos | 200251/335202 ativo-pregões | decorrido 1h41m03s | ETA 1h08m06s
+2026-12-08 23:21:05,768 Treino 1001/3675 blocos | 201625/335202 ativo-pregões | decorrido 1h41m25s | ETA 1h07m11s
+2026-12-08 23:21:35,762 Treino 1014/3675 blocos | 201932/335202 ativo-pregões | decorrido 1h41m55s | ETA 1h07m15s
+2026-12-08 23:22:02,151 Treino 1020/3675 blocos | 203397/335202 ativo-pregões | decorrido 1h42m21s | ETA 1h06m19s
+2026-12-08 23:22:22,164 Treino 1020/3675 blocos | 203397/335202 ativo-pregões | decorrido 1h42m41s | ETA 1h06m32s
+2026-12-08 23:22:48,427 Treino 1036/3675 blocos | 204909/335202 ativo-pregões | decorrido 1h43m07s | ETA 1h05m34s
+2026-12-08 23:23:14,027 Treino 1038/3675 blocos | 205366/335202 ativo-pregões | decorrido 1h43m33s | ETA 1h05m28s
+2026-12-08 23:23:34,849 Treino 1042/3675 blocos | 206371/335202 ativo-pregões | decorrido 1h43m54s | ETA 1h04m51s
+2026-12-08 23:23:59,611 Treino 1044/3675 blocos | 206875/335202 ativo-pregões | decorrido 1h44m19s | ETA 1h04m42s
+2026-12-08 23:24:20,812 Treino 1058/3675 blocos | 207883/335202 ativo-pregões | decorrido 1h44m40s | ETA 1h04m06s
+2026-12-08 23:24:44,523 Treino 1061/3675 blocos | 208589/335202 ativo-pregões | decorrido 1h45m03s | ETA 1h03m46s
+2026-12-08 23:25:07,604 Treino 1064/3675 blocos | 209345/335202 ativo-pregões | decorrido 1h45m27s | ETA 1h03m23s
+2026-12-08 23:25:30,550 Treino 1068/3675 blocos | 210101/335202 ativo-pregões | decorrido 1h45m49s | ETA 1h03m00s
+2026-12-08 23:25:54,653 Treino 1071/3675 blocos | 210857/335202 ativo-pregões | decorrido 1h46m14s | ETA 1h02m38s
+2026-12-08 23:26:17,049 Treino 1074/3675 blocos | 211602/335202 ativo-pregões | decorrido 1h46m36s | ETA 1h02m16s
+2026-12-08 23:26:41,218 Treino 1077/3675 blocos | 212358/335202 ativo-pregões | decorrido 1h47m00s | ETA 1h01m54s
+2026-12-08 23:27:03,468 Treino 1090/3675 blocos | 213114/335202 ativo-pregões | decorrido 1h47m22s | ETA 1h01m30s
+2026-12-08 23:27:31,358 Treino 1093/3675 blocos | 213774/335202 ativo-pregões | decorrido 1h47m50s | ETA 1h01m15s
+2026-12-08 23:27:55,752 Treino 1097/3675 blocos | 214774/335202 ativo-pregões | decorrido 1h48m15s | ETA 1h00m41s
+2026-12-08 23:28:16,882 Treino 1109/3675 blocos | 215278/335202 ativo-pregões | decorrido 1h48m36s | ETA 1h00m30s
+2026-12-08 23:28:41,494 Treino 1114/3675 blocos | 216434/335202 ativo-pregões | decorrido 1h49m00s | ETA 0h59m49s
+2026-12-08 23:29:02,272 Treino 1116/3675 blocos | 216938/335202 ativo-pregões | decorrido 1h49m21s | ETA 0h59m37s
+2026-12-08 23:29:22,755 Treino 1128/3675 blocos | 217741/335202 ativo-pregões | decorrido 1h49m42s | ETA 0h59m10s
+2026-12-08 23:29:48,241 Treino 1135/3675 blocos | 218618/335202 ativo-pregões | decorrido 1h50m07s | ETA 0h58m43s
+2026-12-08 23:30:14,473 Treino 1138/3675 blocos | 219371/335202 ativo-pregões | decorrido 1h50m33s | ETA 0h58m22s
+2026-12-08 23:30:34,538 Treino 1141/3675 blocos | 220127/335202 ativo-pregões | decorrido 1h50m53s | ETA 0h57m58s
+2026-12-08 23:31:00,790 Treino 1163/3675 blocos | 220931/335202 ativo-pregões | decorrido 1h51m20s | ETA 0h57m35s
+2026-12-08 23:31:39,512 Treino 1167/3675 blocos | 221939/335202 ativo-pregões | decorrido 1h51m58s | ETA 0h57m08s
+2026-12-08 23:32:04,659 Treino 1181/3675 blocos | 223021/335202 ativo-pregões | decorrido 1h52m24s | ETA 0h56m32s
+2026-12-08 23:32:26,036 Treino 1183/3675 blocos | 223525/335202 ativo-pregões | decorrido 1h52m45s | ETA 0h56m20s
+2026-12-08 23:32:51,105 Treino 1187/3675 blocos | 224530/335202 ativo-pregões | decorrido 1h53m10s | ETA 0h55m47s
+2026-12-08 23:33:12,167 Treino 1189/3675 blocos | 225034/335202 ativo-pregões | decorrido 1h53m31s | ETA 0h55m34s
+2026-12-08 23:33:35,341 Treino 1206/3675 blocos | 225941/335202 ativo-pregões | decorrido 1h53m54s | ETA 0h55m05s
+2026-12-08 23:33:58,595 Treino 1209/3675 blocos | 226697/335202 ativo-pregões | decorrido 1h54m18s | ETA 0h54m42s
+2026-12-08 23:34:21,521 Treino 1212/3675 blocos | 227453/335202 ativo-pregões | decorrido 1h54m40s | ETA 0h54m19s
+2026-12-08 23:34:44,817 Treino 1227/3675 blocos | 228305/335202 ativo-pregões | decorrido 1h55m04s | ETA 0h53m52s
+2026-12-08 23:35:07,195 Treino 1230/3675 blocos | 229058/335202 ativo-pregões | decorrido 1h55m26s | ETA 0h53m29s
+2026-12-08 23:35:31,092 Treino 1233/3675 blocos | 229814/335202 ativo-pregões | decorrido 1h55m50s | ETA 0h53m07s
+2026-12-08 23:35:53,456 Treino 1242/3675 blocos | 230682/335202 ativo-pregões | decorrido 1h56m12s | ETA 0h52m39s
+2026-12-08 23:36:16,243 Treino 1245/3675 blocos | 231435/335202 ativo-pregões | decorrido 1h56m35s | ETA 0h52m16s
+2026-12-08 23:36:40,164 Treino 1248/3675 blocos | 232191/335202 ativo-pregões | decorrido 1h56m59s | ETA 0h51m54s
+2026-12-08 23:37:02,457 Treino 1269/3675 blocos | 232992/335202 ativo-pregões | decorrido 1h57m21s | ETA 0h51m29s
+2026-12-08 23:37:36,723 Treino 1272/3675 blocos | 233687/335202 ativo-pregões | decorrido 1h57m56s | ETA 0h51m13s
+2026-12-08 23:37:58,661 Treino 1276/3675 blocos | 234695/335202 ativo-pregões | decorrido 1h58m18s | ETA 0h50m39s
+2026-12-08 23:38:23,592 Treino 1279/3675 blocos | 235199/335202 ativo-pregões | decorrido 1h58m42s | ETA 0h50m28s
+2026-12-08 23:38:43,714 Treino 1283/3675 blocos | 236196/335202 ativo-pregões | decorrido 1h59m03s | ETA 0h49m54s
+2026-12-08 23:39:10,059 Treino 1285/3675 blocos | 236700/335202 ativo-pregões | decorrido 1h59m29s | ETA 0h49m43s
+2026-12-08 23:39:30,221 Treino 1310/3675 blocos | 237755/335202 ativo-pregões | decorrido 1h59m49s | ETA 0h49m06s
+2026-12-08 23:39:54,119 Treino 1313/3675 blocos | 238464/335202 ativo-pregões | decorrido 2h00m13s | ETA 0h48m46s
+2026-12-08 23:40:17,169 Treino 1316/3675 blocos | 239220/335202 ativo-pregões | decorrido 2h00m36s | ETA 0h48m23s
+2026-12-08 23:40:41,154 Treino 1331/3675 blocos | 240031/335202 ativo-pregões | decorrido 2h01m00s | ETA 0h47m58s
+2026-12-08 23:41:09,701 Treino 1335/3675 blocos | 240992/335202 ativo-pregões | decorrido 2h01m29s | ETA 0h47m29s
+2026-12-08 23:41:38,358 Treino 1338/3675 blocos | 241551/335202 ativo-pregões | decorrido 2h01m57s | ETA 0h47m17s
+2026-12-08 23:42:00,256 Treino 1345/3675 blocos | 242811/335202 ativo-pregões | decorrido 2h02m19s | ETA 0h46m32s
+2026-12-08 23:42:22,577 Treino 1347/3675 blocos | 243307/335202 ativo-pregões | decorrido 2h02m41s | ETA 0h46m20s
+2026-12-08 23:42:42,581 Treino 1364/3675 blocos | 244125/335202 ativo-pregões | decorrido 2h03m01s | ETA 0h45m54s
+2026-12-08 23:43:08,074 Treino 1368/3675 blocos | 245066/335202 ativo-pregões | decorrido 2h03m27s | ETA 0h45m24s
+2026-12-08 23:43:29,182 Treino 1370/3675 blocos | 245570/335202 ativo-pregões | decorrido 2h03m48s | ETA 0h45m11s
+2026-12-08 23:43:53,791 Treino 1388/3675 blocos | 246661/335202 ativo-pregões | decorrido 2h04m13s | ETA 0h44m35s
+2026-12-08 23:44:29,367 Treino 1390/3675 blocos | 247128/335202 ativo-pregões | decorrido 2h04m48s | ETA 0h44m28s
+2026-12-08 23:44:54,010 Treino 1410/3675 blocos | 248435/335202 ativo-pregões | decorrido 2h05m13s | ETA 0h43m44s
+2026-12-08 23:45:16,306 Treino 1413/3675 blocos | 249095/335202 ativo-pregões | decorrido 2h05m35s | ETA 0h43m24s
+2026-12-08 23:45:40,513 Treino 1423/3675 blocos | 249851/335202 ativo-pregões | decorrido 2h05m59s | ETA 0h43m02s
+2026-12-08 23:46:02,001 Treino 1441/3675 blocos | 250795/335202 ativo-pregões | decorrido 2h06m21s | ETA 0h42m31s
+2026-12-08 23:46:28,488 Treino 1443/3675 blocos | 251296/335202 ativo-pregões | decorrido 2h06m47s | ETA 0h42m20s
+2026-12-08 23:46:48,512 Treino 1461/3675 blocos | 252391/335202 ativo-pregões | decorrido 2h07m07s | ETA 0h41m42s
+2026-12-08 23:47:13,805 Treino 1463/3675 blocos | 252892/335202 ativo-pregões | decorrido 2h07m33s | ETA 0h41m30s
+2026-12-08 23:47:34,209 Treino 1481/3675 blocos | 253955/335202 ativo-pregões | decorrido 2h07m53s | ETA 0h40m54s
+2026-12-08 23:47:59,393 Treino 1483/3675 blocos | 254459/335202 ativo-pregões | decorrido 2h08m18s | ETA 0h40m42s
+2026-12-08 23:48:20,258 Treino 1500/3675 blocos | 255464/335202 ativo-pregões | decorrido 2h08m39s | ETA 0h40m09s
+2026-12-08 23:48:46,193 Treino 1503/3675 blocos | 256023/335202 ativo-pregões | decorrido 2h09m05s | ETA 0h39m55s
+2026-12-08 23:49:06,469 Treino 1506/3675 blocos | 256776/335202 ativo-pregões | decorrido 2h09m25s | ETA 0h39m31s
+2026-12-08 23:49:32,956 Treino 1510/3675 blocos | 257532/335202 ativo-pregões | decorrido 2h09m52s | ETA 0h39m10s
+2026-12-08 23:49:55,915 Treino 1514/3675 blocos | 258529/335202 ativo-pregões | decorrido 2h10m15s | ETA 0h38m37s
+2026-12-08 23:50:18,932 Treino 1531/3675 blocos | 259326/335202 ativo-pregões | decorrido 2h10m38s | ETA 0h38m13s
+2026-12-08 23:50:42,692 Treino 1534/3675 blocos | 260082/335202 ativo-pregões | decorrido 2h11m02s | ETA 0h37m50s
+2026-12-08 23:51:03,819 Treino 1537/3675 blocos | 260830/335202 ativo-pregões | decorrido 2h11m23s | ETA 0h37m27s
+2026-12-08 23:51:24,500 Treino 1553/3675 blocos | 261375/335202 ativo-pregões | decorrido 2h11m43s | ETA 0h37m12s
+2026-12-08 23:51:48,526 Treino 1556/3675 blocos | 262123/335202 ativo-pregões | decorrido 2h12m07s | ETA 0h36m50s
+2026-12-08 23:52:14,931 Treino 1574/3675 blocos | 263172/335202 ativo-pregões | decorrido 2h12m34s | ETA 0h36m17s
+2026-12-08 23:52:36,934 Treino 1577/3675 blocos | 263920/335202 ativo-pregões | decorrido 2h12m56s | ETA 0h35m54s
+2026-12-08 23:52:59,814 Treino 1594/3675 blocos | 264547/335202 ativo-pregões | decorrido 2h13m19s | ETA 0h35m36s
+2026-12-08 23:53:20,062 Treino 1598/3675 blocos | 265547/335202 ativo-pregões | decorrido 2h13m39s | ETA 0h35m03s
+2026-12-08 23:53:44,593 Treino 1629/3675 blocos | 266202/335202 ativo-pregões | decorrido 2h14m03s | ETA 0h34m45s
+2026-12-08 23:54:19,813 Treino 1633/3675 blocos | 267210/335202 ativo-pregões | decorrido 2h14m39s | ETA 0h34m15s
+2026-12-08 23:54:42,121 Treino 1642/3675 blocos | 268313/335202 ativo-pregões | decorrido 2h15m01s | ETA 0h33m39s
+2026-12-08 23:55:07,137 Treino 1643/3675 blocos | 268562/335202 ativo-pregões | decorrido 2h15m26s | ETA 0h33m36s
+2026-12-08 23:55:28,466 Treino 1674/3675 blocos | 270037/335202 ativo-pregões | decorrido 2h15m47s | ETA 0h32m46s
+2026-12-08 23:55:48,479 Treino 1674/3675 blocos | 270037/335202 ativo-pregões | decorrido 2h16m07s | ETA 0h32m51s
+2026-12-08 23:56:10,914 Treino 1693/3675 blocos | 271025/335202 ativo-pregões | decorrido 2h16m30s | ETA 0h32m19s
+2026-12-08 23:56:32,367 Treino 1696/3675 blocos | 271758/335202 ativo-pregões | decorrido 2h16m51s | ETA 0h31m57s
+2026-12-08 23:56:57,189 Treino 1714/3675 blocos | 272514/335202 ativo-pregões | decorrido 2h17m16s | ETA 0h31m34s
+2026-12-08 23:57:26,560 Treino 1720/3675 blocos | 273309/335202 ativo-pregões | decorrido 2h17m45s | ETA 0h31m11s
+2026-12-08 23:58:05,480 Treino 1725/3675 blocos | 274566/335202 ativo-pregões | decorrido 2h18m24s | ETA 0h30m34s
+2026-12-08 23:58:29,393 Treino 1743/3675 blocos | 275717/335202 ativo-pregões | decorrido 2h18m48s | ETA 0h29m56s
+2026-12-08 23:58:50,946 Treino 1766/3675 blocos | 276482/335202 ativo-pregões | decorrido 2h19m10s | ETA 0h29m33s
+2026-12-08 23:59:11,525 Treino 1768/3675 blocos | 276916/335202 ativo-pregões | decorrido 2h19m30s | ETA 0h29m21s
+2026-12-08 23:59:37,215 Treino 1796/3675 blocos | 277924/335202 ativo-pregões | decorrido 2h19m56s | ETA 0h28m50s
+2026-12-08 23:59:57,990 Treino 1800/3675 blocos | 278730/335202 ativo-pregões | decorrido 2h20m17s | ETA 0h28m25s
+2026-12-09 00:00:23,922 Treino 1816/3675 blocos | 279321/335202 ativo-pregões | decorrido 2h20m43s | ETA 0h28m09s
+2026-12-09 00:00:52,049 Treino 1829/3675 blocos | 280980/335202 ativo-pregões | decorrido 2h21m11s | ETA 0h27m14s
+2026-12-09 00:01:17,330 Treino 1832/3675 blocos | 281736/335202 ativo-pregões | decorrido 2h21m36s | ETA 0h26m52s
+2026-12-09 00:01:37,876 Treino 1860/3675 blocos | 282354/335202 ativo-pregões | decorrido 2h21m57s | ETA 0h26m34s
+2026-12-09 00:02:08,579 Treino 1864/3675 blocos | 283177/335202 ativo-pregões | decorrido 2h22m27s | ETA 0h26m10s
+2026-12-09 00:02:32,703 Treino 1877/3675 blocos | 284542/335202 ativo-pregões | decorrido 2h22m52s | ETA 0h25m26s
+2026-12-09 00:03:00,971 Treino 1900/3675 blocos | 284860/335202 ativo-pregões | decorrido 2h23m20s | ETA 0h25m19s
+2026-12-09 00:03:22,971 Treino 1923/3675 blocos | 286239/335202 ativo-pregões | decorrido 2h23m42s | ETA 0h24m34s
+2026-12-09 00:03:46,783 Treino 1926/3675 blocos | 286995/335202 ativo-pregões | decorrido 2h24m06s | ETA 0h24m12s
+2026-12-09 00:04:08,431 Treino 1934/3675 blocos | 287597/335202 ativo-pregões | decorrido 2h24m27s | ETA 0h23m54s
+2026-12-09 00:04:32,194 Treino 1938/3675 blocos | 288602/335202 ativo-pregões | decorrido 2h24m51s | ETA 0h23m23s
+2026-12-09 00:04:52,626 Treino 1958/3675 blocos | 288963/335202 ativo-pregões | decorrido 2h25m12s | ETA 0h23m14s
+2026-12-09 00:05:24,358 Treino 1970/3675 blocos | 289934/335202 ativo-pregões | decorrido 2h25m43s | ETA 0h22m45s
+2026-12-09 00:05:49,092 Treino 1992/3675 blocos | 291351/335202 ativo-pregões | decorrido 2h26m08s | ETA 0h21m59s
+2026-12-09 00:06:09,098 Treino 1992/3675 blocos | 291351/335202 ativo-pregões | decorrido 2h26m28s | ETA 0h22m02s
+2026-12-09 00:06:35,181 Treino 2014/3675 blocos | 292838/335202 ativo-pregões | decorrido 2h26m54s | ETA 0h21m15s
+2026-12-09 00:06:55,194 Treino 2014/3675 blocos | 292838/335202 ativo-pregões | decorrido 2h27m14s | ETA 0h21m18s
+2026-12-09 00:07:21,556 Treino 2036/3675 blocos | 294325/335202 ativo-pregões | decorrido 2h27m40s | ETA 0h20m30s
+2026-12-09 00:07:41,567 Treino 2036/3675 blocos | 294325/335202 ativo-pregões | decorrido 2h28m00s | ETA 0h20m33s
+2026-12-09 00:08:08,390 Treino 2058/3675 blocos | 295784/335202 ativo-pregões | decorrido 2h28m27s | ETA 0h19m47s
+2026-12-09 00:08:32,833 Treino 2083/3675 blocos | 296241/335202 ativo-pregões | decorrido 2h28m52s | ETA 0h19m34s
+2026-12-09 00:09:02,832 Treino 2097/3675 blocos | 297249/335202 ativo-pregões | decorrido 2h29m22s | ETA 0h19m04s
+2026-12-09 00:09:23,045 Treino 2101/3675 blocos | 298257/335202 ativo-pregões | decorrido 2h29m42s | ETA 0h18m32s
+2026-12-09 00:09:53,746 Treino 2126/3675 blocos | 299128/335202 ativo-pregões | decorrido 2h30m13s | ETA 0h18m06s
+2026-12-09 00:10:13,805 Treino 2146/3675 blocos | 299931/335202 ativo-pregões | decorrido 2h30m33s | ETA 0h17m42s
+2026-12-09 00:10:51,811 Treino 2165/3675 blocos | 300852/335202 ativo-pregões | decorrido 2h31m11s | ETA 0h17m15s
+2026-12-09 00:11:12,318 Treino 2182/3675 blocos | 301823/335202 ativo-pregões | decorrido 2h31m31s | ETA 0h16m45s
+2026-12-09 00:11:33,457 Treino 2203/3675 blocos | 302380/335202 ativo-pregões | decorrido 2h31m52s | ETA 0h16m29s
+2026-12-09 00:11:59,375 Treino 2207/3675 blocos | 303304/335202 ativo-pregões | decorrido 2h32m18s | ETA 0h16m01s
+2026-12-09 00:12:19,583 Treino 2229/3675 blocos | 303808/335202 ativo-pregões | decorrido 2h32m38s | ETA 0h15m46s
+2026-12-09 00:12:57,599 Treino 2269/3675 blocos | 305306/335202 ativo-pregões | decorrido 2h33m16s | ETA 0h15m00s
+2026-12-09 00:13:19,699 Treino 2286/3675 blocos | 306460/335202 ativo-pregões | decorrido 2h33m39s | ETA 0h14m24s
+2026-12-09 00:13:43,284 Treino 2288/3675 blocos | 306890/335202 ativo-pregões | decorrido 2h34m02s | ETA 0h14m12s
+2026-12-09 00:14:06,036 Treino 2311/3675 blocos | 308125/335202 ativo-pregões | decorrido 2h34m25s | ETA 0h13m34s
+2026-12-09 00:14:31,265 Treino 2332/3675 blocos | 308426/335202 ativo-pregões | decorrido 2h34m50s | ETA 0h13m26s
+2026-12-09 00:14:56,453 Treino 2366/3675 blocos | 309743/335202 ativo-pregões | decorrido 2h35m15s | ETA 0h12m45s
+2026-12-09 00:15:18,808 Treino 2387/3675 blocos | 310499/335202 ativo-pregões | decorrido 2h35m38s | ETA 0h12m22s
+2026-12-09 00:15:43,144 Treino 2401/3675 blocos | 311516/335202 ativo-pregões | decorrido 2h36m02s | ETA 0h11m51s
+2026-12-09 00:16:04,239 Treino 2422/3675 blocos | 312223/335202 ativo-pregões | decorrido 2h36m23s | ETA 0h11m30s
+2026-12-09 00:16:29,472 Treino 2436/3675 blocos | 313096/335202 ativo-pregões | decorrido 2h36m48s | ETA 0h11m04s
+2026-12-09 00:16:50,117 Treino 2454/3675 blocos | 313348/335202 ativo-pregões | decorrido 2h37m09s | ETA 0h10m57s
+2026-12-09 00:17:14,673 Treino 2477/3675 blocos | 314599/335202 ativo-pregões | decorrido 2h37m34s | ETA 0h10m19s
+2026-12-09 00:17:36,857 Treino 2526/3675 blocos | 315531/335202 ativo-pregões | decorrido 2h37m56s | ETA 0h09m50s
+2026-12-09 00:18:02,993 Treino 2542/3675 blocos | 316184/335202 ativo-pregões | decorrido 2h38m22s | ETA 0h09m31s
+2026-12-09 00:18:29,046 Treino 2581/3675 blocos | 317243/335202 ativo-pregões | decorrido 2h38m48s | ETA 0h08m59s
+2026-12-09 00:18:51,994 Treino 2641/3675 blocos | 318057/335202 ativo-pregões | decorrido 2h39m11s | ETA 0h08m34s
+2026-12-09 00:19:14,698 Treino 2682/3675 blocos | 318747/335202 ativo-pregões | decorrido 2h39m34s | ETA 0h08m14s
+2026-12-09 00:19:41,863 Treino 2724/3675 blocos | 319587/335202 ativo-pregões | decorrido 2h40m01s | ETA 0h07m49s
+2026-12-09 00:20:06,963 Treino 2766/3675 blocos | 320479/335202 ativo-pregões | decorrido 2h40m26s | ETA 0h07m22s
+2026-12-09 00:20:27,978 Treino 2788/3675 blocos | 321174/335202 ativo-pregões | decorrido 2h40m47s | ETA 0h07m01s
+2026-12-09 00:20:49,500 Treino 2829/3675 blocos | 321817/335202 ativo-pregões | decorrido 2h41m08s | ETA 0h06m42s
+2026-12-09 00:21:19,244 Treino 2871/3675 blocos | 322709/335202 ativo-pregões | decorrido 2h41m38s | ETA 0h06m15s
+2026-12-09 00:21:44,249 Treino 2913/3675 blocos | 323601/335202 ativo-pregões | decorrido 2h42m03s | ETA 0h05m48s
+2026-12-09 00:22:04,888 Treino 2935/3675 blocos | 324296/335202 ativo-pregões | decorrido 2h42m24s | ETA 0h05m27s
+2026-12-09 00:22:25,410 Treino 2976/3675 blocos | 324939/335202 ativo-pregões | decorrido 2h42m44s | ETA 0h05m08s
+2026-12-09 00:22:51,899 Treino 3018/3675 blocos | 325831/335202 ativo-pregões | decorrido 2h43m11s | ETA 0h04m41s
+2026-12-09 00:23:22,347 Treino 3060/3675 blocos | 326723/335202 ativo-pregões | decorrido 2h43m41s | ETA 0h04m14s
+2026-12-09 00:23:46,457 Treino 3084/3675 blocos | 327615/335202 ativo-pregões | decorrido 2h44m05s | ETA 0h03m48s
+2026-12-09 00:24:07,378 Treino 3109/3675 blocos | 328251/335202 ativo-pregões | decorrido 2h44m26s | ETA 0h03m28s
+2026-12-09 00:24:30,672 Treino 3169/3675 blocos | 329530/335202 ativo-pregões | decorrido 2h44m50s | ETA 0h02m50s
+2026-12-09 00:24:55,787 Treino 3231/3675 blocos | 330346/335202 ativo-pregões | decorrido 2h45m15s | ETA 0h02m25s
+2026-12-09 00:25:19,128 Treino 3292/3675 blocos | 331029/335202 ativo-pregões | decorrido 2h45m38s | ETA 0h02m05s
+2026-12-09 00:25:46,118 Treino 3375/3675 blocos | 332044/335202 ativo-pregões | decorrido 2h46m05s | ETA 0h01m34s
+2026-12-09 00:26:06,554 Treino 3432/3675 blocos | 332954/335202 ativo-pregões | decorrido 2h46m25s | ETA 0h01m07s
+2026-12-09 00:26:29,864 Treino 3502/3675 blocos | 333590/335202 ativo-pregões | decorrido 2h46m49s | ETA 0h00m48s
+2026-12-09 00:26:49,978 Treino 3651/3675 blocos | 334676/335202 ativo-pregões | decorrido 2h47m09s | ETA 0h00m15s
+2026-12-09 00:27:00,209 Treino 3675/3675 blocos | 335202/335202 ativo-pregões | decorrido 2h47m19s | ETA 0h00m00s
+2026-12-09 00:27:01,295 Série 1/36 SVC_60 iguais | 100/5029 pregões
+2026-12-09 00:27:01,297 Série 1/36 SVC_60 iguais | 200/5029 pregões
+2026-12-09 00:27:01,299 Série 1/36 SVC_60 iguais | 300/5029 pregões
+2026-12-09 00:27:01,301 Série 1/36 SVC_60 iguais | 400/5029 pregões
+2026-12-09 00:27:01,302 Série 1/36 SVC_60 iguais | 500/5029 pregões
+2026-12-09 00:27:01,304 Série 1/36 SVC_60 iguais | 600/5029 pregões
+2026-12-09 00:27:01,305 Série 1/36 SVC_60 iguais | 700/5029 pregões
+2026-12-09 00:27:01,308 Série 1/36 SVC_60 iguais | 800/5029 pregões
+2026-12-09 00:27:01,310 Série 1/36 SVC_60 iguais | 900/5029 pregões
+2026-12-09 00:27:01,317 Série 1/36 SVC_60 iguais | 1000/5029 pregões
+2026-12-09 00:27:01,322 Série 1/36 SVC_60 iguais | 1100/5029 pregões
+2026-12-09 00:27:01,324 Série 1/36 SVC_60 iguais | 1200/5029 pregões
+2026-12-09 00:27:01,325 Série 1/36 SVC_60 iguais | 1300/5029 pregões
+2026-12-09 00:27:01,327 Série 1/36 SVC_60 iguais | 1400/5029 pregões
+2026-12-09 00:27:01,328 Série 1/36 SVC_60 iguais | 1500/5029 pregões
+2026-12-09 00:27:01,329 Série 1/36 SVC_60 iguais | 1600/5029 pregões
+2026-12-09 00:27:01,331 Série 1/36 SVC_60 iguais | 1700/5029 pregões
+2026-12-09 00:27:01,333 Série 1/36 SVC_60 iguais | 1800/5029 pregões
+2026-12-09 00:27:01,335 Série 1/36 SVC_60 iguais | 1900/5029 pregões
+2026-12-09 00:27:01,337 Série 1/36 SVC_60 iguais | 2000/5029 pregões
+2026-12-09 00:27:01,339 Série 1/36 SVC_60 iguais | 2100/5029 pregões
+2026-12-09 00:27:01,341 Série 1/36 SVC_60 iguais | 2200/5029 pregões
+2026-12-09 00:27:01,342 Série 1/36 SVC_60 iguais | 2300/5029 pregões
+2026-12-09 00:27:01,344 Série 1/36 SVC_60 iguais | 2400/5029 pregões
+2026-12-09 00:27:01,346 Série 1/36 SVC_60 iguais | 2500/5029 pregões
+2026-12-09 00:27:01,349 Série 1/36 SVC_60 iguais | 2600/5029 pregões
+2026-12-09 00:27:01,352 Série 1/36 SVC_60 iguais | 2700/5029 pregões
+2026-12-09 00:27:01,355 Série 1/36 SVC_60 iguais | 2800/5029 pregões
+2026-12-09 00:27:01,358 Série 1/36 SVC_60 iguais | 2900/5029 pregões
+2026-12-09 00:27:01,360 Série 1/36 SVC_60 iguais | 3000/5029 pregões
+2026-12-09 00:27:01,361 Série 1/36 SVC_60 iguais | 3100/5029 pregões
+2026-12-09 00:27:01,362 Série 1/36 SVC_60 iguais | 3200/5029 pregões
+2026-12-09 00:27:01,363 Série 1/36 SVC_60 iguais | 3300/5029 pregões
+2026-12-09 00:27:01,365 Série 1/36 SVC_60 iguais | 3400/5029 pregões
+2026-12-09 00:27:01,367 Série 1/36 SVC_60 iguais | 3500/5029 pregões
+2026-12-09 00:27:01,368 Série 1/36 SVC_60 iguais | 3600/5029 pregões
+2026-12-09 00:27:01,369 Série 1/36 SVC_60 iguais | 3700/5029 pregões
+2026-12-09 00:27:01,372 Série 1/36 SVC_60 iguais | 3800/5029 pregões
+2026-12-09 00:27:01,377 Série 1/36 SVC_60 iguais | 3900/5029 pregões
+2026-12-09 00:27:01,379 Série 1/36 SVC_60 iguais | 4000/5029 pregões
+2026-12-09 00:27:01,381 Série 1/36 SVC_60 iguais | 4100/5029 pregões
+2026-12-09 00:27:01,383 Série 1/36 SVC_60 iguais | 4200/5029 pregões
+2026-12-09 00:27:01,385 Série 1/36 SVC_60 iguais | 4300/5029 pregões
+2026-12-09 00:27:01,388 Série 1/36 SVC_60 iguais | 4400/5029 pregões
+2026-12-09 00:27:01,390 Série 1/36 SVC_60 iguais | 4500/5029 pregões
+2026-12-09 00:27:01,393 Série 1/36 SVC_60 iguais | 4600/5029 pregões
+2026-12-09 00:27:01,395 Série 1/36 SVC_60 iguais | 4700/5029 pregões
+2026-12-09 00:27:01,396 Série 1/36 SVC_60 iguais | 4800/5029 pregões
+2026-12-09 00:27:01,398 Série 1/36 SVC_60 iguais | 4900/5029 pregões
+2026-12-09 00:27:01,400 Série 1/36 SVC_60 iguais | 5000/5029 pregões
+2026-12-09 00:27:01,400 Série 1/36 SVC_60 iguais | 5029/5029 pregões
+2026-12-09 00:27:01,414 Concluída 1/36 | SVC_60 iguais | capital 56.31 | caixa 31.63
+2026-12-09 00:27:01,685 Série 2/36 SVC_60 minima_variancia | 100/5029 pregões
+2026-12-09 00:27:02,068 Série 2/36 SVC_60 minima_variancia | 200/5029 pregões
+2026-12-09 00:27:02,398 Série 2/36 SVC_60 minima_variancia | 300/5029 pregões
+2026-12-09 00:27:02,689 Série 2/36 SVC_60 minima_variancia | 400/5029 pregões
+2026-12-09 00:27:02,875 Série 2/36 SVC_60 minima_variancia | 500/5029 pregões
+2026-12-09 00:27:03,024 Série 2/36 SVC_60 minima_variancia | 600/5029 pregões
+2026-12-09 00:27:03,226 Série 2/36 SVC_60 minima_variancia | 700/5029 pregões
+2026-12-09 00:27:03,582 Série 2/36 SVC_60 minima_variancia | 800/5029 pregões
+2026-12-09 00:27:03,928 Série 2/36 SVC_60 minima_variancia | 900/5029 pregões
+2026-12-09 00:27:05,263 Série 2/36 SVC_60 minima_variancia | 1000/5029 pregões
+2026-12-09 00:27:06,051 Série 2/36 SVC_60 minima_variancia | 1100/5029 pregões
+2026-12-09 00:27:06,250 Série 2/36 SVC_60 minima_variancia | 1200/5029 pregões
+2026-12-09 00:27:06,403 Série 2/36 SVC_60 minima_variancia | 1300/5029 pregões
+2026-12-09 00:27:06,531 Série 2/36 SVC_60 minima_variancia | 1400/5029 pregões
+2026-12-09 00:27:06,588 Série 2/36 SVC_60 minima_variancia | 1500/5029 pregões
+2026-12-09 00:27:06,663 Série 2/36 SVC_60 minima_variancia | 1600/5029 pregões
+2026-12-09 00:27:06,972 Série 2/36 SVC_60 minima_variancia | 1700/5029 pregões
+2026-12-09 00:27:07,221 Série 2/36 SVC_60 minima_variancia | 1800/5029 pregões
+2026-12-09 00:27:07,613 Série 2/36 SVC_60 minima_variancia | 1900/5029 pregões
+2026-12-09 00:27:07,945 Série 2/36 SVC_60 minima_variancia | 2000/5029 pregões
+2026-12-09 00:27:08,236 Série 2/36 SVC_60 minima_variancia | 2100/5029 pregões
+2026-12-09 00:27:08,580 Série 2/36 SVC_60 minima_variancia | 2200/5029 pregões
+2026-12-09 00:27:08,728 Série 2/36 SVC_60 minima_variancia | 2300/5029 pregões
+2026-12-09 00:27:08,833 Série 2/36 SVC_60 minima_variancia | 2400/5029 pregões
+2026-12-09 00:27:09,211 Série 2/36 SVC_60 minima_variancia | 2500/5029 pregões
+2026-12-09 00:27:09,832 Série 2/36 SVC_60 minima_variancia | 2600/5029 pregões
+2026-12-09 00:27:10,338 Série 2/36 SVC_60 minima_variancia | 2700/5029 pregões
+2026-12-09 00:27:11,038 Série 2/36 SVC_60 minima_variancia | 2800/5029 pregões
+2026-12-09 00:27:11,418 Série 2/36 SVC_60 minima_variancia | 2900/5029 pregões
+2026-12-09 00:27:11,611 Série 2/36 SVC_60 minima_variancia | 3000/5029 pregões
+2026-12-09 00:27:11,765 Série 2/36 SVC_60 minima_variancia | 3100/5029 pregões
+2026-12-09 00:27:11,825 Série 2/36 SVC_60 minima_variancia | 3200/5029 pregões
+2026-12-09 00:27:11,907 Série 2/36 SVC_60 minima_variancia | 3300/5029 pregões
+2026-12-09 00:27:12,126 Série 2/36 SVC_60 minima_variancia | 3400/5029 pregões
+2026-12-09 00:27:12,363 Série 2/36 SVC_60 minima_variancia | 3500/5029 pregões
+2026-12-09 00:27:12,504 Série 2/36 SVC_60 minima_variancia | 3600/5029 pregões
+2026-12-09 00:27:12,587 Série 2/36 SVC_60 minima_variancia | 3700/5029 pregões
+2026-12-09 00:27:13,128 Série 2/36 SVC_60 minima_variancia | 3800/5029 pregões
+2026-12-09 00:27:13,844 Série 2/36 SVC_60 minima_variancia | 3900/5029 pregões
+2026-12-09 00:27:14,170 Série 2/36 SVC_60 minima_variancia | 4000/5029 pregões
+2026-12-09 00:27:14,444 Série 2/36 SVC_60 minima_variancia | 4100/5029 pregões
+2026-12-09 00:27:14,684 Série 2/36 SVC_60 minima_variancia | 4200/5029 pregões
+2026-12-09 00:27:15,154 Série 2/36 SVC_60 minima_variancia | 4300/5029 pregões
+2026-12-09 00:27:15,541 Série 2/36 SVC_60 minima_variancia | 4400/5029 pregões
+2026-12-09 00:27:15,963 Série 2/36 SVC_60 minima_variancia | 4500/5029 pregões
+2026-12-09 00:27:16,377 Série 2/36 SVC_60 minima_variancia | 4600/5029 pregões
+2026-12-09 00:27:16,593 Série 2/36 SVC_60 minima_variancia | 4700/5029 pregões
+2026-12-09 00:27:16,827 Série 2/36 SVC_60 minima_variancia | 4800/5029 pregões
+2026-12-09 00:27:17,013 Série 2/36 SVC_60 minima_variancia | 4900/5029 pregões
+2026-12-09 00:27:17,236 Série 2/36 SVC_60 minima_variancia | 5000/5029 pregões
+2026-12-09 00:27:17,348 Série 2/36 SVC_60 minima_variancia | 5029/5029 pregões
+2026-12-09 00:27:17,363 Concluída 2/36 | SVC_60 minima_variancia | capital 746.98 | caixa 718.90
+2026-12-09 00:27:17,540 Série 3/36 SVC_60 max_sharpe | 100/5029 pregões
+2026-12-09 00:27:17,777 Série 3/36 SVC_60 max_sharpe | 200/5029 pregões
+2026-12-09 00:27:18,072 Série 3/36 SVC_60 max_sharpe | 300/5029 pregões
+2026-12-09 00:27:18,280 Série 3/36 SVC_60 max_sharpe | 400/5029 pregões
+2026-12-09 00:27:18,435 Série 3/36 SVC_60 max_sharpe | 500/5029 pregões
+2026-12-09 00:27:18,611 Série 3/36 SVC_60 max_sharpe | 600/5029 pregões
+2026-12-09 00:27:18,817 Série 3/36 SVC_60 max_sharpe | 700/5029 pregões
+2026-12-09 00:27:19,021 Série 3/36 SVC_60 max_sharpe | 800/5029 pregões
+2026-12-09 00:27:19,187 Série 3/36 SVC_60 max_sharpe | 900/5029 pregões
+2026-12-09 00:27:19,781 Série 3/36 SVC_60 max_sharpe | 1000/5029 pregões
+2026-12-09 00:27:20,374 Série 3/36 SVC_60 max_sharpe | 1100/5029 pregões
+2026-12-09 00:27:20,552 Série 3/36 SVC_60 max_sharpe | 1200/5029 pregões
+2026-12-09 00:27:20,772 Série 3/36 SVC_60 max_sharpe | 1300/5029 pregões
+2026-12-09 00:27:20,914 Série 3/36 SVC_60 max_sharpe | 1400/5029 pregões
+2026-12-09 00:27:20,966 Série 3/36 SVC_60 max_sharpe | 1500/5029 pregões
+2026-12-09 00:27:21,038 Série 3/36 SVC_60 max_sharpe | 1600/5029 pregões
+2026-12-09 00:27:21,166 Série 3/36 SVC_60 max_sharpe | 1700/5029 pregões
+2026-12-09 00:27:21,358 Série 3/36 SVC_60 max_sharpe | 1800/5029 pregões
+2026-12-09 00:27:21,545 Série 3/36 SVC_60 max_sharpe | 1900/5029 pregões
+2026-12-09 00:27:21,789 Série 3/36 SVC_60 max_sharpe | 2000/5029 pregões
+2026-12-09 00:27:21,906 Série 3/36 SVC_60 max_sharpe | 2100/5029 pregões
+2026-12-09 00:27:22,151 Série 3/36 SVC_60 max_sharpe | 2200/5029 pregões
+2026-12-09 00:27:22,244 Série 3/36 SVC_60 max_sharpe | 2300/5029 pregões
+2026-12-09 00:27:22,337 Série 3/36 SVC_60 max_sharpe | 2400/5029 pregões
+2026-12-09 00:27:22,521 Série 3/36 SVC_60 max_sharpe | 2500/5029 pregões
+2026-12-09 00:27:22,913 Série 3/36 SVC_60 max_sharpe | 2600/5029 pregões
+2026-12-09 00:27:23,153 Série 3/36 SVC_60 max_sharpe | 2700/5029 pregões
+2026-12-09 00:27:23,494 Série 3/36 SVC_60 max_sharpe | 2800/5029 pregões
+2026-12-09 00:27:23,861 Série 3/36 SVC_60 max_sharpe | 2900/5029 pregões
+2026-12-09 00:27:24,063 Série 3/36 SVC_60 max_sharpe | 3000/5029 pregões
+2026-12-09 00:27:24,187 Série 3/36 SVC_60 max_sharpe | 3100/5029 pregões
+2026-12-09 00:27:24,258 Série 3/36 SVC_60 max_sharpe | 3200/5029 pregões
+2026-12-09 00:27:24,351 Série 3/36 SVC_60 max_sharpe | 3300/5029 pregões
+2026-12-09 00:27:24,464 Série 3/36 SVC_60 max_sharpe | 3400/5029 pregões
+2026-12-09 00:27:24,625 Série 3/36 SVC_60 max_sharpe | 3500/5029 pregões
+2026-12-09 00:27:24,734 Série 3/36 SVC_60 max_sharpe | 3600/5029 pregões
+2026-12-09 00:27:24,807 Série 3/36 SVC_60 max_sharpe | 3700/5029 pregões
+2026-12-09 00:27:24,979 Série 3/36 SVC_60 max_sharpe | 3800/5029 pregões
+2026-12-09 00:27:25,281 Série 3/36 SVC_60 max_sharpe | 3900/5029 pregões
+2026-12-09 00:27:25,547 Série 3/36 SVC_60 max_sharpe | 4000/5029 pregões
+2026-12-09 00:27:25,744 Série 3/36 SVC_60 max_sharpe | 4100/5029 pregões
+2026-12-09 00:27:25,867 Série 3/36 SVC_60 max_sharpe | 4200/5029 pregões
+2026-12-09 00:27:26,110 Série 3/36 SVC_60 max_sharpe | 4300/5029 pregões
+2026-12-09 00:27:26,305 Série 3/36 SVC_60 max_sharpe | 4400/5029 pregões
+2026-12-09 00:27:26,494 Série 3/36 SVC_60 max_sharpe | 4500/5029 pregões
+2026-12-09 00:27:26,774 Série 3/36 SVC_60 max_sharpe | 4600/5029 pregões
+2026-12-09 00:27:26,921 Série 3/36 SVC_60 max_sharpe | 4700/5029 pregões
+2026-12-09 00:27:27,112 Série 3/36 SVC_60 max_sharpe | 4800/5029 pregões
+2026-12-09 00:27:27,233 Série 3/36 SVC_60 max_sharpe | 4900/5029 pregões
+2026-12-09 00:27:27,339 Série 3/36 SVC_60 max_sharpe | 5000/5029 pregões
+2026-12-09 00:27:27,376 Série 3/36 SVC_60 max_sharpe | 5029/5029 pregões
+2026-12-09 00:27:27,387 Concluída 3/36 | SVC_60 max_sharpe | capital 46.61 | caixa 46.61
+2026-12-09 00:27:27,390 Série 4/36 SVC_75 iguais | 100/5029 pregões
+2026-12-09 00:27:27,392 Série 4/36 SVC_75 iguais | 200/5029 pregões
+2026-12-09 00:27:27,393 Série 4/36 SVC_75 iguais | 300/5029 pregões
+2026-12-09 00:27:27,395 Série 4/36 SVC_75 iguais | 400/5029 pregões
+2026-12-09 00:27:27,396 Série 4/36 SVC_75 iguais | 500/5029 pregões
+2026-12-09 00:27:27,397 Série 4/36 SVC_75 iguais | 600/5029 pregões
+2026-12-09 00:27:27,398 Série 4/36 SVC_75 iguais | 700/5029 pregões
+2026-12-09 00:27:27,400 Série 4/36 SVC_75 iguais | 800/5029 pregões
+2026-12-09 00:27:27,402 Série 4/36 SVC_75 iguais | 900/5029 pregões
+2026-12-09 00:27:27,407 Série 4/36 SVC_75 iguais | 1000/5029 pregões
+2026-12-09 00:27:27,411 Série 4/36 SVC_75 iguais | 1100/5029 pregões
+2026-12-09 00:27:27,413 Série 4/36 SVC_75 iguais | 1200/5029 pregões
+2026-12-09 00:27:27,414 Série 4/36 SVC_75 iguais | 1300/5029 pregões
+2026-12-09 00:27:27,415 Série 4/36 SVC_75 iguais | 1400/5029 pregões
+2026-12-09 00:27:27,416 Série 4/36 SVC_75 iguais | 1500/5029 pregões
+2026-12-09 00:27:27,417 Série 4/36 SVC_75 iguais | 1600/5029 pregões
+2026-12-09 00:27:27,419 Série 4/36 SVC_75 iguais | 1700/5029 pregões
+2026-12-09 00:27:27,420 Série 4/36 SVC_75 iguais | 1800/5029 pregões
+2026-12-09 00:27:27,422 Série 4/36 SVC_75 iguais | 1900/5029 pregões
+2026-12-09 00:27:27,424 Série 4/36 SVC_75 iguais | 2000/5029 pregões
+2026-12-09 00:27:27,425 Série 4/36 SVC_75 iguais | 2100/5029 pregões
+2026-12-09 00:27:27,427 Série 4/36 SVC_75 iguais | 2200/5029 pregões
+2026-12-09 00:27:27,429 Série 4/36 SVC_75 iguais | 2300/5029 pregões
+2026-12-09 00:27:27,430 Série 4/36 SVC_75 iguais | 2400/5029 pregões
+2026-12-09 00:27:27,432 Série 4/36 SVC_75 iguais | 2500/5029 pregões
+2026-12-09 00:27:27,434 Série 4/36 SVC_75 iguais | 2600/5029 pregões
+2026-12-09 00:27:27,437 Série 4/36 SVC_75 iguais | 2700/5029 pregões
+2026-12-09 00:27:27,440 Série 4/36 SVC_75 iguais | 2800/5029 pregões
+2026-12-09 00:27:27,442 Série 4/36 SVC_75 iguais | 2900/5029 pregões
+2026-12-09 00:27:27,444 Série 4/36 SVC_75 iguais | 3000/5029 pregões
+2026-12-09 00:27:27,445 Série 4/36 SVC_75 iguais | 3100/5029 pregões
+2026-12-09 00:27:27,446 Série 4/36 SVC_75 iguais | 3200/5029 pregões
+2026-12-09 00:27:27,447 Série 4/36 SVC_75 iguais | 3300/5029 pregões
+2026-12-09 00:27:27,448 Série 4/36 SVC_75 iguais | 3400/5029 pregões
+2026-12-09 00:27:27,449 Série 4/36 SVC_75 iguais | 3500/5029 pregões
+2026-12-09 00:27:27,450 Série 4/36 SVC_75 iguais | 3600/5029 pregões
+2026-12-09 00:27:27,451 Série 4/36 SVC_75 iguais | 3700/5029 pregões
+2026-12-09 00:27:27,454 Série 4/36 SVC_75 iguais | 3800/5029 pregões
+2026-12-09 00:27:27,458 Série 4/36 SVC_75 iguais | 3900/5029 pregões
+2026-12-09 00:27:27,460 Série 4/36 SVC_75 iguais | 4000/5029 pregões
+2026-12-09 00:27:27,461 Série 4/36 SVC_75 iguais | 4100/5029 pregões
+2026-12-09 00:27:27,463 Série 4/36 SVC_75 iguais | 4200/5029 pregões
+2026-12-09 00:27:27,465 Série 4/36 SVC_75 iguais | 4300/5029 pregões
+2026-12-09 00:27:27,467 Série 4/36 SVC_75 iguais | 4400/5029 pregões
+2026-12-09 00:27:27,469 Série 4/36 SVC_75 iguais | 4500/5029 pregões
+2026-12-09 00:27:27,472 Série 4/36 SVC_75 iguais | 4600/5029 pregões
+2026-12-09 00:27:27,473 Série 4/36 SVC_75 iguais | 4700/5029 pregões
+2026-12-09 00:27:27,475 Série 4/36 SVC_75 iguais | 4800/5029 pregões
+2026-12-09 00:27:27,476 Série 4/36 SVC_75 iguais | 4900/5029 pregões
+2026-12-09 00:27:27,478 Série 4/36 SVC_75 iguais | 5000/5029 pregões
+2026-12-09 00:27:27,478 Série 4/36 SVC_75 iguais | 5029/5029 pregões
+2026-12-09 00:27:27,489 Concluída 4/36 | SVC_75 iguais | capital 78.27 | caixa 46.32
+2026-12-09 00:27:27,684 Série 5/36 SVC_75 minima_variancia | 100/5029 pregões
+2026-12-09 00:27:27,981 Série 5/36 SVC_75 minima_variancia | 200/5029 pregões
+2026-12-09 00:27:28,329 Série 5/36 SVC_75 minima_variancia | 300/5029 pregões
+2026-12-09 00:27:28,610 Série 5/36 SVC_75 minima_variancia | 400/5029 pregões
+2026-12-09 00:27:28,783 Série 5/36 SVC_75 minima_variancia | 500/5029 pregões
+2026-12-09 00:27:28,946 Série 5/36 SVC_75 minima_variancia | 600/5029 pregões
+2026-12-09 00:27:29,170 Série 5/36 SVC_75 minima_variancia | 700/5029 pregões
+2026-12-09 00:27:29,567 Série 5/36 SVC_75 minima_variancia | 800/5029 pregões
+2026-12-09 00:27:29,898 Série 5/36 SVC_75 minima_variancia | 900/5029 pregões
+2026-12-09 00:27:30,993 Série 5/36 SVC_75 minima_variancia | 1000/5029 pregões
+2026-12-09 00:27:31,902 Série 5/36 SVC_75 minima_variancia | 1100/5029 pregões
+2026-12-09 00:27:32,160 Série 5/36 SVC_75 minima_variancia | 1200/5029 pregões
+2026-12-09 00:27:32,314 Série 5/36 SVC_75 minima_variancia | 1300/5029 pregões
+2026-12-09 00:27:32,436 Série 5/36 SVC_75 minima_variancia | 1400/5029 pregões
+2026-12-09 00:27:32,491 Série 5/36 SVC_75 minima_variancia | 1500/5029 pregões
+2026-12-09 00:27:32,543 Série 5/36 SVC_75 minima_variancia | 1600/5029 pregões
+2026-12-09 00:27:32,745 Série 5/36 SVC_75 minima_variancia | 1700/5029 pregões
+2026-12-09 00:27:32,951 Série 5/36 SVC_75 minima_variancia | 1800/5029 pregões
+2026-12-09 00:27:33,250 Série 5/36 SVC_75 minima_variancia | 1900/5029 pregões
+2026-12-09 00:27:33,577 Série 5/36 SVC_75 minima_variancia | 2000/5029 pregões
+2026-12-09 00:27:33,856 Série 5/36 SVC_75 minima_variancia | 2100/5029 pregões
+2026-12-09 00:27:34,241 Série 5/36 SVC_75 minima_variancia | 2200/5029 pregões
+2026-12-09 00:27:34,417 Série 5/36 SVC_75 minima_variancia | 2300/5029 pregões
+2026-12-09 00:27:34,531 Série 5/36 SVC_75 minima_variancia | 2400/5029 pregões
+2026-12-09 00:27:34,901 Série 5/36 SVC_75 minima_variancia | 2500/5029 pregões
+2026-12-09 00:27:35,455 Série 5/36 SVC_75 minima_variancia | 2600/5029 pregões
+2026-12-09 00:27:35,832 Série 5/36 SVC_75 minima_variancia | 2700/5029 pregões
+2026-12-09 00:27:36,469 Série 5/36 SVC_75 minima_variancia | 2800/5029 pregões
+2026-12-09 00:27:36,945 Série 5/36 SVC_75 minima_variancia | 2900/5029 pregões
+2026-12-09 00:27:37,165 Série 5/36 SVC_75 minima_variancia | 3000/5029 pregões
+2026-12-09 00:27:37,318 Série 5/36 SVC_75 minima_variancia | 3100/5029 pregões
+2026-12-09 00:27:37,364 Série 5/36 SVC_75 minima_variancia | 3200/5029 pregões
+2026-12-09 00:27:37,451 Série 5/36 SVC_75 minima_variancia | 3300/5029 pregões
+2026-12-09 00:27:37,631 Série 5/36 SVC_75 minima_variancia | 3400/5029 pregões
+2026-12-09 00:27:37,848 Série 5/36 SVC_75 minima_variancia | 3500/5029 pregões
+2026-12-09 00:27:37,975 Série 5/36 SVC_75 minima_variancia | 3600/5029 pregões
+2026-12-09 00:27:38,035 Série 5/36 SVC_75 minima_variancia | 3700/5029 pregões
+2026-12-09 00:27:38,455 Série 5/36 SVC_75 minima_variancia | 3800/5029 pregões
+2026-12-09 00:27:39,146 Série 5/36 SVC_75 minima_variancia | 3900/5029 pregões
+2026-12-09 00:27:39,520 Série 5/36 SVC_75 minima_variancia | 4000/5029 pregões
+2026-12-09 00:27:39,834 Série 5/36 SVC_75 minima_variancia | 4100/5029 pregões
+2026-12-09 00:27:40,070 Série 5/36 SVC_75 minima_variancia | 4200/5029 pregões
+2026-12-09 00:27:40,518 Série 5/36 SVC_75 minima_variancia | 4300/5029 pregões
+2026-12-09 00:27:40,837 Série 5/36 SVC_75 minima_variancia | 4400/5029 pregões
+2026-12-09 00:27:41,169 Série 5/36 SVC_75 minima_variancia | 4500/5029 pregões
+2026-12-09 00:27:41,522 Série 5/36 SVC_75 minima_variancia | 4600/5029 pregões
+2026-12-09 00:27:41,792 Série 5/36 SVC_75 minima_variancia | 4700/5029 pregões
+2026-12-09 00:27:42,093 Série 5/36 SVC_75 minima_variancia | 4800/5029 pregões
+2026-12-09 00:27:42,309 Série 5/36 SVC_75 minima_variancia | 4900/5029 pregões
+2026-12-09 00:27:42,545 Série 5/36 SVC_75 minima_variancia | 5000/5029 pregões
+2026-12-09 00:27:42,645 Série 5/36 SVC_75 minima_variancia | 5029/5029 pregões
+2026-12-09 00:27:42,658 Concluída 5/36 | SVC_75 minima_variancia | capital 2404.83 | caixa 1941.18
+2026-12-09 00:27:42,868 Série 6/36 SVC_75 max_sharpe | 100/5029 pregões
+2026-12-09 00:27:43,143 Série 6/36 SVC_75 max_sharpe | 200/5029 pregões
+2026-12-09 00:27:43,418 Série 6/36 SVC_75 max_sharpe | 300/5029 pregões
+2026-12-09 00:27:43,574 Série 6/36 SVC_75 max_sharpe | 400/5029 pregões
+2026-12-09 00:27:43,702 Série 6/36 SVC_75 max_sharpe | 500/5029 pregões
+2026-12-09 00:27:43,842 Série 6/36 SVC_75 max_sharpe | 600/5029 pregões
+2026-12-09 00:27:44,027 Série 6/36 SVC_75 max_sharpe | 700/5029 pregões
+2026-12-09 00:27:44,218 Série 6/36 SVC_75 max_sharpe | 800/5029 pregões
+2026-12-09 00:27:44,415 Série 6/36 SVC_75 max_sharpe | 900/5029 pregões
+2026-12-09 00:27:45,043 Série 6/36 SVC_75 max_sharpe | 1000/5029 pregões
+2026-12-09 00:27:45,639 Série 6/36 SVC_75 max_sharpe | 1100/5029 pregões
+2026-12-09 00:27:45,842 Série 6/36 SVC_75 max_sharpe | 1200/5029 pregões
+2026-12-09 00:27:46,052 Série 6/36 SVC_75 max_sharpe | 1300/5029 pregões
+2026-12-09 00:27:46,132 Série 6/36 SVC_75 max_sharpe | 1400/5029 pregões
+2026-12-09 00:27:46,201 Série 6/36 SVC_75 max_sharpe | 1500/5029 pregões
+2026-12-09 00:27:46,239 Série 6/36 SVC_75 max_sharpe | 1600/5029 pregões
+2026-12-09 00:27:46,326 Série 6/36 SVC_75 max_sharpe | 1700/5029 pregões
+2026-12-09 00:27:46,478 Série 6/36 SVC_75 max_sharpe | 1800/5029 pregões
+2026-12-09 00:27:46,628 Série 6/36 SVC_75 max_sharpe | 1900/5029 pregões
+2026-12-09 00:27:46,856 Série 6/36 SVC_75 max_sharpe | 2000/5029 pregões
+2026-12-09 00:27:47,015 Série 6/36 SVC_75 max_sharpe | 2100/5029 pregões
+2026-12-09 00:27:47,313 Série 6/36 SVC_75 max_sharpe | 2200/5029 pregões
+2026-12-09 00:27:47,449 Série 6/36 SVC_75 max_sharpe | 2300/5029 pregões
+2026-12-09 00:27:47,617 Série 6/36 SVC_75 max_sharpe | 2400/5029 pregões
+2026-12-09 00:27:47,778 Série 6/36 SVC_75 max_sharpe | 2500/5029 pregões
+2026-12-09 00:27:48,176 Série 6/36 SVC_75 max_sharpe | 2600/5029 pregões
+2026-12-09 00:27:48,397 Série 6/36 SVC_75 max_sharpe | 2700/5029 pregões
+2026-12-09 00:27:48,717 Série 6/36 SVC_75 max_sharpe | 2800/5029 pregões
+2026-12-09 00:27:49,019 Série 6/36 SVC_75 max_sharpe | 2900/5029 pregões
+2026-12-09 00:27:49,168 Série 6/36 SVC_75 max_sharpe | 3000/5029 pregões
+2026-12-09 00:27:49,278 Série 6/36 SVC_75 max_sharpe | 3100/5029 pregões
+2026-12-09 00:27:49,324 Série 6/36 SVC_75 max_sharpe | 3200/5029 pregões
+2026-12-09 00:27:49,416 Série 6/36 SVC_75 max_sharpe | 3300/5029 pregões
+2026-12-09 00:27:49,571 Série 6/36 SVC_75 max_sharpe | 3400/5029 pregões
+2026-12-09 00:27:49,757 Série 6/36 SVC_75 max_sharpe | 3500/5029 pregões
+2026-12-09 00:27:49,890 Série 6/36 SVC_75 max_sharpe | 3600/5029 pregões
+2026-12-09 00:27:49,979 Série 6/36 SVC_75 max_sharpe | 3700/5029 pregões
+2026-12-09 00:27:50,177 Série 6/36 SVC_75 max_sharpe | 3800/5029 pregões
+2026-12-09 00:27:50,517 Série 6/36 SVC_75 max_sharpe | 3900/5029 pregões
+2026-12-09 00:27:50,771 Série 6/36 SVC_75 max_sharpe | 4000/5029 pregões
+2026-12-09 00:27:50,995 Série 6/36 SVC_75 max_sharpe | 4100/5029 pregões
+2026-12-09 00:27:51,096 Série 6/36 SVC_75 max_sharpe | 4200/5029 pregões
+2026-12-09 00:27:51,318 Série 6/36 SVC_75 max_sharpe | 4300/5029 pregões
+2026-12-09 00:27:51,475 Série 6/36 SVC_75 max_sharpe | 4400/5029 pregões
+2026-12-09 00:27:51,626 Série 6/36 SVC_75 max_sharpe | 4500/5029 pregões
+2026-12-09 00:27:51,860 Série 6/36 SVC_75 max_sharpe | 4600/5029 pregões
+2026-12-09 00:27:51,980 Série 6/36 SVC_75 max_sharpe | 4700/5029 pregões
+2026-12-09 00:27:52,160 Série 6/36 SVC_75 max_sharpe | 4800/5029 pregões
+2026-12-09 00:27:52,304 Série 6/36 SVC_75 max_sharpe | 4900/5029 pregões
+2026-12-09 00:27:52,429 Série 6/36 SVC_75 max_sharpe | 5000/5029 pregões
+2026-12-09 00:27:52,474 Série 6/36 SVC_75 max_sharpe | 5029/5029 pregões
+2026-12-09 00:27:52,487 Concluída 6/36 | SVC_75 max_sharpe | capital 481.37 | caixa 463.64
+2026-12-09 00:27:52,490 Série 7/36 SVC_90 iguais | 100/5029 pregões
+2026-12-09 00:27:52,492 Série 7/36 SVC_90 iguais | 200/5029 pregões
+2026-12-09 00:27:52,493 Série 7/36 SVC_90 iguais | 300/5029 pregões
+2026-12-09 00:27:52,495 Série 7/36 SVC_90 iguais | 400/5029 pregões
+2026-12-09 00:27:52,496 Série 7/36 SVC_90 iguais | 500/5029 pregões
+2026-12-09 00:27:52,497 Série 7/36 SVC_90 iguais | 600/5029 pregões
+2026-12-09 00:27:52,499 Série 7/36 SVC_90 iguais | 700/5029 pregões
+2026-12-09 00:27:52,501 Série 7/36 SVC_90 iguais | 800/5029 pregões
+2026-12-09 00:27:52,504 Série 7/36 SVC_90 iguais | 900/5029 pregões
+2026-12-09 00:27:52,510 Série 7/36 SVC_90 iguais | 1000/5029 pregões
+2026-12-09 00:27:52,516 Série 7/36 SVC_90 iguais | 1100/5029 pregões
+2026-12-09 00:27:52,518 Série 7/36 SVC_90 iguais | 1200/5029 pregões
+2026-12-09 00:27:52,519 Série 7/36 SVC_90 iguais | 1300/5029 pregões
+2026-12-09 00:27:52,520 Série 7/36 SVC_90 iguais | 1400/5029 pregões
+2026-12-09 00:27:52,522 Série 7/36 SVC_90 iguais | 1500/5029 pregões
+2026-12-09 00:27:52,523 Série 7/36 SVC_90 iguais | 1600/5029 pregões
+2026-12-09 00:27:52,525 Série 7/36 SVC_90 iguais | 1700/5029 pregões
+2026-12-09 00:27:52,527 Série 7/36 SVC_90 iguais | 1800/5029 pregões
+2026-12-09 00:27:52,529 Série 7/36 SVC_90 iguais | 1900/5029 pregões
+2026-12-09 00:27:52,532 Série 7/36 SVC_90 iguais | 2000/5029 pregões
+2026-12-09 00:27:52,534 Série 7/36 SVC_90 iguais | 2100/5029 pregões
+2026-12-09 00:27:52,537 Série 7/36 SVC_90 iguais | 2200/5029 pregões
+2026-12-09 00:27:52,539 Série 7/36 SVC_90 iguais | 2300/5029 pregões
+2026-12-09 00:27:52,540 Série 7/36 SVC_90 iguais | 2400/5029 pregões
+2026-12-09 00:27:52,542 Série 7/36 SVC_90 iguais | 2500/5029 pregões
+2026-12-09 00:27:52,545 Série 7/36 SVC_90 iguais | 2600/5029 pregões
+2026-12-09 00:27:52,548 Série 7/36 SVC_90 iguais | 2700/5029 pregões
+2026-12-09 00:27:52,551 Série 7/36 SVC_90 iguais | 2800/5029 pregões
+2026-12-09 00:27:52,554 Série 7/36 SVC_90 iguais | 2900/5029 pregões
+2026-12-09 00:27:52,556 Série 7/36 SVC_90 iguais | 3000/5029 pregões
+2026-12-09 00:27:52,557 Série 7/36 SVC_90 iguais | 3100/5029 pregões
+2026-12-09 00:27:52,558 Série 7/36 SVC_90 iguais | 3200/5029 pregões
+2026-12-09 00:27:52,559 Série 7/36 SVC_90 iguais | 3300/5029 pregões
+2026-12-09 00:27:52,561 Série 7/36 SVC_90 iguais | 3400/5029 pregões
+2026-12-09 00:27:52,562 Série 7/36 SVC_90 iguais | 3500/5029 pregões
+2026-12-09 00:27:52,563 Série 7/36 SVC_90 iguais | 3600/5029 pregões
+2026-12-09 00:27:52,565 Série 7/36 SVC_90 iguais | 3700/5029 pregões
+2026-12-09 00:27:52,568 Série 7/36 SVC_90 iguais | 3800/5029 pregões
+2026-12-09 00:27:52,571 Série 7/36 SVC_90 iguais | 3900/5029 pregões
+2026-12-09 00:27:52,573 Série 7/36 SVC_90 iguais | 4000/5029 pregões
+2026-12-09 00:27:52,575 Série 7/36 SVC_90 iguais | 4100/5029 pregões
+2026-12-09 00:27:52,577 Série 7/36 SVC_90 iguais | 4200/5029 pregões
+2026-12-09 00:27:52,580 Série 7/36 SVC_90 iguais | 4300/5029 pregões
+2026-12-09 00:27:52,582 Série 7/36 SVC_90 iguais | 4400/5029 pregões
+2026-12-09 00:27:52,584 Série 7/36 SVC_90 iguais | 4500/5029 pregões
+2026-12-09 00:27:52,587 Série 7/36 SVC_90 iguais | 4600/5029 pregões
+2026-12-09 00:27:52,589 Série 7/36 SVC_90 iguais | 4700/5029 pregões
+2026-12-09 00:27:52,591 Série 7/36 SVC_90 iguais | 4800/5029 pregões
+2026-12-09 00:27:52,592 Série 7/36 SVC_90 iguais | 4900/5029 pregões
+2026-12-09 00:27:52,594 Série 7/36 SVC_90 iguais | 5000/5029 pregões
+2026-12-09 00:27:52,595 Série 7/36 SVC_90 iguais | 5029/5029 pregões
+2026-12-09 00:27:52,608 Concluída 7/36 | SVC_90 iguais | capital 149.15 | caixa 123.85
+2026-12-09 00:27:52,824 Série 8/36 SVC_90 minima_variancia | 100/5029 pregões
+2026-12-09 00:27:53,148 Série 8/36 SVC_90 minima_variancia | 200/5029 pregões
+2026-12-09 00:27:53,488 Série 8/36 SVC_90 minima_variancia | 300/5029 pregões
+2026-12-09 00:27:53,743 Série 8/36 SVC_90 minima_variancia | 400/5029 pregões
+2026-12-09 00:27:53,887 Série 8/36 SVC_90 minima_variancia | 500/5029 pregões
+2026-12-09 00:27:54,007 Série 8/36 SVC_90 minima_variancia | 600/5029 pregões
+2026-12-09 00:27:54,171 Série 8/36 SVC_90 minima_variancia | 700/5029 pregões
+2026-12-09 00:27:54,484 Série 8/36 SVC_90 minima_variancia | 800/5029 pregões
+2026-12-09 00:27:54,797 Série 8/36 SVC_90 minima_variancia | 900/5029 pregões
+2026-12-09 00:27:55,829 Série 8/36 SVC_90 minima_variancia | 1000/5029 pregões
+2026-12-09 00:27:56,761 Série 8/36 SVC_90 minima_variancia | 1100/5029 pregões
+2026-12-09 00:27:56,987 Série 8/36 SVC_90 minima_variancia | 1200/5029 pregões
+2026-12-09 00:27:57,121 Série 8/36 SVC_90 minima_variancia | 1300/5029 pregões
+2026-12-09 00:27:57,198 Série 8/36 SVC_90 minima_variancia | 1400/5029 pregões
+2026-12-09 00:27:57,249 Série 8/36 SVC_90 minima_variancia | 1500/5029 pregões
+2026-12-09 00:27:57,276 Série 8/36 SVC_90 minima_variancia | 1600/5029 pregões
+2026-12-09 00:27:57,485 Série 8/36 SVC_90 minima_variancia | 1700/5029 pregões
+2026-12-09 00:27:57,748 Série 8/36 SVC_90 minima_variancia | 1800/5029 pregões
+2026-12-09 00:27:58,078 Série 8/36 SVC_90 minima_variancia | 1900/5029 pregões
+2026-12-09 00:27:58,431 Série 8/36 SVC_90 minima_variancia | 2000/5029 pregões
+2026-12-09 00:27:58,707 Série 8/36 SVC_90 minima_variancia | 2100/5029 pregões
+2026-12-09 00:27:59,086 Série 8/36 SVC_90 minima_variancia | 2200/5029 pregões
+2026-12-09 00:27:59,262 Série 8/36 SVC_90 minima_variancia | 2300/5029 pregões
+2026-12-09 00:27:59,350 Série 8/36 SVC_90 minima_variancia | 2400/5029 pregões
+2026-12-09 00:27:59,612 Série 8/36 SVC_90 minima_variancia | 2500/5029 pregões
+2026-12-09 00:28:00,124 Série 8/36 SVC_90 minima_variancia | 2600/5029 pregões
+2026-12-09 00:28:00,535 Série 8/36 SVC_90 minima_variancia | 2700/5029 pregões
+2026-12-09 00:28:01,179 Série 8/36 SVC_90 minima_variancia | 2800/5029 pregões
+2026-12-09 00:28:01,644 Série 8/36 SVC_90 minima_variancia | 2900/5029 pregões
+2026-12-09 00:28:01,856 Série 8/36 SVC_90 minima_variancia | 3000/5029 pregões
+2026-12-09 00:28:01,988 Série 8/36 SVC_90 minima_variancia | 3100/5029 pregões
+2026-12-09 00:28:02,024 Série 8/36 SVC_90 minima_variancia | 3200/5029 pregões
+2026-12-09 00:28:02,093 Série 8/36 SVC_90 minima_variancia | 3300/5029 pregões
+2026-12-09 00:28:02,216 Série 8/36 SVC_90 minima_variancia | 3400/5029 pregões
+2026-12-09 00:28:02,380 Série 8/36 SVC_90 minima_variancia | 3500/5029 pregões
+2026-12-09 00:28:02,478 Série 8/36 SVC_90 minima_variancia | 3600/5029 pregões
+2026-12-09 00:28:02,532 Série 8/36 SVC_90 minima_variancia | 3700/5029 pregões
+2026-12-09 00:28:02,955 Série 8/36 SVC_90 minima_variancia | 3800/5029 pregões
+2026-12-09 00:28:03,562 Série 8/36 SVC_90 minima_variancia | 3900/5029 pregões
+2026-12-09 00:28:03,916 Série 8/36 SVC_90 minima_variancia | 4000/5029 pregões
+2026-12-09 00:28:04,223 Série 8/36 SVC_90 minima_variancia | 4100/5029 pregões
+2026-12-09 00:28:04,432 Série 8/36 SVC_90 minima_variancia | 4200/5029 pregões
+2026-12-09 00:28:04,818 Série 8/36 SVC_90 minima_variancia | 4300/5029 pregões
+2026-12-09 00:28:05,116 Série 8/36 SVC_90 minima_variancia | 4400/5029 pregões
+2026-12-09 00:28:05,443 Série 8/36 SVC_90 minima_variancia | 4500/5029 pregões
+2026-12-09 00:28:05,829 Série 8/36 SVC_90 minima_variancia | 4600/5029 pregões
+2026-12-09 00:28:06,106 Série 8/36 SVC_90 minima_variancia | 4700/5029 pregões
+2026-12-09 00:28:06,405 Série 8/36 SVC_90 minima_variancia | 4800/5029 pregões
+2026-12-09 00:28:06,605 Série 8/36 SVC_90 minima_variancia | 4900/5029 pregões
+2026-12-09 00:28:06,833 Série 8/36 SVC_90 minima_variancia | 5000/5029 pregões
+2026-12-09 00:28:06,928 Série 8/36 SVC_90 minima_variancia | 5029/5029 pregões
+2026-12-09 00:28:06,941 Concluída 8/36 | SVC_90 minima_variancia | capital 5076.06 | caixa 5060.76
+2026-12-09 00:28:07,110 Série 9/36 SVC_90 max_sharpe | 100/5029 pregões
+2026-12-09 00:28:07,296 Série 9/36 SVC_90 max_sharpe | 200/5029 pregões
+2026-12-09 00:28:07,540 Série 9/36 SVC_90 max_sharpe | 300/5029 pregões
+2026-12-09 00:28:07,726 Série 9/36 SVC_90 max_sharpe | 400/5029 pregões
+2026-12-09 00:28:07,846 Série 9/36 SVC_90 max_sharpe | 500/5029 pregões
+2026-12-09 00:28:07,972 Série 9/36 SVC_90 max_sharpe | 600/5029 pregões
+2026-12-09 00:28:08,118 Série 9/36 SVC_90 max_sharpe | 700/5029 pregões
+2026-12-09 00:28:08,312 Série 9/36 SVC_90 max_sharpe | 800/5029 pregões
+2026-12-09 00:28:08,499 Série 9/36 SVC_90 max_sharpe | 900/5029 pregões
+2026-12-09 00:28:08,993 Série 9/36 SVC_90 max_sharpe | 1000/5029 pregões
+2026-12-09 00:28:09,599 Série 9/36 SVC_90 max_sharpe | 1100/5029 pregões
+2026-12-09 00:28:09,789 Série 9/36 SVC_90 max_sharpe | 1200/5029 pregões
+2026-12-09 00:28:09,958 Série 9/36 SVC_90 max_sharpe | 1300/5029 pregões
+2026-12-09 00:28:10,018 Série 9/36 SVC_90 max_sharpe | 1400/5029 pregões
+2026-12-09 00:28:10,093 Série 9/36 SVC_90 max_sharpe | 1500/5029 pregões
+2026-12-09 00:28:10,116 Série 9/36 SVC_90 max_sharpe | 1600/5029 pregões
+2026-12-09 00:28:10,197 Série 9/36 SVC_90 max_sharpe | 1700/5029 pregões
+2026-12-09 00:28:10,352 Série 9/36 SVC_90 max_sharpe | 1800/5029 pregões
+2026-12-09 00:28:10,493 Série 9/36 SVC_90 max_sharpe | 1900/5029 pregões
+2026-12-09 00:28:10,717 Série 9/36 SVC_90 max_sharpe | 2000/5029 pregões
+2026-12-09 00:28:10,842 Série 9/36 SVC_90 max_sharpe | 2100/5029 pregões
+2026-12-09 00:28:11,105 Série 9/36 SVC_90 max_sharpe | 2200/5029 pregões
+2026-12-09 00:28:11,233 Série 9/36 SVC_90 max_sharpe | 2300/5029 pregões
+2026-12-09 00:28:11,391 Série 9/36 SVC_90 max_sharpe | 2400/5029 pregões
+2026-12-09 00:28:11,551 Série 9/36 SVC_90 max_sharpe | 2500/5029 pregões
+2026-12-09 00:28:11,935 Série 9/36 SVC_90 max_sharpe | 2600/5029 pregões
+2026-12-09 00:28:12,119 Série 9/36 SVC_90 max_sharpe | 2700/5029 pregões
+2026-12-09 00:28:12,475 Série 9/36 SVC_90 max_sharpe | 2800/5029 pregões
+2026-12-09 00:28:12,822 Série 9/36 SVC_90 max_sharpe | 2900/5029 pregões
+2026-12-09 00:28:12,952 Série 9/36 SVC_90 max_sharpe | 3000/5029 pregões
+2026-12-09 00:28:13,047 Série 9/36 SVC_90 max_sharpe | 3100/5029 pregões
+2026-12-09 00:28:13,087 Série 9/36 SVC_90 max_sharpe | 3200/5029 pregões
+2026-12-09 00:28:13,150 Série 9/36 SVC_90 max_sharpe | 3300/5029 pregões
+2026-12-09 00:28:13,257 Série 9/36 SVC_90 max_sharpe | 3400/5029 pregões
+2026-12-09 00:28:13,412 Série 9/36 SVC_90 max_sharpe | 3500/5029 pregões
+2026-12-09 00:28:13,509 Série 9/36 SVC_90 max_sharpe | 3600/5029 pregões
+2026-12-09 00:28:13,581 Série 9/36 SVC_90 max_sharpe | 3700/5029 pregões
+2026-12-09 00:28:13,790 Série 9/36 SVC_90 max_sharpe | 3800/5029 pregões
+2026-12-09 00:28:14,115 Série 9/36 SVC_90 max_sharpe | 3900/5029 pregões
+2026-12-09 00:28:14,362 Série 9/36 SVC_90 max_sharpe | 4000/5029 pregões
+2026-12-09 00:28:14,570 Série 9/36 SVC_90 max_sharpe | 4100/5029 pregões
+2026-12-09 00:28:14,664 Série 9/36 SVC_90 max_sharpe | 4200/5029 pregões
+2026-12-09 00:28:14,883 Série 9/36 SVC_90 max_sharpe | 4300/5029 pregões
+2026-12-09 00:28:15,050 Série 9/36 SVC_90 max_sharpe | 4400/5029 pregões
+2026-12-09 00:28:15,226 Série 9/36 SVC_90 max_sharpe | 4500/5029 pregões
+2026-12-09 00:28:15,463 Série 9/36 SVC_90 max_sharpe | 4600/5029 pregões
+2026-12-09 00:28:15,587 Série 9/36 SVC_90 max_sharpe | 4700/5029 pregões
+2026-12-09 00:28:15,750 Série 9/36 SVC_90 max_sharpe | 4800/5029 pregões
+2026-12-09 00:28:15,848 Série 9/36 SVC_90 max_sharpe | 4900/5029 pregões
+2026-12-09 00:28:15,946 Série 9/36 SVC_90 max_sharpe | 5000/5029 pregões
+2026-12-09 00:28:15,986 Série 9/36 SVC_90 max_sharpe | 5029/5029 pregões
+2026-12-09 00:28:15,998 Concluída 9/36 | SVC_90 max_sharpe | capital 347.68 | caixa 347.68
+2026-12-09 00:28:16,002 Série 10/36 RNA_60 iguais | 100/5029 pregões
+2026-12-09 00:28:16,004 Série 10/36 RNA_60 iguais | 200/5029 pregões
+2026-12-09 00:28:16,007 Série 10/36 RNA_60 iguais | 300/5029 pregões
+2026-12-09 00:28:16,010 Série 10/36 RNA_60 iguais | 400/5029 pregões
+2026-12-09 00:28:16,012 Série 10/36 RNA_60 iguais | 500/5029 pregões
+2026-12-09 00:28:16,014 Série 10/36 RNA_60 iguais | 600/5029 pregões
+2026-12-09 00:28:16,017 Série 10/36 RNA_60 iguais | 700/5029 pregões
+2026-12-09 00:28:16,021 Série 10/36 RNA_60 iguais | 800/5029 pregões
+2026-12-09 00:28:16,024 Série 10/36 RNA_60 iguais | 900/5029 pregões
+2026-12-09 00:28:16,029 Série 10/36 RNA_60 iguais | 1000/5029 pregões
+2026-12-09 00:28:16,034 Série 10/36 RNA_60 iguais | 1100/5029 pregões
+2026-12-09 00:28:16,036 Série 10/36 RNA_60 iguais | 1200/5029 pregões
+2026-12-09 00:28:16,039 Série 10/36 RNA_60 iguais | 1300/5029 pregões
+2026-12-09 00:28:16,041 Série 10/36 RNA_60 iguais | 1400/5029 pregões
+2026-12-09 00:28:16,043 Série 10/36 RNA_60 iguais | 1500/5029 pregões
+2026-12-09 00:28:16,045 Série 10/36 RNA_60 iguais | 1600/5029 pregões
+2026-12-09 00:28:16,048 Série 10/36 RNA_60 iguais | 1700/5029 pregões
+2026-12-09 00:28:16,051 Série 10/36 RNA_60 iguais | 1800/5029 pregões
+2026-12-09 00:28:16,054 Série 10/36 RNA_60 iguais | 1900/5029 pregões
+2026-12-09 00:28:16,057 Série 10/36 RNA_60 iguais | 2000/5029 pregões
+2026-12-09 00:28:16,060 Série 10/36 RNA_60 iguais | 2100/5029 pregões
+2026-12-09 00:28:16,063 Série 10/36 RNA_60 iguais | 2200/5029 pregões
+2026-12-09 00:28:16,066 Série 10/36 RNA_60 iguais | 2300/5029 pregões
+2026-12-09 00:28:16,068 Série 10/36 RNA_60 iguais | 2400/5029 pregões
+2026-12-09 00:28:16,072 Série 10/36 RNA_60 iguais | 2500/5029 pregões
+2026-12-09 00:28:16,076 Série 10/36 RNA_60 iguais | 2600/5029 pregões
+2026-12-09 00:28:16,080 Série 10/36 RNA_60 iguais | 2700/5029 pregões
+2026-12-09 00:28:16,084 Série 10/36 RNA_60 iguais | 2800/5029 pregões
+2026-12-09 00:28:16,087 Série 10/36 RNA_60 iguais | 2900/5029 pregões
+2026-12-09 00:28:16,090 Série 10/36 RNA_60 iguais | 3000/5029 pregões
+2026-12-09 00:28:16,092 Série 10/36 RNA_60 iguais | 3100/5029 pregões
+2026-12-09 00:28:16,094 Série 10/36 RNA_60 iguais | 3200/5029 pregões
+2026-12-09 00:28:16,096 Série 10/36 RNA_60 iguais | 3300/5029 pregões
+2026-12-09 00:28:16,099 Série 10/36 RNA_60 iguais | 3400/5029 pregões
+2026-12-09 00:28:16,102 Série 10/36 RNA_60 iguais | 3500/5029 pregões
+2026-12-09 00:28:16,105 Série 10/36 RNA_60 iguais | 3600/5029 pregões
+2026-12-09 00:28:16,107 Série 10/36 RNA_60 iguais | 3700/5029 pregões
+2026-12-09 00:28:16,112 Série 10/36 RNA_60 iguais | 3800/5029 pregões
+2026-12-09 00:28:16,116 Série 10/36 RNA_60 iguais | 3900/5029 pregões
+2026-12-09 00:28:16,120 Série 10/36 RNA_60 iguais | 4000/5029 pregões
+2026-12-09 00:28:16,140 Série 10/36 RNA_60 iguais | 4100/5029 pregões
+2026-12-09 00:28:16,143 Série 10/36 RNA_60 iguais | 4200/5029 pregões
+2026-12-09 00:28:16,147 Série 10/36 RNA_60 iguais | 4300/5029 pregões
+2026-12-09 00:28:16,150 Série 10/36 RNA_60 iguais | 4400/5029 pregões
+2026-12-09 00:28:16,154 Série 10/36 RNA_60 iguais | 4500/5029 pregões
+2026-12-09 00:28:16,157 Série 10/36 RNA_60 iguais | 4600/5029 pregões
+2026-12-09 00:28:16,160 Série 10/36 RNA_60 iguais | 4700/5029 pregões
+2026-12-09 00:28:16,162 Série 10/36 RNA_60 iguais | 4800/5029 pregões
+2026-12-09 00:28:16,165 Série 10/36 RNA_60 iguais | 4900/5029 pregões
+2026-12-09 00:28:16,168 Série 10/36 RNA_60 iguais | 5000/5029 pregões
+2026-12-09 00:28:16,169 Série 10/36 RNA_60 iguais | 5029/5029 pregões
+2026-12-09 00:28:16,181 Concluída 10/36 | RNA_60 iguais | capital 86.73 | caixa 45.44
+2026-12-09 00:28:16,760 Série 11/36 RNA_60 minima_variancia | 100/5029 pregões
+2026-12-09 00:28:17,337 Série 11/36 RNA_60 minima_variancia | 200/5029 pregões
+2026-12-09 00:28:17,892 Série 11/36 RNA_60 minima_variancia | 300/5029 pregões
+2026-12-09 00:28:18,382 Série 11/36 RNA_60 minima_variancia | 400/5029 pregões
+2026-12-09 00:28:18,775 Série 11/36 RNA_60 minima_variancia | 500/5029 pregões
+2026-12-09 00:28:19,236 Série 11/36 RNA_60 minima_variancia | 600/5029 pregões
+2026-12-09 00:28:19,854 Série 11/36 RNA_60 minima_variancia | 700/5029 pregões
+2026-12-09 00:28:20,610 Série 11/36 RNA_60 minima_variancia | 800/5029 pregões
+2026-12-09 00:28:21,164 Série 11/36 RNA_60 minima_variancia | 900/5029 pregões
+2026-12-09 00:28:22,326 Série 11/36 RNA_60 minima_variancia | 1000/5029 pregões
+2026-12-09 00:28:23,319 Série 11/36 RNA_60 minima_variancia | 1100/5029 pregões
+2026-12-09 00:28:23,737 Série 11/36 RNA_60 minima_variancia | 1200/5029 pregões
+2026-12-09 00:28:24,112 Série 11/36 RNA_60 minima_variancia | 1300/5029 pregões
+2026-12-09 00:28:24,549 Série 11/36 RNA_60 minima_variancia | 1400/5029 pregões
+2026-12-09 00:28:24,929 Série 11/36 RNA_60 minima_variancia | 1500/5029 pregões
+2026-12-09 00:28:25,346 Série 11/36 RNA_60 minima_variancia | 1600/5029 pregões
+2026-12-09 00:28:25,991 Série 11/36 RNA_60 minima_variancia | 1700/5029 pregões
+2026-12-09 00:28:26,440 Série 11/36 RNA_60 minima_variancia | 1800/5029 pregões
+2026-12-09 00:28:27,038 Série 11/36 RNA_60 minima_variancia | 1900/5029 pregões
+2026-12-09 00:28:27,568 Série 11/36 RNA_60 minima_variancia | 2000/5029 pregões
+2026-12-09 00:28:28,268 Série 11/36 RNA_60 minima_variancia | 2100/5029 pregões
+2026-12-09 00:28:28,989 Série 11/36 RNA_60 minima_variancia | 2200/5029 pregões
+2026-12-09 00:28:29,430 Série 11/36 RNA_60 minima_variancia | 2300/5029 pregões
+2026-12-09 00:28:29,797 Série 11/36 RNA_60 minima_variancia | 2400/5029 pregões
+2026-12-09 00:28:30,715 Série 11/36 RNA_60 minima_variancia | 2500/5029 pregões
+2026-12-09 00:28:31,572 Série 11/36 RNA_60 minima_variancia | 2600/5029 pregões
+2026-12-09 00:28:32,345 Série 11/36 RNA_60 minima_variancia | 2700/5029 pregões
+2026-12-09 00:28:33,266 Série 11/36 RNA_60 minima_variancia | 2800/5029 pregões
+2026-12-09 00:28:33,918 Série 11/36 RNA_60 minima_variancia | 2900/5029 pregões
+2026-12-09 00:28:34,461 Série 11/36 RNA_60 minima_variancia | 3000/5029 pregões
+2026-12-09 00:28:34,819 Série 11/36 RNA_60 minima_variancia | 3100/5029 pregões
+2026-12-09 00:28:35,079 Série 11/36 RNA_60 minima_variancia | 3200/5029 pregões
+2026-12-09 00:28:35,459 Série 11/36 RNA_60 minima_variancia | 3300/5029 pregões
+2026-12-09 00:28:35,983 Série 11/36 RNA_60 minima_variancia | 3400/5029 pregões
+2026-12-09 00:28:36,537 Série 11/36 RNA_60 minima_variancia | 3500/5029 pregões
+2026-12-09 00:28:37,015 Série 11/36 RNA_60 minima_variancia | 3600/5029 pregões
+2026-12-09 00:28:37,391 Série 11/36 RNA_60 minima_variancia | 3700/5029 pregões
+2026-12-09 00:28:38,097 Série 11/36 RNA_60 minima_variancia | 3800/5029 pregões
+2026-12-09 00:28:38,891 Série 11/36 RNA_60 minima_variancia | 3900/5029 pregões
+2026-12-09 00:28:39,720 Série 11/36 RNA_60 minima_variancia | 4000/5029 pregões
+2026-12-09 00:28:40,215 Série 11/36 RNA_60 minima_variancia | 4100/5029 pregões
+2026-12-09 00:28:40,907 Série 11/36 RNA_60 minima_variancia | 4200/5029 pregões
+2026-12-09 00:28:41,644 Série 11/36 RNA_60 minima_variancia | 4300/5029 pregões
+2026-12-09 00:28:42,303 Série 11/36 RNA_60 minima_variancia | 4400/5029 pregões
+2026-12-09 00:28:42,967 Série 11/36 RNA_60 minima_variancia | 4500/5029 pregões
+2026-12-09 00:28:43,477 Série 11/36 RNA_60 minima_variancia | 4600/5029 pregões
+2026-12-09 00:28:44,084 Série 11/36 RNA_60 minima_variancia | 4700/5029 pregões
+2026-12-09 00:28:44,596 Série 11/36 RNA_60 minima_variancia | 4800/5029 pregões
+2026-12-09 00:28:45,118 Série 11/36 RNA_60 minima_variancia | 4900/5029 pregões
+2026-12-09 00:28:45,578 Série 11/36 RNA_60 minima_variancia | 5000/5029 pregões
+2026-12-09 00:28:45,769 Série 11/36 RNA_60 minima_variancia | 5029/5029 pregões
+2026-12-09 00:28:45,781 Concluída 11/36 | RNA_60 minima_variancia | capital 709.71 | caixa 675.37
+2026-12-09 00:28:46,063 Série 12/36 RNA_60 max_sharpe | 100/5029 pregões
+2026-12-09 00:28:46,402 Série 12/36 RNA_60 max_sharpe | 200/5029 pregões
+2026-12-09 00:28:46,850 Série 12/36 RNA_60 max_sharpe | 300/5029 pregões
+2026-12-09 00:28:47,144 Série 12/36 RNA_60 max_sharpe | 400/5029 pregões
+2026-12-09 00:28:47,431 Série 12/36 RNA_60 max_sharpe | 500/5029 pregões
+2026-12-09 00:28:47,724 Série 12/36 RNA_60 max_sharpe | 600/5029 pregões
+2026-12-09 00:28:48,022 Série 12/36 RNA_60 max_sharpe | 700/5029 pregões
+2026-12-09 00:28:48,287 Série 12/36 RNA_60 max_sharpe | 800/5029 pregões
+2026-12-09 00:28:48,518 Série 12/36 RNA_60 max_sharpe | 900/5029 pregões
+2026-12-09 00:28:48,962 Série 12/36 RNA_60 max_sharpe | 1000/5029 pregões
+2026-12-09 00:28:49,622 Série 12/36 RNA_60 max_sharpe | 1100/5029 pregões
+2026-12-09 00:28:49,932 Série 12/36 RNA_60 max_sharpe | 1200/5029 pregões
+2026-12-09 00:28:50,240 Série 12/36 RNA_60 max_sharpe | 1300/5029 pregões
+2026-12-09 00:28:50,472 Série 12/36 RNA_60 max_sharpe | 1400/5029 pregões
+2026-12-09 00:28:50,728 Série 12/36 RNA_60 max_sharpe | 1500/5029 pregões
+2026-12-09 00:28:50,914 Série 12/36 RNA_60 max_sharpe | 1600/5029 pregões
+2026-12-09 00:28:51,102 Série 12/36 RNA_60 max_sharpe | 1700/5029 pregões
+2026-12-09 00:28:51,394 Série 12/36 RNA_60 max_sharpe | 1800/5029 pregões
+2026-12-09 00:28:51,699 Série 12/36 RNA_60 max_sharpe | 1900/5029 pregões
+2026-12-09 00:28:52,072 Série 12/36 RNA_60 max_sharpe | 2000/5029 pregões
+2026-12-09 00:28:52,425 Série 12/36 RNA_60 max_sharpe | 2100/5029 pregões
+2026-12-09 00:28:52,848 Série 12/36 RNA_60 max_sharpe | 2200/5029 pregões
+2026-12-09 00:28:53,104 Série 12/36 RNA_60 max_sharpe | 2300/5029 pregões
+2026-12-09 00:28:53,376 Série 12/36 RNA_60 max_sharpe | 2400/5029 pregões
+2026-12-09 00:28:53,715 Série 12/36 RNA_60 max_sharpe | 2500/5029 pregões
+2026-12-09 00:28:54,188 Série 12/36 RNA_60 max_sharpe | 2600/5029 pregões
+2026-12-09 00:28:54,516 Série 12/36 RNA_60 max_sharpe | 2700/5029 pregões
+2026-12-09 00:28:54,980 Série 12/36 RNA_60 max_sharpe | 2800/5029 pregões
+2026-12-09 00:28:55,478 Série 12/36 RNA_60 max_sharpe | 2900/5029 pregões
+2026-12-09 00:28:55,795 Série 12/36 RNA_60 max_sharpe | 3000/5029 pregões
+2026-12-09 00:28:56,037 Série 12/36 RNA_60 max_sharpe | 3100/5029 pregões
+2026-12-09 00:28:56,237 Série 12/36 RNA_60 max_sharpe | 3200/5029 pregões
+2026-12-09 00:28:56,443 Série 12/36 RNA_60 max_sharpe | 3300/5029 pregões
+2026-12-09 00:28:56,642 Série 12/36 RNA_60 max_sharpe | 3400/5029 pregões
+2026-12-09 00:28:56,939 Série 12/36 RNA_60 max_sharpe | 3500/5029 pregões
+2026-12-09 00:28:57,222 Série 12/36 RNA_60 max_sharpe | 3600/5029 pregões
+2026-12-09 00:28:57,517 Série 12/36 RNA_60 max_sharpe | 3700/5029 pregões
+2026-12-09 00:28:57,852 Série 12/36 RNA_60 max_sharpe | 3800/5029 pregões
+2026-12-09 00:28:58,286 Série 12/36 RNA_60 max_sharpe | 3900/5029 pregões
+2026-12-09 00:28:58,715 Série 12/36 RNA_60 max_sharpe | 4000/5029 pregões
+2026-12-09 00:28:58,991 Série 12/36 RNA_60 max_sharpe | 4100/5029 pregões
+2026-12-09 00:28:59,215 Série 12/36 RNA_60 max_sharpe | 4200/5029 pregões
+2026-12-09 00:28:59,578 Série 12/36 RNA_60 max_sharpe | 4300/5029 pregões
+2026-12-09 00:28:59,883 Série 12/36 RNA_60 max_sharpe | 4400/5029 pregões
+2026-12-09 00:29:00,228 Série 12/36 RNA_60 max_sharpe | 4500/5029 pregões
+2026-12-09 00:29:00,581 Série 12/36 RNA_60 max_sharpe | 4600/5029 pregões
+2026-12-09 00:29:00,870 Série 12/36 RNA_60 max_sharpe | 4700/5029 pregões
+2026-12-09 00:29:01,211 Série 12/36 RNA_60 max_sharpe | 4800/5029 pregões
+2026-12-09 00:29:01,503 Série 12/36 RNA_60 max_sharpe | 4900/5029 pregões
+2026-12-09 00:29:01,696 Série 12/36 RNA_60 max_sharpe | 5000/5029 pregões
+2026-12-09 00:29:01,777 Série 12/36 RNA_60 max_sharpe | 5029/5029 pregões
+2026-12-09 00:29:01,788 Concluída 12/36 | RNA_60 max_sharpe | capital 18.79 | caixa 18.79
+2026-12-09 00:29:01,791 Série 13/36 RNA_75 iguais | 100/5029 pregões
+2026-12-09 00:29:01,794 Série 13/36 RNA_75 iguais | 200/5029 pregões
+2026-12-09 00:29:01,796 Série 13/36 RNA_75 iguais | 300/5029 pregões
+2026-12-09 00:29:01,799 Série 13/36 RNA_75 iguais | 400/5029 pregões
+2026-12-09 00:29:01,801 Série 13/36 RNA_75 iguais | 500/5029 pregões
+2026-12-09 00:29:01,803 Série 13/36 RNA_75 iguais | 600/5029 pregões
+2026-12-09 00:29:01,805 Série 13/36 RNA_75 iguais | 700/5029 pregões
+2026-12-09 00:29:01,808 Série 13/36 RNA_75 iguais | 800/5029 pregões
+2026-12-09 00:29:01,811 Série 13/36 RNA_75 iguais | 900/5029 pregões
+2026-12-09 00:29:01,816 Série 13/36 RNA_75 iguais | 1000/5029 pregões
+2026-12-09 00:29:01,820 Série 13/36 RNA_75 iguais | 1100/5029 pregões
+2026-12-09 00:29:01,823 Série 13/36 RNA_75 iguais | 1200/5029 pregões
+2026-12-09 00:29:01,825 Série 13/36 RNA_75 iguais | 1300/5029 pregões
+2026-12-09 00:29:01,827 Série 13/36 RNA_75 iguais | 1400/5029 pregões
+2026-12-09 00:29:01,829 Série 13/36 RNA_75 iguais | 1500/5029 pregões
+2026-12-09 00:29:01,831 Série 13/36 RNA_75 iguais | 1600/5029 pregões
+2026-12-09 00:29:01,834 Série 13/36 RNA_75 iguais | 1700/5029 pregões
+2026-12-09 00:29:01,836 Série 13/36 RNA_75 iguais | 1800/5029 pregões
+2026-12-09 00:29:01,839 Série 13/36 RNA_75 iguais | 1900/5029 pregões
+2026-12-09 00:29:01,842 Série 13/36 RNA_75 iguais | 2000/5029 pregões
+2026-12-09 00:29:01,845 Série 13/36 RNA_75 iguais | 2100/5029 pregões
+2026-12-09 00:29:01,848 Série 13/36 RNA_75 iguais | 2200/5029 pregões
+2026-12-09 00:29:01,850 Série 13/36 RNA_75 iguais | 2300/5029 pregões
+2026-12-09 00:29:01,852 Série 13/36 RNA_75 iguais | 2400/5029 pregões
+2026-12-09 00:29:01,855 Série 13/36 RNA_75 iguais | 2500/5029 pregões
+2026-12-09 00:29:01,859 Série 13/36 RNA_75 iguais | 2600/5029 pregões
+2026-12-09 00:29:01,862 Série 13/36 RNA_75 iguais | 2700/5029 pregões
+2026-12-09 00:29:01,866 Série 13/36 RNA_75 iguais | 2800/5029 pregões
+2026-12-09 00:29:01,869 Série 13/36 RNA_75 iguais | 2900/5029 pregões
+2026-12-09 00:29:01,871 Série 13/36 RNA_75 iguais | 3000/5029 pregões
+2026-12-09 00:29:01,873 Série 13/36 RNA_75 iguais | 3100/5029 pregões
+2026-12-09 00:29:01,875 Série 13/36 RNA_75 iguais | 3200/5029 pregões
+2026-12-09 00:29:01,877 Série 13/36 RNA_75 iguais | 3300/5029 pregões
+2026-12-09 00:29:01,880 Série 13/36 RNA_75 iguais | 3400/5029 pregões
+2026-12-09 00:29:01,882 Série 13/36 RNA_75 iguais | 3500/5029 pregões
+2026-12-09 00:29:01,884 Série 13/36 RNA_75 iguais | 3600/5029 pregões
+2026-12-09 00:29:01,886 Série 13/36 RNA_75 iguais | 3700/5029 pregões
+2026-12-09 00:29:01,905 Série 13/36 RNA_75 iguais | 3800/5029 pregões
+2026-12-09 00:29:01,909 Série 13/36 RNA_75 iguais | 3900/5029 pregões
+2026-12-09 00:29:01,913 Série 13/36 RNA_75 iguais | 4000/5029 pregões
+2026-12-09 00:29:01,915 Série 13/36 RNA_75 iguais | 4100/5029 pregões
+2026-12-09 00:29:01,918 Série 13/36 RNA_75 iguais | 4200/5029 pregões
+2026-12-09 00:29:01,921 Série 13/36 RNA_75 iguais | 4300/5029 pregões
+2026-12-09 00:29:01,924 Série 13/36 RNA_75 iguais | 4400/5029 pregões
+2026-12-09 00:29:01,927 Série 13/36 RNA_75 iguais | 4500/5029 pregões
+2026-12-09 00:29:01,930 Série 13/36 RNA_75 iguais | 4600/5029 pregões
+2026-12-09 00:29:01,933 Série 13/36 RNA_75 iguais | 4700/5029 pregões
+2026-12-09 00:29:01,936 Série 13/36 RNA_75 iguais | 4800/5029 pregões
+2026-12-09 00:29:01,938 Série 13/36 RNA_75 iguais | 4900/5029 pregões
+2026-12-09 00:29:01,940 Série 13/36 RNA_75 iguais | 5000/5029 pregões
+2026-12-09 00:29:01,941 Série 13/36 RNA_75 iguais | 5029/5029 pregões
+2026-12-09 00:29:01,953 Concluída 13/36 | RNA_75 iguais | capital 129.02 | caixa 73.17
+2026-12-09 00:29:02,414 Série 14/36 RNA_75 minima_variancia | 100/5029 pregões
+2026-12-09 00:29:02,994 Série 14/36 RNA_75 minima_variancia | 200/5029 pregões
+2026-12-09 00:29:03,560 Série 14/36 RNA_75 minima_variancia | 300/5029 pregões
+2026-12-09 00:29:04,110 Série 14/36 RNA_75 minima_variancia | 400/5029 pregões
+2026-12-09 00:29:04,484 Série 14/36 RNA_75 minima_variancia | 500/5029 pregões
+2026-12-09 00:29:04,836 Série 14/36 RNA_75 minima_variancia | 600/5029 pregões
+2026-12-09 00:29:05,396 Série 14/36 RNA_75 minima_variancia | 700/5029 pregões
+2026-12-09 00:29:06,122 Série 14/36 RNA_75 minima_variancia | 800/5029 pregões
+2026-12-09 00:29:06,742 Série 14/36 RNA_75 minima_variancia | 900/5029 pregões
+2026-12-09 00:29:07,758 Série 14/36 RNA_75 minima_variancia | 1000/5029 pregões
+2026-12-09 00:29:08,735 Série 14/36 RNA_75 minima_variancia | 1100/5029 pregões
+2026-12-09 00:29:09,203 Série 14/36 RNA_75 minima_variancia | 1200/5029 pregões
+2026-12-09 00:29:09,631 Série 14/36 RNA_75 minima_variancia | 1300/5029 pregões
+2026-12-09 00:29:10,018 Série 14/36 RNA_75 minima_variancia | 1400/5029 pregões
+2026-12-09 00:29:10,324 Série 14/36 RNA_75 minima_variancia | 1500/5029 pregões
+2026-12-09 00:29:10,666 Série 14/36 RNA_75 minima_variancia | 1600/5029 pregões
+2026-12-09 00:29:11,245 Série 14/36 RNA_75 minima_variancia | 1700/5029 pregões
+2026-12-09 00:29:11,701 Série 14/36 RNA_75 minima_variancia | 1800/5029 pregões
+2026-12-09 00:29:12,367 Série 14/36 RNA_75 minima_variancia | 1900/5029 pregões
+2026-12-09 00:29:12,838 Série 14/36 RNA_75 minima_variancia | 2000/5029 pregões
+2026-12-09 00:29:13,410 Série 14/36 RNA_75 minima_variancia | 2100/5029 pregões
+2026-12-09 00:29:14,080 Série 14/36 RNA_75 minima_variancia | 2200/5029 pregões
+2026-12-09 00:29:14,552 Série 14/36 RNA_75 minima_variancia | 2300/5029 pregões
+2026-12-09 00:29:14,953 Série 14/36 RNA_75 minima_variancia | 2400/5029 pregões
+2026-12-09 00:29:15,734 Série 14/36 RNA_75 minima_variancia | 2500/5029 pregões
+2026-12-09 00:29:16,515 Série 14/36 RNA_75 minima_variancia | 2600/5029 pregões
+2026-12-09 00:29:17,335 Série 14/36 RNA_75 minima_variancia | 2700/5029 pregões
+2026-12-09 00:29:18,230 Série 14/36 RNA_75 minima_variancia | 2800/5029 pregões
+2026-12-09 00:29:18,805 Série 14/36 RNA_75 minima_variancia | 2900/5029 pregões
+2026-12-09 00:29:19,310 Série 14/36 RNA_75 minima_variancia | 3000/5029 pregões
+2026-12-09 00:29:19,709 Série 14/36 RNA_75 minima_variancia | 3100/5029 pregões
+2026-12-09 00:29:19,984 Série 14/36 RNA_75 minima_variancia | 3200/5029 pregões
+2026-12-09 00:29:20,344 Série 14/36 RNA_75 minima_variancia | 3300/5029 pregões
+2026-12-09 00:29:20,766 Série 14/36 RNA_75 minima_variancia | 3400/5029 pregões
+2026-12-09 00:29:21,205 Série 14/36 RNA_75 minima_variancia | 3500/5029 pregões
+2026-12-09 00:29:21,615 Série 14/36 RNA_75 minima_variancia | 3600/5029 pregões
+2026-12-09 00:29:22,001 Série 14/36 RNA_75 minima_variancia | 3700/5029 pregões
+2026-12-09 00:29:22,766 Série 14/36 RNA_75 minima_variancia | 3800/5029 pregões
+2026-12-09 00:29:23,485 Série 14/36 RNA_75 minima_variancia | 3900/5029 pregões
+2026-12-09 00:29:24,159 Série 14/36 RNA_75 minima_variancia | 4000/5029 pregões
+2026-12-09 00:29:24,685 Série 14/36 RNA_75 minima_variancia | 4100/5029 pregões
+2026-12-09 00:29:25,335 Série 14/36 RNA_75 minima_variancia | 4200/5029 pregões
+2026-12-09 00:29:26,015 Série 14/36 RNA_75 minima_variancia | 4300/5029 pregões
+2026-12-09 00:29:26,530 Série 14/36 RNA_75 minima_variancia | 4400/5029 pregões
+2026-12-09 00:29:27,216 Série 14/36 RNA_75 minima_variancia | 4500/5029 pregões
+2026-12-09 00:29:27,769 Série 14/36 RNA_75 minima_variancia | 4600/5029 pregões
+2026-12-09 00:29:28,319 Série 14/36 RNA_75 minima_variancia | 4700/5029 pregões
+2026-12-09 00:29:28,784 Série 14/36 RNA_75 minima_variancia | 4800/5029 pregões
+2026-12-09 00:29:29,179 Série 14/36 RNA_75 minima_variancia | 4900/5029 pregões
+2026-12-09 00:29:29,602 Série 14/36 RNA_75 minima_variancia | 5000/5029 pregões
+2026-12-09 00:29:29,793 Série 14/36 RNA_75 minima_variancia | 5029/5029 pregões
+2026-12-09 00:29:29,806 Concluída 14/36 | RNA_75 minima_variancia | capital 2038.61 | caixa 1155.60
+2026-12-09 00:29:30,099 Série 15/36 RNA_75 max_sharpe | 100/5029 pregões
+2026-12-09 00:29:30,413 Série 15/36 RNA_75 max_sharpe | 200/5029 pregões
+2026-12-09 00:29:30,853 Série 15/36 RNA_75 max_sharpe | 300/5029 pregões
+2026-12-09 00:29:31,144 Série 15/36 RNA_75 max_sharpe | 400/5029 pregões
+2026-12-09 00:29:31,406 Série 15/36 RNA_75 max_sharpe | 500/5029 pregões
+2026-12-09 00:29:31,631 Série 15/36 RNA_75 max_sharpe | 600/5029 pregões
+2026-12-09 00:29:31,878 Série 15/36 RNA_75 max_sharpe | 700/5029 pregões
+2026-12-09 00:29:32,164 Série 15/36 RNA_75 max_sharpe | 800/5029 pregões
+2026-12-09 00:29:32,439 Série 15/36 RNA_75 max_sharpe | 900/5029 pregões
+2026-12-09 00:29:32,923 Série 15/36 RNA_75 max_sharpe | 1000/5029 pregões
+2026-12-09 00:29:33,532 Série 15/36 RNA_75 max_sharpe | 1100/5029 pregões
+2026-12-09 00:29:33,837 Série 15/36 RNA_75 max_sharpe | 1200/5029 pregões
+2026-12-09 00:29:34,108 Série 15/36 RNA_75 max_sharpe | 1300/5029 pregões
+2026-12-09 00:29:34,288 Série 15/36 RNA_75 max_sharpe | 1400/5029 pregões
+2026-12-09 00:29:34,493 Série 15/36 RNA_75 max_sharpe | 1500/5029 pregões
+2026-12-09 00:29:34,679 Série 15/36 RNA_75 max_sharpe | 1600/5029 pregões
+2026-12-09 00:29:34,858 Série 15/36 RNA_75 max_sharpe | 1700/5029 pregões
+2026-12-09 00:29:35,189 Série 15/36 RNA_75 max_sharpe | 1800/5029 pregões
+2026-12-09 00:29:35,490 Série 15/36 RNA_75 max_sharpe | 1900/5029 pregões
+2026-12-09 00:29:35,876 Série 15/36 RNA_75 max_sharpe | 2000/5029 pregões
+2026-12-09 00:29:36,207 Série 15/36 RNA_75 max_sharpe | 2100/5029 pregões
+2026-12-09 00:29:36,580 Série 15/36 RNA_75 max_sharpe | 2200/5029 pregões
+2026-12-09 00:29:36,817 Série 15/36 RNA_75 max_sharpe | 2300/5029 pregões
+2026-12-09 00:29:37,024 Série 15/36 RNA_75 max_sharpe | 2400/5029 pregões
+2026-12-09 00:29:37,335 Série 15/36 RNA_75 max_sharpe | 2500/5029 pregões
+2026-12-09 00:29:37,886 Série 15/36 RNA_75 max_sharpe | 2600/5029 pregões
+2026-12-09 00:29:38,205 Série 15/36 RNA_75 max_sharpe | 2700/5029 pregões
+2026-12-09 00:29:38,684 Série 15/36 RNA_75 max_sharpe | 2800/5029 pregões
+2026-12-09 00:29:39,214 Série 15/36 RNA_75 max_sharpe | 2900/5029 pregões
+2026-12-09 00:29:39,494 Série 15/36 RNA_75 max_sharpe | 3000/5029 pregões
+2026-12-09 00:29:39,693 Série 15/36 RNA_75 max_sharpe | 3100/5029 pregões
+2026-12-09 00:29:39,864 Série 15/36 RNA_75 max_sharpe | 3200/5029 pregões
+2026-12-09 00:29:40,069 Série 15/36 RNA_75 max_sharpe | 3300/5029 pregões
+2026-12-09 00:29:40,254 Série 15/36 RNA_75 max_sharpe | 3400/5029 pregões
+2026-12-09 00:29:40,581 Série 15/36 RNA_75 max_sharpe | 3500/5029 pregões
+2026-12-09 00:29:40,851 Série 15/36 RNA_75 max_sharpe | 3600/5029 pregões
+2026-12-09 00:29:41,116 Série 15/36 RNA_75 max_sharpe | 3700/5029 pregões
+2026-12-09 00:29:41,407 Série 15/36 RNA_75 max_sharpe | 3800/5029 pregões
+2026-12-09 00:29:41,823 Série 15/36 RNA_75 max_sharpe | 3900/5029 pregões
+2026-12-09 00:29:42,225 Série 15/36 RNA_75 max_sharpe | 4000/5029 pregões
+2026-12-09 00:29:42,482 Série 15/36 RNA_75 max_sharpe | 4100/5029 pregões
+2026-12-09 00:29:42,658 Série 15/36 RNA_75 max_sharpe | 4200/5029 pregões
+2026-12-09 00:29:43,033 Série 15/36 RNA_75 max_sharpe | 4300/5029 pregões
+2026-12-09 00:29:43,341 Série 15/36 RNA_75 max_sharpe | 4400/5029 pregões
+2026-12-09 00:29:43,669 Série 15/36 RNA_75 max_sharpe | 4500/5029 pregões
+2026-12-09 00:29:44,006 Série 15/36 RNA_75 max_sharpe | 4600/5029 pregões
+2026-12-09 00:29:44,264 Série 15/36 RNA_75 max_sharpe | 4700/5029 pregões
+2026-12-09 00:29:44,584 Série 15/36 RNA_75 max_sharpe | 4800/5029 pregões
+2026-12-09 00:29:44,845 Série 15/36 RNA_75 max_sharpe | 4900/5029 pregões
+2026-12-09 00:29:45,027 Série 15/36 RNA_75 max_sharpe | 5000/5029 pregões
+2026-12-09 00:29:45,098 Série 15/36 RNA_75 max_sharpe | 5029/5029 pregões
+2026-12-09 00:29:45,109 Concluída 15/36 | RNA_75 max_sharpe | capital 108.03 | caixa 108.03
+2026-12-09 00:29:45,113 Série 16/36 RNA_90 iguais | 100/5029 pregões
+2026-12-09 00:29:45,115 Série 16/36 RNA_90 iguais | 200/5029 pregões
+2026-12-09 00:29:45,117 Série 16/36 RNA_90 iguais | 300/5029 pregões
+2026-12-09 00:29:45,120 Série 16/36 RNA_90 iguais | 400/5029 pregões
+2026-12-09 00:29:45,122 Série 16/36 RNA_90 iguais | 500/5029 pregões
+2026-12-09 00:29:45,123 Série 16/36 RNA_90 iguais | 600/5029 pregões
+2026-12-09 00:29:45,126 Série 16/36 RNA_90 iguais | 700/5029 pregões
+2026-12-09 00:29:45,129 Série 16/36 RNA_90 iguais | 800/5029 pregões
+2026-12-09 00:29:45,132 Série 16/36 RNA_90 iguais | 900/5029 pregões
+2026-12-09 00:29:45,136 Série 16/36 RNA_90 iguais | 1000/5029 pregões
+2026-12-09 00:29:45,141 Série 16/36 RNA_90 iguais | 1100/5029 pregões
+2026-12-09 00:29:45,143 Série 16/36 RNA_90 iguais | 1200/5029 pregões
+2026-12-09 00:29:45,145 Série 16/36 RNA_90 iguais | 1300/5029 pregões
+2026-12-09 00:29:45,147 Série 16/36 RNA_90 iguais | 1400/5029 pregões
+2026-12-09 00:29:45,149 Série 16/36 RNA_90 iguais | 1500/5029 pregões
+2026-12-09 00:29:45,151 Série 16/36 RNA_90 iguais | 1600/5029 pregões
+2026-12-09 00:29:45,154 Série 16/36 RNA_90 iguais | 1700/5029 pregões
+2026-12-09 00:29:45,156 Série 16/36 RNA_90 iguais | 1800/5029 pregões
+2026-12-09 00:29:45,159 Série 16/36 RNA_90 iguais | 1900/5029 pregões
+2026-12-09 00:29:45,162 Série 16/36 RNA_90 iguais | 2000/5029 pregões
+2026-12-09 00:29:45,164 Série 16/36 RNA_90 iguais | 2100/5029 pregões
+2026-12-09 00:29:45,167 Série 16/36 RNA_90 iguais | 2200/5029 pregões
+2026-12-09 00:29:45,169 Série 16/36 RNA_90 iguais | 2300/5029 pregões
+2026-12-09 00:29:45,171 Série 16/36 RNA_90 iguais | 2400/5029 pregões
+2026-12-09 00:29:45,174 Série 16/36 RNA_90 iguais | 2500/5029 pregões
+2026-12-09 00:29:45,178 Série 16/36 RNA_90 iguais | 2600/5029 pregões
+2026-12-09 00:29:45,181 Série 16/36 RNA_90 iguais | 2700/5029 pregões
+2026-12-09 00:29:45,185 Série 16/36 RNA_90 iguais | 2800/5029 pregões
+2026-12-09 00:29:45,188 Série 16/36 RNA_90 iguais | 2900/5029 pregões
+2026-12-09 00:29:45,190 Série 16/36 RNA_90 iguais | 3000/5029 pregões
+2026-12-09 00:29:45,207 Série 16/36 RNA_90 iguais | 3100/5029 pregões
+2026-12-09 00:29:45,208 Série 16/36 RNA_90 iguais | 3200/5029 pregões
+2026-12-09 00:29:45,210 Série 16/36 RNA_90 iguais | 3300/5029 pregões
+2026-12-09 00:29:45,213 Série 16/36 RNA_90 iguais | 3400/5029 pregões
+2026-12-09 00:29:45,215 Série 16/36 RNA_90 iguais | 3500/5029 pregões
+2026-12-09 00:29:45,217 Série 16/36 RNA_90 iguais | 3600/5029 pregões
+2026-12-09 00:29:45,219 Série 16/36 RNA_90 iguais | 3700/5029 pregões
+2026-12-09 00:29:45,223 Série 16/36 RNA_90 iguais | 3800/5029 pregões
+2026-12-09 00:29:45,226 Série 16/36 RNA_90 iguais | 3900/5029 pregões
+2026-12-09 00:29:45,230 Série 16/36 RNA_90 iguais | 4000/5029 pregões
+2026-12-09 00:29:45,232 Série 16/36 RNA_90 iguais | 4100/5029 pregões
+2026-12-09 00:29:45,235 Série 16/36 RNA_90 iguais | 4200/5029 pregões
+2026-12-09 00:29:45,238 Série 16/36 RNA_90 iguais | 4300/5029 pregões
+2026-12-09 00:29:45,240 Série 16/36 RNA_90 iguais | 4400/5029 pregões
+2026-12-09 00:29:45,244 Série 16/36 RNA_90 iguais | 4500/5029 pregões
+2026-12-09 00:29:45,246 Série 16/36 RNA_90 iguais | 4600/5029 pregões
+2026-12-09 00:29:45,249 Série 16/36 RNA_90 iguais | 4700/5029 pregões
+2026-12-09 00:29:45,251 Série 16/36 RNA_90 iguais | 4800/5029 pregões
+2026-12-09 00:29:45,253 Série 16/36 RNA_90 iguais | 4900/5029 pregões
+2026-12-09 00:29:45,256 Série 16/36 RNA_90 iguais | 5000/5029 pregões
+2026-12-09 00:29:45,257 Série 16/36 RNA_90 iguais | 5029/5029 pregões
+2026-12-09 00:29:45,269 Concluída 16/36 | RNA_90 iguais | capital 172.08 | caixa 132.64
+2026-12-09 00:29:45,735 Série 17/36 RNA_90 minima_variancia | 100/5029 pregões
+2026-12-09 00:29:46,288 Série 17/36 RNA_90 minima_variancia | 200/5029 pregões
+2026-12-09 00:29:46,845 Série 17/36 RNA_90 minima_variancia | 300/5029 pregões
+2026-12-09 00:29:47,375 Série 17/36 RNA_90 minima_variancia | 400/5029 pregões
+2026-12-09 00:29:47,730 Série 17/36 RNA_90 minima_variancia | 500/5029 pregões
+2026-12-09 00:29:48,051 Série 17/36 RNA_90 minima_variancia | 600/5029 pregões
+2026-12-09 00:29:48,570 Série 17/36 RNA_90 minima_variancia | 700/5029 pregões
+2026-12-09 00:29:49,267 Série 17/36 RNA_90 minima_variancia | 800/5029 pregões
+2026-12-09 00:29:49,871 Série 17/36 RNA_90 minima_variancia | 900/5029 pregões
+2026-12-09 00:29:50,762 Série 17/36 RNA_90 minima_variancia | 1000/5029 pregões
+2026-12-09 00:29:51,657 Série 17/36 RNA_90 minima_variancia | 1100/5029 pregões
+2026-12-09 00:29:52,146 Série 17/36 RNA_90 minima_variancia | 1200/5029 pregões
+2026-12-09 00:29:52,550 Série 17/36 RNA_90 minima_variancia | 1300/5029 pregões
+2026-12-09 00:29:52,945 Série 17/36 RNA_90 minima_variancia | 1400/5029 pregões
+2026-12-09 00:29:53,246 Série 17/36 RNA_90 minima_variancia | 1500/5029 pregões
+2026-12-09 00:29:53,504 Série 17/36 RNA_90 minima_variancia | 1600/5029 pregões
+2026-12-09 00:29:53,988 Série 17/36 RNA_90 minima_variancia | 1700/5029 pregões
+2026-12-09 00:29:54,435 Série 17/36 RNA_90 minima_variancia | 1800/5029 pregões
+2026-12-09 00:29:55,076 Série 17/36 RNA_90 minima_variancia | 1900/5029 pregões
+2026-12-09 00:29:55,640 Série 17/36 RNA_90 minima_variancia | 2000/5029 pregões
+2026-12-09 00:29:56,126 Série 17/36 RNA_90 minima_variancia | 2100/5029 pregões
+2026-12-09 00:29:56,656 Série 17/36 RNA_90 minima_variancia | 2200/5029 pregões
+2026-12-09 00:29:57,128 Série 17/36 RNA_90 minima_variancia | 2300/5029 pregões
+2026-12-09 00:29:57,471 Série 17/36 RNA_90 minima_variancia | 2400/5029 pregões
+2026-12-09 00:29:58,316 Série 17/36 RNA_90 minima_variancia | 2500/5029 pregões
+2026-12-09 00:29:58,982 Série 17/36 RNA_90 minima_variancia | 2600/5029 pregões
+2026-12-09 00:29:59,748 Série 17/36 RNA_90 minima_variancia | 2700/5029 pregões
+2026-12-09 00:30:00,643 Série 17/36 RNA_90 minima_variancia | 2800/5029 pregões
+2026-12-09 00:30:01,216 Série 17/36 RNA_90 minima_variancia | 2900/5029 pregões
+2026-12-09 00:30:01,631 Série 17/36 RNA_90 minima_variancia | 3000/5029 pregões
+2026-12-09 00:30:02,013 Série 17/36 RNA_90 minima_variancia | 3100/5029 pregões
+2026-12-09 00:30:02,283 Série 17/36 RNA_90 minima_variancia | 3200/5029 pregões
+2026-12-09 00:30:02,615 Série 17/36 RNA_90 minima_variancia | 3300/5029 pregões
+2026-12-09 00:30:03,061 Série 17/36 RNA_90 minima_variancia | 3400/5029 pregões
+2026-12-09 00:30:03,553 Série 17/36 RNA_90 minima_variancia | 3500/5029 pregões
+2026-12-09 00:30:03,907 Série 17/36 RNA_90 minima_variancia | 3600/5029 pregões
+2026-12-09 00:30:04,228 Série 17/36 RNA_90 minima_variancia | 3700/5029 pregões
+2026-12-09 00:30:05,006 Série 17/36 RNA_90 minima_variancia | 3800/5029 pregões
+2026-12-09 00:30:05,713 Série 17/36 RNA_90 minima_variancia | 3900/5029 pregões
+2026-12-09 00:30:06,458 Série 17/36 RNA_90 minima_variancia | 4000/5029 pregões
+2026-12-09 00:30:06,864 Série 17/36 RNA_90 minima_variancia | 4100/5029 pregões
+2026-12-09 00:30:07,435 Série 17/36 RNA_90 minima_variancia | 4200/5029 pregões
+2026-12-09 00:30:08,109 Série 17/36 RNA_90 minima_variancia | 4300/5029 pregões
+2026-12-09 00:30:08,721 Série 17/36 RNA_90 minima_variancia | 4400/5029 pregões
+2026-12-09 00:30:09,331 Série 17/36 RNA_90 minima_variancia | 4500/5029 pregões
+2026-12-09 00:30:09,785 Série 17/36 RNA_90 minima_variancia | 4600/5029 pregões
+2026-12-09 00:30:10,275 Série 17/36 RNA_90 minima_variancia | 4700/5029 pregões
+2026-12-09 00:30:10,744 Série 17/36 RNA_90 minima_variancia | 4800/5029 pregões
+2026-12-09 00:30:11,186 Série 17/36 RNA_90 minima_variancia | 4900/5029 pregões
+2026-12-09 00:30:11,649 Série 17/36 RNA_90 minima_variancia | 5000/5029 pregões
+2026-12-09 00:30:11,815 Série 17/36 RNA_90 minima_variancia | 5029/5029 pregões
+2026-12-09 00:30:11,826 Concluída 17/36 | RNA_90 minima_variancia | capital 3309.24 | caixa 3290.44
+2026-12-09 00:30:12,050 Série 18/36 RNA_90 max_sharpe | 100/5029 pregões
+2026-12-09 00:30:12,284 Série 18/36 RNA_90 max_sharpe | 200/5029 pregões
+2026-12-09 00:30:12,680 Série 18/36 RNA_90 max_sharpe | 300/5029 pregões
+2026-12-09 00:30:12,973 Série 18/36 RNA_90 max_sharpe | 400/5029 pregões
+2026-12-09 00:30:13,214 Série 18/36 RNA_90 max_sharpe | 500/5029 pregões
+2026-12-09 00:30:13,472 Série 18/36 RNA_90 max_sharpe | 600/5029 pregões
+2026-12-09 00:30:13,768 Série 18/36 RNA_90 max_sharpe | 700/5029 pregões
+2026-12-09 00:30:14,054 Série 18/36 RNA_90 max_sharpe | 800/5029 pregões
+2026-12-09 00:30:14,342 Série 18/36 RNA_90 max_sharpe | 900/5029 pregões
+2026-12-09 00:30:14,722 Série 18/36 RNA_90 max_sharpe | 1000/5029 pregões
+2026-12-09 00:30:15,238 Série 18/36 RNA_90 max_sharpe | 1100/5029 pregões
+2026-12-09 00:30:15,519 Série 18/36 RNA_90 max_sharpe | 1200/5029 pregões
+2026-12-09 00:30:15,797 Série 18/36 RNA_90 max_sharpe | 1300/5029 pregões
+2026-12-09 00:30:15,990 Série 18/36 RNA_90 max_sharpe | 1400/5029 pregões
+2026-12-09 00:30:16,228 Série 18/36 RNA_90 max_sharpe | 1500/5029 pregões
+2026-12-09 00:30:16,420 Série 18/36 RNA_90 max_sharpe | 1600/5029 pregões
+2026-12-09 00:30:16,629 Série 18/36 RNA_90 max_sharpe | 1700/5029 pregões
+2026-12-09 00:30:16,934 Série 18/36 RNA_90 max_sharpe | 1800/5029 pregões
+2026-12-09 00:30:17,218 Série 18/36 RNA_90 max_sharpe | 1900/5029 pregões
+2026-12-09 00:30:17,533 Série 18/36 RNA_90 max_sharpe | 2000/5029 pregões
+2026-12-09 00:30:17,773 Série 18/36 RNA_90 max_sharpe | 2100/5029 pregões
+2026-12-09 00:30:18,040 Série 18/36 RNA_90 max_sharpe | 2200/5029 pregões
+2026-12-09 00:30:18,281 Série 18/36 RNA_90 max_sharpe | 2300/5029 pregões
+2026-12-09 00:30:18,504 Série 18/36 RNA_90 max_sharpe | 2400/5029 pregões
+2026-12-09 00:30:18,838 Série 18/36 RNA_90 max_sharpe | 2500/5029 pregões
+2026-12-09 00:30:19,347 Série 18/36 RNA_90 max_sharpe | 2600/5029 pregões
+2026-12-09 00:30:19,648 Série 18/36 RNA_90 max_sharpe | 2700/5029 pregões
+2026-12-09 00:30:20,070 Série 18/36 RNA_90 max_sharpe | 2800/5029 pregões
+2026-12-09 00:30:20,481 Série 18/36 RNA_90 max_sharpe | 2900/5029 pregões
+2026-12-09 00:30:20,736 Série 18/36 RNA_90 max_sharpe | 3000/5029 pregões
+2026-12-09 00:30:20,976 Série 18/36 RNA_90 max_sharpe | 3100/5029 pregões
+2026-12-09 00:30:21,178 Série 18/36 RNA_90 max_sharpe | 3200/5029 pregões
+2026-12-09 00:30:21,401 Série 18/36 RNA_90 max_sharpe | 3300/5029 pregões
+2026-12-09 00:30:21,597 Série 18/36 RNA_90 max_sharpe | 3400/5029 pregões
+2026-12-09 00:30:21,921 Série 18/36 RNA_90 max_sharpe | 3500/5029 pregões
+2026-12-09 00:30:22,177 Série 18/36 RNA_90 max_sharpe | 3600/5029 pregões
+2026-12-09 00:30:22,459 Série 18/36 RNA_90 max_sharpe | 3700/5029 pregões
+2026-12-09 00:30:22,733 Série 18/36 RNA_90 max_sharpe | 3800/5029 pregões
+2026-12-09 00:30:23,055 Série 18/36 RNA_90 max_sharpe | 3900/5029 pregões
+2026-12-09 00:30:23,406 Série 18/36 RNA_90 max_sharpe | 4000/5029 pregões
+2026-12-09 00:30:23,690 Série 18/36 RNA_90 max_sharpe | 4100/5029 pregões
+2026-12-09 00:30:23,897 Série 18/36 RNA_90 max_sharpe | 4200/5029 pregões
+2026-12-09 00:30:24,257 Série 18/36 RNA_90 max_sharpe | 4300/5029 pregões
+2026-12-09 00:30:24,558 Série 18/36 RNA_90 max_sharpe | 4400/5029 pregões
+2026-12-09 00:30:24,861 Série 18/36 RNA_90 max_sharpe | 4500/5029 pregões
+2026-12-09 00:30:25,182 Série 18/36 RNA_90 max_sharpe | 4600/5029 pregões
+2026-12-09 00:30:25,399 Série 18/36 RNA_90 max_sharpe | 4700/5029 pregões
+2026-12-09 00:30:25,664 Série 18/36 RNA_90 max_sharpe | 4800/5029 pregões
+2026-12-09 00:30:25,859 Série 18/36 RNA_90 max_sharpe | 4900/5029 pregões
+2026-12-09 00:30:26,036 Série 18/36 RNA_90 max_sharpe | 5000/5029 pregões
+2026-12-09 00:30:26,109 Série 18/36 RNA_90 max_sharpe | 5029/5029 pregões
+2026-12-09 00:30:26,120 Concluída 18/36 | RNA_90 max_sharpe | capital 194.30 | caixa 194.30
+2026-12-09 00:30:26,124 Série 19/36 RF_60 iguais | 100/5029 pregões
+2026-12-09 00:30:26,126 Série 19/36 RF_60 iguais | 200/5029 pregões
+2026-12-09 00:30:26,128 Série 19/36 RF_60 iguais | 300/5029 pregões
+2026-12-09 00:30:26,130 Série 19/36 RF_60 iguais | 400/5029 pregões
+2026-12-09 00:30:26,132 Série 19/36 RF_60 iguais | 500/5029 pregões
+2026-12-09 00:30:26,134 Série 19/36 RF_60 iguais | 600/5029 pregões
+2026-12-09 00:30:26,137 Série 19/36 RF_60 iguais | 700/5029 pregões
+2026-12-09 00:30:26,140 Série 19/36 RF_60 iguais | 800/5029 pregões
+2026-12-09 00:30:26,143 Série 19/36 RF_60 iguais | 900/5029 pregões
+2026-12-09 00:30:26,148 Série 19/36 RF_60 iguais | 1000/5029 pregões
+2026-12-09 00:30:26,152 Série 19/36 RF_60 iguais | 1100/5029 pregões
+2026-12-09 00:30:26,154 Série 19/36 RF_60 iguais | 1200/5029 pregões
+2026-12-09 00:30:26,157 Série 19/36 RF_60 iguais | 1300/5029 pregões
+2026-12-09 00:30:26,159 Série 19/36 RF_60 iguais | 1400/5029 pregões
+2026-12-09 00:30:26,160 Série 19/36 RF_60 iguais | 1500/5029 pregões
+2026-12-09 00:30:26,162 Série 19/36 RF_60 iguais | 1600/5029 pregões
+2026-12-09 00:30:26,165 Série 19/36 RF_60 iguais | 1700/5029 pregões
+2026-12-09 00:30:26,167 Série 19/36 RF_60 iguais | 1800/5029 pregões
+2026-12-09 00:30:26,170 Série 19/36 RF_60 iguais | 1900/5029 pregões
+2026-12-09 00:30:26,173 Série 19/36 RF_60 iguais | 2000/5029 pregões
+2026-12-09 00:30:26,175 Série 19/36 RF_60 iguais | 2100/5029 pregões
+2026-12-09 00:30:26,178 Série 19/36 RF_60 iguais | 2200/5029 pregões
+2026-12-09 00:30:26,180 Série 19/36 RF_60 iguais | 2300/5029 pregões
+2026-12-09 00:30:26,182 Série 19/36 RF_60 iguais | 2400/5029 pregões
+2026-12-09 00:30:26,185 Série 19/36 RF_60 iguais | 2500/5029 pregões
+2026-12-09 00:30:26,188 Série 19/36 RF_60 iguais | 2600/5029 pregões
+2026-12-09 00:30:26,192 Série 19/36 RF_60 iguais | 2700/5029 pregões
+2026-12-09 00:30:26,195 Série 19/36 RF_60 iguais | 2800/5029 pregões
+2026-12-09 00:30:26,198 Série 19/36 RF_60 iguais | 2900/5029 pregões
+2026-12-09 00:30:26,200 Série 19/36 RF_60 iguais | 3000/5029 pregões
+2026-12-09 00:30:26,203 Série 19/36 RF_60 iguais | 3100/5029 pregões
+2026-12-09 00:30:26,204 Série 19/36 RF_60 iguais | 3200/5029 pregões
+2026-12-09 00:30:26,206 Série 19/36 RF_60 iguais | 3300/5029 pregões
+2026-12-09 00:30:26,224 Série 19/36 RF_60 iguais | 3400/5029 pregões
+2026-12-09 00:30:26,227 Série 19/36 RF_60 iguais | 3500/5029 pregões
+2026-12-09 00:30:26,229 Série 19/36 RF_60 iguais | 3600/5029 pregões
+2026-12-09 00:30:26,231 Série 19/36 RF_60 iguais | 3700/5029 pregões
+2026-12-09 00:30:26,235 Série 19/36 RF_60 iguais | 3800/5029 pregões
+2026-12-09 00:30:26,239 Série 19/36 RF_60 iguais | 3900/5029 pregões
+2026-12-09 00:30:26,243 Série 19/36 RF_60 iguais | 4000/5029 pregões
+2026-12-09 00:30:26,245 Série 19/36 RF_60 iguais | 4100/5029 pregões
+2026-12-09 00:30:26,248 Série 19/36 RF_60 iguais | 4200/5029 pregões
+2026-12-09 00:30:26,252 Série 19/36 RF_60 iguais | 4300/5029 pregões
+2026-12-09 00:30:26,255 Série 19/36 RF_60 iguais | 4400/5029 pregões
+2026-12-09 00:30:26,258 Série 19/36 RF_60 iguais | 4500/5029 pregões
+2026-12-09 00:30:26,262 Série 19/36 RF_60 iguais | 4600/5029 pregões
+2026-12-09 00:30:26,264 Série 19/36 RF_60 iguais | 4700/5029 pregões
+2026-12-09 00:30:26,267 Série 19/36 RF_60 iguais | 4800/5029 pregões
+2026-12-09 00:30:26,270 Série 19/36 RF_60 iguais | 4900/5029 pregões
+2026-12-09 00:30:26,273 Série 19/36 RF_60 iguais | 5000/5029 pregões
+2026-12-09 00:30:26,274 Série 19/36 RF_60 iguais | 5029/5029 pregões
+2026-12-09 00:30:26,289 Concluída 19/36 | RF_60 iguais | capital 83.86 | caixa 33.60
+2026-12-09 00:30:26,743 Série 20/36 RF_60 minima_variancia | 100/5029 pregões
+2026-12-09 00:30:27,238 Série 20/36 RF_60 minima_variancia | 200/5029 pregões
+2026-12-09 00:30:27,721 Série 20/36 RF_60 minima_variancia | 300/5029 pregões
+2026-12-09 00:30:28,172 Série 20/36 RF_60 minima_variancia | 400/5029 pregões
+2026-12-09 00:30:28,461 Série 20/36 RF_60 minima_variancia | 500/5029 pregões
+2026-12-09 00:30:28,790 Série 20/36 RF_60 minima_variancia | 600/5029 pregões
+2026-12-09 00:30:29,303 Série 20/36 RF_60 minima_variancia | 700/5029 pregões
+2026-12-09 00:30:29,931 Série 20/36 RF_60 minima_variancia | 800/5029 pregões
+2026-12-09 00:30:30,469 Série 20/36 RF_60 minima_variancia | 900/5029 pregões
+2026-12-09 00:30:31,635 Série 20/36 RF_60 minima_variancia | 1000/5029 pregões
+2026-12-09 00:30:32,547 Série 20/36 RF_60 minima_variancia | 1100/5029 pregões
+2026-12-09 00:30:32,939 Série 20/36 RF_60 minima_variancia | 1200/5029 pregões
+2026-12-09 00:30:33,303 Série 20/36 RF_60 minima_variancia | 1300/5029 pregões
+2026-12-09 00:30:33,658 Série 20/36 RF_60 minima_variancia | 1400/5029 pregões
+2026-12-09 00:30:33,856 Série 20/36 RF_60 minima_variancia | 1500/5029 pregões
+2026-12-09 00:30:34,105 Série 20/36 RF_60 minima_variancia | 1600/5029 pregões
+2026-12-09 00:30:34,634 Série 20/36 RF_60 minima_variancia | 1700/5029 pregões
+2026-12-09 00:30:35,038 Série 20/36 RF_60 minima_variancia | 1800/5029 pregões
+2026-12-09 00:30:35,616 Série 20/36 RF_60 minima_variancia | 1900/5029 pregões
+2026-12-09 00:30:36,124 Série 20/36 RF_60 minima_variancia | 2000/5029 pregões
+2026-12-09 00:30:36,566 Série 20/36 RF_60 minima_variancia | 2100/5029 pregões
+2026-12-09 00:30:37,060 Série 20/36 RF_60 minima_variancia | 2200/5029 pregões
+2026-12-09 00:30:37,465 Série 20/36 RF_60 minima_variancia | 2300/5029 pregões
+2026-12-09 00:30:37,820 Série 20/36 RF_60 minima_variancia | 2400/5029 pregões
+2026-12-09 00:30:38,583 Série 20/36 RF_60 minima_variancia | 2500/5029 pregões
+2026-12-09 00:30:39,291 Série 20/36 RF_60 minima_variancia | 2600/5029 pregões
+2026-12-09 00:30:39,970 Série 20/36 RF_60 minima_variancia | 2700/5029 pregões
+2026-12-09 00:30:40,844 Série 20/36 RF_60 minima_variancia | 2800/5029 pregões
+2026-12-09 00:30:41,429 Série 20/36 RF_60 minima_variancia | 2900/5029 pregões
+2026-12-09 00:30:41,837 Série 20/36 RF_60 minima_variancia | 3000/5029 pregões
+2026-12-09 00:30:42,139 Série 20/36 RF_60 minima_variancia | 3100/5029 pregões
+2026-12-09 00:30:42,338 Série 20/36 RF_60 minima_variancia | 3200/5029 pregões
+2026-12-09 00:30:42,609 Série 20/36 RF_60 minima_variancia | 3300/5029 pregões
+2026-12-09 00:30:43,040 Série 20/36 RF_60 minima_variancia | 3400/5029 pregões
+2026-12-09 00:30:43,502 Série 20/36 RF_60 minima_variancia | 3500/5029 pregões
+2026-12-09 00:30:43,880 Série 20/36 RF_60 minima_variancia | 3600/5029 pregões
+2026-12-09 00:30:44,190 Série 20/36 RF_60 minima_variancia | 3700/5029 pregões
+2026-12-09 00:30:44,918 Série 20/36 RF_60 minima_variancia | 3800/5029 pregões
+2026-12-09 00:30:45,674 Série 20/36 RF_60 minima_variancia | 3900/5029 pregões
+2026-12-09 00:30:46,323 Série 20/36 RF_60 minima_variancia | 4000/5029 pregões
+2026-12-09 00:30:46,859 Série 20/36 RF_60 minima_variancia | 4100/5029 pregões
+2026-12-09 00:30:47,369 Série 20/36 RF_60 minima_variancia | 4200/5029 pregões
+2026-12-09 00:30:47,942 Série 20/36 RF_60 minima_variancia | 4300/5029 pregões
+2026-12-09 00:30:48,495 Série 20/36 RF_60 minima_variancia | 4400/5029 pregões
+2026-12-09 00:30:49,125 Série 20/36 RF_60 minima_variancia | 4500/5029 pregões
+2026-12-09 00:30:49,655 Série 20/36 RF_60 minima_variancia | 4600/5029 pregões
+2026-12-09 00:30:50,077 Série 20/36 RF_60 minima_variancia | 4700/5029 pregões
+2026-12-09 00:30:50,451 Série 20/36 RF_60 minima_variancia | 4800/5029 pregões
+2026-12-09 00:30:50,870 Série 20/36 RF_60 minima_variancia | 4900/5029 pregões
+2026-12-09 00:30:51,289 Série 20/36 RF_60 minima_variancia | 5000/5029 pregões
+2026-12-09 00:30:51,474 Série 20/36 RF_60 minima_variancia | 5029/5029 pregões
+2026-12-09 00:30:51,488 Concluída 20/36 | RF_60 minima_variancia | capital 1300.08 | caixa 961.91
+2026-12-09 00:30:51,758 Série 21/36 RF_60 max_sharpe | 100/5029 pregões
+2026-12-09 00:30:52,053 Série 21/36 RF_60 max_sharpe | 200/5029 pregões
+2026-12-09 00:30:52,423 Série 21/36 RF_60 max_sharpe | 300/5029 pregões
+2026-12-09 00:30:52,654 Série 21/36 RF_60 max_sharpe | 400/5029 pregões
+2026-12-09 00:30:52,851 Série 21/36 RF_60 max_sharpe | 500/5029 pregões
+2026-12-09 00:30:53,061 Série 21/36 RF_60 max_sharpe | 600/5029 pregões
+2026-12-09 00:30:53,291 Série 21/36 RF_60 max_sharpe | 700/5029 pregões
+2026-12-09 00:30:53,576 Série 21/36 RF_60 max_sharpe | 800/5029 pregões
+2026-12-09 00:30:53,828 Série 21/36 RF_60 max_sharpe | 900/5029 pregões
+2026-12-09 00:30:54,348 Série 21/36 RF_60 max_sharpe | 1000/5029 pregões
+2026-12-09 00:30:54,909 Série 21/36 RF_60 max_sharpe | 1100/5029 pregões
+2026-12-09 00:30:55,166 Série 21/36 RF_60 max_sharpe | 1200/5029 pregões
+2026-12-09 00:30:55,393 Série 21/36 RF_60 max_sharpe | 1300/5029 pregões
+2026-12-09 00:30:55,562 Série 21/36 RF_60 max_sharpe | 1400/5029 pregões
+2026-12-09 00:30:55,723 Série 21/36 RF_60 max_sharpe | 1500/5029 pregões
+2026-12-09 00:30:55,876 Série 21/36 RF_60 max_sharpe | 1600/5029 pregões
+2026-12-09 00:30:56,046 Série 21/36 RF_60 max_sharpe | 1700/5029 pregões
+2026-12-09 00:30:56,343 Série 21/36 RF_60 max_sharpe | 1800/5029 pregões
+2026-12-09 00:30:56,597 Série 21/36 RF_60 max_sharpe | 1900/5029 pregões
+2026-12-09 00:30:56,917 Série 21/36 RF_60 max_sharpe | 2000/5029 pregões
+2026-12-09 00:30:57,160 Série 21/36 RF_60 max_sharpe | 2100/5029 pregões
+2026-12-09 00:30:57,550 Série 21/36 RF_60 max_sharpe | 2200/5029 pregões
+2026-12-09 00:30:57,723 Série 21/36 RF_60 max_sharpe | 2300/5029 pregões
+2026-12-09 00:30:57,908 Série 21/36 RF_60 max_sharpe | 2400/5029 pregões
+2026-12-09 00:30:58,158 Série 21/36 RF_60 max_sharpe | 2500/5029 pregões
+2026-12-09 00:30:58,617 Série 21/36 RF_60 max_sharpe | 2600/5029 pregões
+2026-12-09 00:30:58,916 Série 21/36 RF_60 max_sharpe | 2700/5029 pregões
+2026-12-09 00:30:59,367 Série 21/36 RF_60 max_sharpe | 2800/5029 pregões
+2026-12-09 00:30:59,822 Série 21/36 RF_60 max_sharpe | 2900/5029 pregões
+2026-12-09 00:31:00,106 Série 21/36 RF_60 max_sharpe | 3000/5029 pregões
+2026-12-09 00:31:00,320 Série 21/36 RF_60 max_sharpe | 3100/5029 pregões
+2026-12-09 00:31:00,494 Série 21/36 RF_60 max_sharpe | 3200/5029 pregões
+2026-12-09 00:31:00,662 Série 21/36 RF_60 max_sharpe | 3300/5029 pregões
+2026-12-09 00:31:00,839 Série 21/36 RF_60 max_sharpe | 3400/5029 pregões
+2026-12-09 00:31:01,098 Série 21/36 RF_60 max_sharpe | 3500/5029 pregões
+2026-12-09 00:31:01,342 Série 21/36 RF_60 max_sharpe | 3600/5029 pregões
+2026-12-09 00:31:01,575 Série 21/36 RF_60 max_sharpe | 3700/5029 pregões
+2026-12-09 00:31:01,893 Série 21/36 RF_60 max_sharpe | 3800/5029 pregões
+2026-12-09 00:31:02,302 Série 21/36 RF_60 max_sharpe | 3900/5029 pregões
+2026-12-09 00:31:02,675 Série 21/36 RF_60 max_sharpe | 4000/5029 pregões
+2026-12-09 00:31:02,965 Série 21/36 RF_60 max_sharpe | 4100/5029 pregões
+2026-12-09 00:31:03,140 Série 21/36 RF_60 max_sharpe | 4200/5029 pregões
+2026-12-09 00:31:03,433 Série 21/36 RF_60 max_sharpe | 4300/5029 pregões
+2026-12-09 00:31:03,648 Série 21/36 RF_60 max_sharpe | 4400/5029 pregões
+2026-12-09 00:31:03,914 Série 21/36 RF_60 max_sharpe | 4500/5029 pregões
+2026-12-09 00:31:04,258 Série 21/36 RF_60 max_sharpe | 4600/5029 pregões
+2026-12-09 00:31:04,499 Série 21/36 RF_60 max_sharpe | 4700/5029 pregões
+2026-12-09 00:31:04,792 Série 21/36 RF_60 max_sharpe | 4800/5029 pregões
+2026-12-09 00:31:05,050 Série 21/36 RF_60 max_sharpe | 4900/5029 pregões
+2026-12-09 00:31:05,249 Série 21/36 RF_60 max_sharpe | 5000/5029 pregões
+2026-12-09 00:31:05,329 Série 21/36 RF_60 max_sharpe | 5029/5029 pregões
+2026-12-09 00:31:05,342 Concluída 21/36 | RF_60 max_sharpe | capital 101.34 | caixa 101.34
+2026-12-09 00:31:05,346 Série 22/36 RF_75 iguais | 100/5029 pregões
+2026-12-09 00:31:05,348 Série 22/36 RF_75 iguais | 200/5029 pregões
+2026-12-09 00:31:05,351 Série 22/36 RF_75 iguais | 300/5029 pregões
+2026-12-09 00:31:05,354 Série 22/36 RF_75 iguais | 400/5029 pregões
+2026-12-09 00:31:05,356 Série 22/36 RF_75 iguais | 500/5029 pregões
+2026-12-09 00:31:05,358 Série 22/36 RF_75 iguais | 600/5029 pregões
+2026-12-09 00:31:05,361 Série 22/36 RF_75 iguais | 700/5029 pregões
+2026-12-09 00:31:05,365 Série 22/36 RF_75 iguais | 800/5029 pregões
+2026-12-09 00:31:05,368 Série 22/36 RF_75 iguais | 900/5029 pregões
+2026-12-09 00:31:05,374 Série 22/36 RF_75 iguais | 1000/5029 pregões
+2026-12-09 00:31:05,380 Série 22/36 RF_75 iguais | 1100/5029 pregões
+2026-12-09 00:31:05,383 Série 22/36 RF_75 iguais | 1200/5029 pregões
+2026-12-09 00:31:05,386 Série 22/36 RF_75 iguais | 1300/5029 pregões
+2026-12-09 00:31:05,388 Série 22/36 RF_75 iguais | 1400/5029 pregões
+2026-12-09 00:31:05,390 Série 22/36 RF_75 iguais | 1500/5029 pregões
+2026-12-09 00:31:05,392 Série 22/36 RF_75 iguais | 1600/5029 pregões
+2026-12-09 00:31:05,396 Série 22/36 RF_75 iguais | 1700/5029 pregões
+2026-12-09 00:31:05,398 Série 22/36 RF_75 iguais | 1800/5029 pregões
+2026-12-09 00:31:05,401 Série 22/36 RF_75 iguais | 1900/5029 pregões
+2026-12-09 00:31:05,404 Série 22/36 RF_75 iguais | 2000/5029 pregões
+2026-12-09 00:31:05,407 Série 22/36 RF_75 iguais | 2100/5029 pregões
+2026-12-09 00:31:05,410 Série 22/36 RF_75 iguais | 2200/5029 pregões
+2026-12-09 00:31:05,413 Série 22/36 RF_75 iguais | 2300/5029 pregões
+2026-12-09 00:31:05,415 Série 22/36 RF_75 iguais | 2400/5029 pregões
+2026-12-09 00:31:05,418 Série 22/36 RF_75 iguais | 2500/5029 pregões
+2026-12-09 00:31:05,422 Série 22/36 RF_75 iguais | 2600/5029 pregões
+2026-12-09 00:31:05,425 Série 22/36 RF_75 iguais | 2700/5029 pregões
+2026-12-09 00:31:05,429 Série 22/36 RF_75 iguais | 2800/5029 pregões
+2026-12-09 00:31:05,433 Série 22/36 RF_75 iguais | 2900/5029 pregões
+2026-12-09 00:31:05,435 Série 22/36 RF_75 iguais | 3000/5029 pregões
+2026-12-09 00:31:05,437 Série 22/36 RF_75 iguais | 3100/5029 pregões
+2026-12-09 00:31:05,439 Série 22/36 RF_75 iguais | 3200/5029 pregões
+2026-12-09 00:31:05,441 Série 22/36 RF_75 iguais | 3300/5029 pregões
+2026-12-09 00:31:05,443 Série 22/36 RF_75 iguais | 3400/5029 pregões
+2026-12-09 00:31:05,446 Série 22/36 RF_75 iguais | 3500/5029 pregões
+2026-12-09 00:31:05,448 Série 22/36 RF_75 iguais | 3600/5029 pregões
+2026-12-09 00:31:05,450 Série 22/36 RF_75 iguais | 3700/5029 pregões
+2026-12-09 00:31:05,454 Série 22/36 RF_75 iguais | 3800/5029 pregões
+2026-12-09 00:31:05,459 Série 22/36 RF_75 iguais | 3900/5029 pregões
+2026-12-09 00:31:05,462 Série 22/36 RF_75 iguais | 4000/5029 pregões
+2026-12-09 00:31:05,465 Série 22/36 RF_75 iguais | 4100/5029 pregões
+2026-12-09 00:31:05,467 Série 22/36 RF_75 iguais | 4200/5029 pregões
+2026-12-09 00:31:05,471 Série 22/36 RF_75 iguais | 4300/5029 pregões
+2026-12-09 00:31:05,474 Série 22/36 RF_75 iguais | 4400/5029 pregões
+2026-12-09 00:31:05,477 Série 22/36 RF_75 iguais | 4500/5029 pregões
+2026-12-09 00:31:05,480 Série 22/36 RF_75 iguais | 4600/5029 pregões
+2026-12-09 00:31:05,483 Série 22/36 RF_75 iguais | 4700/5029 pregões
+2026-12-09 00:31:05,487 Série 22/36 RF_75 iguais | 4800/5029 pregões
+2026-12-09 00:31:05,489 Série 22/36 RF_75 iguais | 4900/5029 pregões
+2026-12-09 00:31:05,492 Série 22/36 RF_75 iguais | 5000/5029 pregões
+2026-12-09 00:31:05,493 Série 22/36 RF_75 iguais | 5029/5029 pregões
+2026-12-09 00:31:05,506 Concluída 22/36 | RF_75 iguais | capital 89.65 | caixa 42.56
+2026-12-09 00:31:05,889 Série 23/36 RF_75 minima_variancia | 100/5029 pregões
+2026-12-09 00:31:06,300 Série 23/36 RF_75 minima_variancia | 200/5029 pregões
+2026-12-09 00:31:06,769 Série 23/36 RF_75 minima_variancia | 300/5029 pregões
+2026-12-09 00:31:07,209 Série 23/36 RF_75 minima_variancia | 400/5029 pregões
+2026-12-09 00:31:07,547 Série 23/36 RF_75 minima_variancia | 500/5029 pregões
+2026-12-09 00:31:07,901 Série 23/36 RF_75 minima_variancia | 600/5029 pregões
+2026-12-09 00:31:08,359 Série 23/36 RF_75 minima_variancia | 700/5029 pregões
+2026-12-09 00:31:08,872 Série 23/36 RF_75 minima_variancia | 800/5029 pregões
+2026-12-09 00:31:09,372 Série 23/36 RF_75 minima_variancia | 900/5029 pregões
+2026-12-09 00:31:10,538 Série 23/36 RF_75 minima_variancia | 1000/5029 pregões
+2026-12-09 00:31:11,431 Série 23/36 RF_75 minima_variancia | 1100/5029 pregões
+2026-12-09 00:31:11,817 Série 23/36 RF_75 minima_variancia | 1200/5029 pregões
+2026-12-09 00:31:12,164 Série 23/36 RF_75 minima_variancia | 1300/5029 pregões
+2026-12-09 00:31:12,542 Série 23/36 RF_75 minima_variancia | 1400/5029 pregões
+2026-12-09 00:31:12,807 Série 23/36 RF_75 minima_variancia | 1500/5029 pregões
+2026-12-09 00:31:13,078 Série 23/36 RF_75 minima_variancia | 1600/5029 pregões
+2026-12-09 00:31:13,586 Série 23/36 RF_75 minima_variancia | 1700/5029 pregões
+2026-12-09 00:31:13,934 Série 23/36 RF_75 minima_variancia | 1800/5029 pregões
+2026-12-09 00:31:14,383 Série 23/36 RF_75 minima_variancia | 1900/5029 pregões
+2026-12-09 00:31:14,877 Série 23/36 RF_75 minima_variancia | 2000/5029 pregões
+2026-12-09 00:31:15,398 Série 23/36 RF_75 minima_variancia | 2100/5029 pregões
+2026-12-09 00:31:15,944 Série 23/36 RF_75 minima_variancia | 2200/5029 pregões
+2026-12-09 00:31:16,340 Série 23/36 RF_75 minima_variancia | 2300/5029 pregões
+2026-12-09 00:31:16,618 Série 23/36 RF_75 minima_variancia | 2400/5029 pregões
+2026-12-09 00:31:17,202 Série 23/36 RF_75 minima_variancia | 2500/5029 pregões
+2026-12-09 00:31:17,972 Série 23/36 RF_75 minima_variancia | 2600/5029 pregões
+2026-12-09 00:31:18,662 Série 23/36 RF_75 minima_variancia | 2700/5029 pregões
+2026-12-09 00:31:19,462 Série 23/36 RF_75 minima_variancia | 2800/5029 pregões
+2026-12-09 00:31:19,963 Série 23/36 RF_75 minima_variancia | 2900/5029 pregões
+2026-12-09 00:31:20,414 Série 23/36 RF_75 minima_variancia | 3000/5029 pregões
+2026-12-09 00:31:20,764 Série 23/36 RF_75 minima_variancia | 3100/5029 pregões
+2026-12-09 00:31:20,988 Série 23/36 RF_75 minima_variancia | 3200/5029 pregões
+2026-12-09 00:31:21,292 Série 23/36 RF_75 minima_variancia | 3300/5029 pregões
+2026-12-09 00:31:21,680 Série 23/36 RF_75 minima_variancia | 3400/5029 pregões
+2026-12-09 00:31:22,041 Série 23/36 RF_75 minima_variancia | 3500/5029 pregões
+2026-12-09 00:31:22,334 Série 23/36 RF_75 minima_variancia | 3600/5029 pregões
+2026-12-09 00:31:22,591 Série 23/36 RF_75 minima_variancia | 3700/5029 pregões
+2026-12-09 00:31:23,373 Série 23/36 RF_75 minima_variancia | 3800/5029 pregões
+2026-12-09 00:31:24,140 Série 23/36 RF_75 minima_variancia | 3900/5029 pregões
+2026-12-09 00:31:24,688 Série 23/36 RF_75 minima_variancia | 4000/5029 pregões
+2026-12-09 00:31:25,136 Série 23/36 RF_75 minima_variancia | 4100/5029 pregões
+2026-12-09 00:31:25,629 Série 23/36 RF_75 minima_variancia | 4200/5029 pregões
+2026-12-09 00:31:26,264 Série 23/36 RF_75 minima_variancia | 4300/5029 pregões
+2026-12-09 00:31:26,816 Série 23/36 RF_75 minima_variancia | 4400/5029 pregões
+2026-12-09 00:31:27,337 Série 23/36 RF_75 minima_variancia | 4500/5029 pregões
+2026-12-09 00:31:27,802 Série 23/36 RF_75 minima_variancia | 4600/5029 pregões
+2026-12-09 00:31:28,310 Série 23/36 RF_75 minima_variancia | 4700/5029 pregões
+2026-12-09 00:31:28,772 Série 23/36 RF_75 minima_variancia | 4800/5029 pregões
+2026-12-09 00:31:29,202 Série 23/36 RF_75 minima_variancia | 4900/5029 pregões
+2026-12-09 00:31:29,601 Série 23/36 RF_75 minima_variancia | 5000/5029 pregões
+2026-12-09 00:31:29,754 Série 23/36 RF_75 minima_variancia | 5029/5029 pregões
+2026-12-09 00:31:29,766 Concluída 23/36 | RF_75 minima_variancia | capital 1365.49 | caixa 1243.56
+2026-12-09 00:31:29,973 Série 24/36 RF_75 max_sharpe | 100/5029 pregões
+2026-12-09 00:31:30,206 Série 24/36 RF_75 max_sharpe | 200/5029 pregões
+2026-12-09 00:31:30,532 Série 24/36 RF_75 max_sharpe | 300/5029 pregões
+2026-12-09 00:31:30,796 Série 24/36 RF_75 max_sharpe | 400/5029 pregões
+2026-12-09 00:31:31,021 Série 24/36 RF_75 max_sharpe | 500/5029 pregões
+2026-12-09 00:31:31,258 Série 24/36 RF_75 max_sharpe | 600/5029 pregões
+2026-12-09 00:31:31,515 Série 24/36 RF_75 max_sharpe | 700/5029 pregões
+2026-12-09 00:31:31,779 Série 24/36 RF_75 max_sharpe | 800/5029 pregões
+2026-12-09 00:31:32,025 Série 24/36 RF_75 max_sharpe | 900/5029 pregões
+2026-12-09 00:31:32,528 Série 24/36 RF_75 max_sharpe | 1000/5029 pregões
+2026-12-09 00:31:33,034 Série 24/36 RF_75 max_sharpe | 1100/5029 pregões
+2026-12-09 00:31:33,276 Série 24/36 RF_75 max_sharpe | 1200/5029 pregões
+2026-12-09 00:31:33,549 Série 24/36 RF_75 max_sharpe | 1300/5029 pregões
+2026-12-09 00:31:33,738 Série 24/36 RF_75 max_sharpe | 1400/5029 pregões
+2026-12-09 00:31:33,927 Série 24/36 RF_75 max_sharpe | 1500/5029 pregões
+2026-12-09 00:31:34,091 Série 24/36 RF_75 max_sharpe | 1600/5029 pregões
+2026-12-09 00:31:34,278 Série 24/36 RF_75 max_sharpe | 1700/5029 pregões
+2026-12-09 00:31:34,551 Série 24/36 RF_75 max_sharpe | 1800/5029 pregões
+2026-12-09 00:31:34,801 Série 24/36 RF_75 max_sharpe | 1900/5029 pregões
+2026-12-09 00:31:35,159 Série 24/36 RF_75 max_sharpe | 2000/5029 pregões
+2026-12-09 00:31:35,383 Série 24/36 RF_75 max_sharpe | 2100/5029 pregões
+2026-12-09 00:31:35,681 Série 24/36 RF_75 max_sharpe | 2200/5029 pregões
+2026-12-09 00:31:35,883 Série 24/36 RF_75 max_sharpe | 2300/5029 pregões
+2026-12-09 00:31:36,106 Série 24/36 RF_75 max_sharpe | 2400/5029 pregões
+2026-12-09 00:31:36,418 Série 24/36 RF_75 max_sharpe | 2500/5029 pregões
+2026-12-09 00:31:36,913 Série 24/36 RF_75 max_sharpe | 2600/5029 pregões
+2026-12-09 00:31:37,172 Série 24/36 RF_75 max_sharpe | 2700/5029 pregões
+2026-12-09 00:31:37,599 Série 24/36 RF_75 max_sharpe | 2800/5029 pregões
+2026-12-09 00:31:38,023 Série 24/36 RF_75 max_sharpe | 2900/5029 pregões
+2026-12-09 00:31:38,238 Série 24/36 RF_75 max_sharpe | 3000/5029 pregões
+2026-12-09 00:31:38,418 Série 24/36 RF_75 max_sharpe | 3100/5029 pregões
+2026-12-09 00:31:38,603 Série 24/36 RF_75 max_sharpe | 3200/5029 pregões
+2026-12-09 00:31:38,798 Série 24/36 RF_75 max_sharpe | 3300/5029 pregões
+2026-12-09 00:31:39,001 Série 24/36 RF_75 max_sharpe | 3400/5029 pregões
+2026-12-09 00:31:39,288 Série 24/36 RF_75 max_sharpe | 3500/5029 pregões
+2026-12-09 00:31:39,526 Série 24/36 RF_75 max_sharpe | 3600/5029 pregões
+2026-12-09 00:31:39,751 Série 24/36 RF_75 max_sharpe | 3700/5029 pregões
+2026-12-09 00:31:40,040 Série 24/36 RF_75 max_sharpe | 3800/5029 pregões
+2026-12-09 00:31:40,469 Série 24/36 RF_75 max_sharpe | 3900/5029 pregões
+2026-12-09 00:31:40,756 Série 24/36 RF_75 max_sharpe | 4000/5029 pregões
+2026-12-09 00:31:40,997 Série 24/36 RF_75 max_sharpe | 4100/5029 pregões
+2026-12-09 00:31:41,159 Série 24/36 RF_75 max_sharpe | 4200/5029 pregões
+2026-12-09 00:31:41,485 Série 24/36 RF_75 max_sharpe | 4300/5029 pregões
+2026-12-09 00:31:41,748 Série 24/36 RF_75 max_sharpe | 4400/5029 pregões
+2026-12-09 00:31:42,063 Série 24/36 RF_75 max_sharpe | 4500/5029 pregões
+2026-12-09 00:31:42,384 Série 24/36 RF_75 max_sharpe | 4600/5029 pregões
+2026-12-09 00:31:42,623 Série 24/36 RF_75 max_sharpe | 4700/5029 pregões
+2026-12-09 00:31:42,930 Série 24/36 RF_75 max_sharpe | 4800/5029 pregões
+2026-12-09 00:31:43,172 Série 24/36 RF_75 max_sharpe | 4900/5029 pregões
+2026-12-09 00:31:43,330 Série 24/36 RF_75 max_sharpe | 5000/5029 pregões
+2026-12-09 00:31:43,390 Série 24/36 RF_75 max_sharpe | 5029/5029 pregões
+2026-12-09 00:31:43,401 Concluída 24/36 | RF_75 max_sharpe | capital 57.22 | caixa 46.12
+2026-12-09 00:31:43,405 Série 25/36 RF_90 iguais | 100/5029 pregões
+2026-12-09 00:31:43,407 Série 25/36 RF_90 iguais | 200/5029 pregões
+2026-12-09 00:31:43,409 Série 25/36 RF_90 iguais | 300/5029 pregões
+2026-12-09 00:31:43,411 Série 25/36 RF_90 iguais | 400/5029 pregões
+2026-12-09 00:31:43,413 Série 25/36 RF_90 iguais | 500/5029 pregões
+2026-12-09 00:31:43,414 Série 25/36 RF_90 iguais | 600/5029 pregões
+2026-12-09 00:31:43,417 Série 25/36 RF_90 iguais | 700/5029 pregões
+2026-12-09 00:31:43,419 Série 25/36 RF_90 iguais | 800/5029 pregões
+2026-12-09 00:31:43,422 Série 25/36 RF_90 iguais | 900/5029 pregões
+2026-12-09 00:31:43,427 Série 25/36 RF_90 iguais | 1000/5029 pregões
+2026-12-09 00:31:43,431 Série 25/36 RF_90 iguais | 1100/5029 pregões
+2026-12-09 00:31:43,434 Série 25/36 RF_90 iguais | 1200/5029 pregões
+2026-12-09 00:31:43,436 Série 25/36 RF_90 iguais | 1300/5029 pregões
+2026-12-09 00:31:43,437 Série 25/36 RF_90 iguais | 1400/5029 pregões
+2026-12-09 00:31:43,439 Série 25/36 RF_90 iguais | 1500/5029 pregões
+2026-12-09 00:31:43,441 Série 25/36 RF_90 iguais | 1600/5029 pregões
+2026-12-09 00:31:43,443 Série 25/36 RF_90 iguais | 1700/5029 pregões
+2026-12-09 00:31:43,445 Série 25/36 RF_90 iguais | 1800/5029 pregões
+2026-12-09 00:31:43,448 Série 25/36 RF_90 iguais | 1900/5029 pregões
+2026-12-09 00:31:43,450 Série 25/36 RF_90 iguais | 2000/5029 pregões
+2026-12-09 00:31:43,453 Série 25/36 RF_90 iguais | 2100/5029 pregões
+2026-12-09 00:31:43,455 Série 25/36 RF_90 iguais | 2200/5029 pregões
+2026-12-09 00:31:43,458 Série 25/36 RF_90 iguais | 2300/5029 pregões
+2026-12-09 00:31:43,459 Série 25/36 RF_90 iguais | 2400/5029 pregões
+2026-12-09 00:31:43,462 Série 25/36 RF_90 iguais | 2500/5029 pregões
+2026-12-09 00:31:43,466 Série 25/36 RF_90 iguais | 2600/5029 pregões
+2026-12-09 00:31:43,469 Série 25/36 RF_90 iguais | 2700/5029 pregões
+2026-12-09 00:31:43,472 Série 25/36 RF_90 iguais | 2800/5029 pregões
+2026-12-09 00:31:43,475 Série 25/36 RF_90 iguais | 2900/5029 pregões
+2026-12-09 00:31:43,477 Série 25/36 RF_90 iguais | 3000/5029 pregões
+2026-12-09 00:31:43,479 Série 25/36 RF_90 iguais | 3100/5029 pregões
+2026-12-09 00:31:43,481 Série 25/36 RF_90 iguais | 3200/5029 pregões
+2026-12-09 00:31:43,483 Série 25/36 RF_90 iguais | 3300/5029 pregões
+2026-12-09 00:31:43,485 Série 25/36 RF_90 iguais | 3400/5029 pregões
+2026-12-09 00:31:43,487 Série 25/36 RF_90 iguais | 3500/5029 pregões
+2026-12-09 00:31:43,489 Série 25/36 RF_90 iguais | 3600/5029 pregões
+2026-12-09 00:31:43,491 Série 25/36 RF_90 iguais | 3700/5029 pregões
+2026-12-09 00:31:43,510 Série 25/36 RF_90 iguais | 3800/5029 pregões
+2026-12-09 00:31:43,514 Série 25/36 RF_90 iguais | 3900/5029 pregões
+2026-12-09 00:31:43,517 Série 25/36 RF_90 iguais | 4000/5029 pregões
+2026-12-09 00:31:43,519 Série 25/36 RF_90 iguais | 4100/5029 pregões
+2026-12-09 00:31:43,522 Série 25/36 RF_90 iguais | 4200/5029 pregões
+2026-12-09 00:31:43,525 Série 25/36 RF_90 iguais | 4300/5029 pregões
+2026-12-09 00:31:43,527 Série 25/36 RF_90 iguais | 4400/5029 pregões
+2026-12-09 00:31:43,530 Série 25/36 RF_90 iguais | 4500/5029 pregões
+2026-12-09 00:31:43,533 Série 25/36 RF_90 iguais | 4600/5029 pregões
+2026-12-09 00:31:43,536 Série 25/36 RF_90 iguais | 4700/5029 pregões
+2026-12-09 00:31:43,538 Série 25/36 RF_90 iguais | 4800/5029 pregões
+2026-12-09 00:31:43,540 Série 25/36 RF_90 iguais | 4900/5029 pregões
+2026-12-09 00:31:43,542 Série 25/36 RF_90 iguais | 5000/5029 pregões
+2026-12-09 00:31:43,543 Série 25/36 RF_90 iguais | 5029/5029 pregões
+2026-12-09 00:31:43,555 Concluída 25/36 | RF_90 iguais | capital 117.79 | caixa 55.65
+2026-12-09 00:31:43,912 Série 26/36 RF_90 minima_variancia | 100/5029 pregões
+2026-12-09 00:31:44,349 Série 26/36 RF_90 minima_variancia | 200/5029 pregões
+2026-12-09 00:31:44,847 Série 26/36 RF_90 minima_variancia | 300/5029 pregões
+2026-12-09 00:31:45,267 Série 26/36 RF_90 minima_variancia | 400/5029 pregões
+2026-12-09 00:31:45,588 Série 26/36 RF_90 minima_variancia | 500/5029 pregões
+2026-12-09 00:31:45,933 Série 26/36 RF_90 minima_variancia | 600/5029 pregões
+2026-12-09 00:31:46,333 Série 26/36 RF_90 minima_variancia | 700/5029 pregões
+2026-12-09 00:31:46,860 Série 26/36 RF_90 minima_variancia | 800/5029 pregões
+2026-12-09 00:31:47,413 Série 26/36 RF_90 minima_variancia | 900/5029 pregões
+2026-12-09 00:31:48,405 Série 26/36 RF_90 minima_variancia | 1000/5029 pregões
+2026-12-09 00:31:49,282 Série 26/36 RF_90 minima_variancia | 1100/5029 pregões
+2026-12-09 00:31:49,689 Série 26/36 RF_90 minima_variancia | 1200/5029 pregões
+2026-12-09 00:31:50,038 Série 26/36 RF_90 minima_variancia | 1300/5029 pregões
+2026-12-09 00:31:50,330 Série 26/36 RF_90 minima_variancia | 1400/5029 pregões
+2026-12-09 00:31:50,595 Série 26/36 RF_90 minima_variancia | 1500/5029 pregões
+2026-12-09 00:31:50,845 Série 26/36 RF_90 minima_variancia | 1600/5029 pregões
+2026-12-09 00:31:51,313 Série 26/36 RF_90 minima_variancia | 1700/5029 pregões
+2026-12-09 00:31:51,660 Série 26/36 RF_90 minima_variancia | 1800/5029 pregões
+2026-12-09 00:31:52,091 Série 26/36 RF_90 minima_variancia | 1900/5029 pregões
+2026-12-09 00:31:52,627 Série 26/36 RF_90 minima_variancia | 2000/5029 pregões
+2026-12-09 00:31:53,124 Série 26/36 RF_90 minima_variancia | 2100/5029 pregões
+2026-12-09 00:31:53,674 Série 26/36 RF_90 minima_variancia | 2200/5029 pregões
+2026-12-09 00:31:54,057 Série 26/36 RF_90 minima_variancia | 2300/5029 pregões
+2026-12-09 00:31:54,310 Série 26/36 RF_90 minima_variancia | 2400/5029 pregões
+2026-12-09 00:31:54,879 Série 26/36 RF_90 minima_variancia | 2500/5029 pregões
+2026-12-09 00:31:55,642 Série 26/36 RF_90 minima_variancia | 2600/5029 pregões
+2026-12-09 00:31:56,351 Série 26/36 RF_90 minima_variancia | 2700/5029 pregões
+2026-12-09 00:31:57,110 Série 26/36 RF_90 minima_variancia | 2800/5029 pregões
+2026-12-09 00:31:57,628 Série 26/36 RF_90 minima_variancia | 2900/5029 pregões
+2026-12-09 00:31:58,096 Série 26/36 RF_90 minima_variancia | 3000/5029 pregões
+2026-12-09 00:31:58,440 Série 26/36 RF_90 minima_variancia | 3100/5029 pregões
+2026-12-09 00:31:58,665 Série 26/36 RF_90 minima_variancia | 3200/5029 pregões
+2026-12-09 00:31:58,946 Série 26/36 RF_90 minima_variancia | 3300/5029 pregões
+2026-12-09 00:31:59,332 Série 26/36 RF_90 minima_variancia | 3400/5029 pregões
+2026-12-09 00:31:59,673 Série 26/36 RF_90 minima_variancia | 3500/5029 pregões
+2026-12-09 00:31:59,968 Série 26/36 RF_90 minima_variancia | 3600/5029 pregões
+2026-12-09 00:32:00,236 Série 26/36 RF_90 minima_variancia | 3700/5029 pregões
+2026-12-09 00:32:01,028 Série 26/36 RF_90 minima_variancia | 3800/5029 pregões
+2026-12-09 00:32:01,777 Série 26/36 RF_90 minima_variancia | 3900/5029 pregões
+2026-12-09 00:32:02,351 Série 26/36 RF_90 minima_variancia | 4000/5029 pregões
+2026-12-09 00:32:02,795 Série 26/36 RF_90 minima_variancia | 4100/5029 pregões
+2026-12-09 00:32:03,274 Série 26/36 RF_90 minima_variancia | 4200/5029 pregões
+2026-12-09 00:32:03,894 Série 26/36 RF_90 minima_variancia | 4300/5029 pregões
+2026-12-09 00:32:04,436 Série 26/36 RF_90 minima_variancia | 4400/5029 pregões
+2026-12-09 00:32:04,967 Série 26/36 RF_90 minima_variancia | 4500/5029 pregões
+2026-12-09 00:32:05,406 Série 26/36 RF_90 minima_variancia | 4600/5029 pregões
+2026-12-09 00:32:05,868 Série 26/36 RF_90 minima_variancia | 4700/5029 pregões
+2026-12-09 00:32:06,299 Série 26/36 RF_90 minima_variancia | 4800/5029 pregões
+2026-12-09 00:32:06,707 Série 26/36 RF_90 minima_variancia | 4900/5029 pregões
+2026-12-09 00:32:07,112 Série 26/36 RF_90 minima_variancia | 5000/5029 pregões
+2026-12-09 00:32:07,271 Série 26/36 RF_90 minima_variancia | 5029/5029 pregões
+2026-12-09 00:32:07,285 Concluída 26/36 | RF_90 minima_variancia | capital 2099.91 | caixa 1858.90
+2026-12-09 00:32:07,507 Série 27/36 RF_90 max_sharpe | 100/5029 pregões
+2026-12-09 00:32:07,723 Série 27/36 RF_90 max_sharpe | 200/5029 pregões
+2026-12-09 00:32:08,048 Série 27/36 RF_90 max_sharpe | 300/5029 pregões
+2026-12-09 00:32:08,260 Série 27/36 RF_90 max_sharpe | 400/5029 pregões
+2026-12-09 00:32:08,479 Série 27/36 RF_90 max_sharpe | 500/5029 pregões
+2026-12-09 00:32:08,711 Série 27/36 RF_90 max_sharpe | 600/5029 pregões
+2026-12-09 00:32:08,970 Série 27/36 RF_90 max_sharpe | 700/5029 pregões
+2026-12-09 00:32:09,223 Série 27/36 RF_90 max_sharpe | 800/5029 pregões
+2026-12-09 00:32:09,462 Série 27/36 RF_90 max_sharpe | 900/5029 pregões
+2026-12-09 00:32:09,924 Série 27/36 RF_90 max_sharpe | 1000/5029 pregões
+2026-12-09 00:32:10,448 Série 27/36 RF_90 max_sharpe | 1100/5029 pregões
+2026-12-09 00:32:10,684 Série 27/36 RF_90 max_sharpe | 1200/5029 pregões
+2026-12-09 00:32:10,934 Série 27/36 RF_90 max_sharpe | 1300/5029 pregões
+2026-12-09 00:32:11,106 Série 27/36 RF_90 max_sharpe | 1400/5029 pregões
+2026-12-09 00:32:11,294 Série 27/36 RF_90 max_sharpe | 1500/5029 pregões
+2026-12-09 00:32:11,447 Série 27/36 RF_90 max_sharpe | 1600/5029 pregões
+2026-12-09 00:32:11,622 Série 27/36 RF_90 max_sharpe | 1700/5029 pregões
+2026-12-09 00:32:11,918 Série 27/36 RF_90 max_sharpe | 1800/5029 pregões
+2026-12-09 00:32:12,136 Série 27/36 RF_90 max_sharpe | 1900/5029 pregões
+2026-12-09 00:32:12,504 Série 27/36 RF_90 max_sharpe | 2000/5029 pregões
+2026-12-09 00:32:12,759 Série 27/36 RF_90 max_sharpe | 2100/5029 pregões
+2026-12-09 00:32:13,026 Série 27/36 RF_90 max_sharpe | 2200/5029 pregões
+2026-12-09 00:32:13,200 Série 27/36 RF_90 max_sharpe | 2300/5029 pregões
+2026-12-09 00:32:13,383 Série 27/36 RF_90 max_sharpe | 2400/5029 pregões
+2026-12-09 00:32:13,657 Série 27/36 RF_90 max_sharpe | 2500/5029 pregões
+2026-12-09 00:32:14,124 Série 27/36 RF_90 max_sharpe | 2600/5029 pregões
+2026-12-09 00:32:14,408 Série 27/36 RF_90 max_sharpe | 2700/5029 pregões
+2026-12-09 00:32:14,832 Série 27/36 RF_90 max_sharpe | 2800/5029 pregões
+2026-12-09 00:32:15,296 Série 27/36 RF_90 max_sharpe | 2900/5029 pregões
+2026-12-09 00:32:15,513 Série 27/36 RF_90 max_sharpe | 3000/5029 pregões
+2026-12-09 00:32:15,697 Série 27/36 RF_90 max_sharpe | 3100/5029 pregões
+2026-12-09 00:32:15,861 Série 27/36 RF_90 max_sharpe | 3200/5029 pregões
+2026-12-09 00:32:16,042 Série 27/36 RF_90 max_sharpe | 3300/5029 pregões
+2026-12-09 00:32:16,224 Série 27/36 RF_90 max_sharpe | 3400/5029 pregões
+2026-12-09 00:32:16,496 Série 27/36 RF_90 max_sharpe | 3500/5029 pregões
+2026-12-09 00:32:16,719 Série 27/36 RF_90 max_sharpe | 3600/5029 pregões
+2026-12-09 00:32:16,943 Série 27/36 RF_90 max_sharpe | 3700/5029 pregões
+2026-12-09 00:32:17,233 Série 27/36 RF_90 max_sharpe | 3800/5029 pregões
+2026-12-09 00:32:17,665 Série 27/36 RF_90 max_sharpe | 3900/5029 pregões
+2026-12-09 00:32:18,010 Série 27/36 RF_90 max_sharpe | 4000/5029 pregões
+2026-12-09 00:32:18,251 Série 27/36 RF_90 max_sharpe | 4100/5029 pregões
+2026-12-09 00:32:18,391 Série 27/36 RF_90 max_sharpe | 4200/5029 pregões
+2026-12-09 00:32:18,678 Série 27/36 RF_90 max_sharpe | 4300/5029 pregões
+2026-12-09 00:32:18,918 Série 27/36 RF_90 max_sharpe | 4400/5029 pregões
+2026-12-09 00:32:19,203 Série 27/36 RF_90 max_sharpe | 4500/5029 pregões
+2026-12-09 00:32:19,525 Série 27/36 RF_90 max_sharpe | 4600/5029 pregões
+2026-12-09 00:32:19,753 Série 27/36 RF_90 max_sharpe | 4700/5029 pregões
+2026-12-09 00:32:20,041 Série 27/36 RF_90 max_sharpe | 4800/5029 pregões
+2026-12-09 00:32:20,272 Série 27/36 RF_90 max_sharpe | 4900/5029 pregões
+2026-12-09 00:32:20,464 Série 27/36 RF_90 max_sharpe | 5000/5029 pregões
+2026-12-09 00:32:20,544 Série 27/36 RF_90 max_sharpe | 5029/5029 pregões
+2026-12-09 00:32:20,557 Concluída 27/36 | RF_90 max_sharpe | capital 473.91 | caixa 461.34
+2026-12-09 00:32:20,559 Série 28/36 ensemble_total iguais | 100/5029 pregões
+2026-12-09 00:32:20,560 Série 28/36 ensemble_total iguais | 200/5029 pregões
+2026-12-09 00:32:20,561 Série 28/36 ensemble_total iguais | 300/5029 pregões
+2026-12-09 00:32:20,562 Série 28/36 ensemble_total iguais | 400/5029 pregões
+2026-12-09 00:32:20,562 Série 28/36 ensemble_total iguais | 500/5029 pregões
+2026-12-09 00:32:20,563 Série 28/36 ensemble_total iguais | 600/5029 pregões
+2026-12-09 00:32:20,564 Série 28/36 ensemble_total iguais | 700/5029 pregões
+2026-12-09 00:32:20,565 Série 28/36 ensemble_total iguais | 800/5029 pregões
+2026-12-09 00:32:20,566 Série 28/36 ensemble_total iguais | 900/5029 pregões
+2026-12-09 00:32:20,568 Série 28/36 ensemble_total iguais | 1000/5029 pregões
+2026-12-09 00:32:20,569 Série 28/36 ensemble_total iguais | 1100/5029 pregões
+2026-12-09 00:32:20,570 Série 28/36 ensemble_total iguais | 1200/5029 pregões
+2026-12-09 00:32:20,570 Série 28/36 ensemble_total iguais | 1300/5029 pregões
+2026-12-09 00:32:20,571 Série 28/36 ensemble_total iguais | 1400/5029 pregões
+2026-12-09 00:32:20,572 Série 28/36 ensemble_total iguais | 1500/5029 pregões
+2026-12-09 00:32:20,573 Série 28/36 ensemble_total iguais | 1600/5029 pregões
+2026-12-09 00:32:20,574 Série 28/36 ensemble_total iguais | 1700/5029 pregões
+2026-12-09 00:32:20,575 Série 28/36 ensemble_total iguais | 1800/5029 pregões
+2026-12-09 00:32:20,576 Série 28/36 ensemble_total iguais | 1900/5029 pregões
+2026-12-09 00:32:20,576 Série 28/36 ensemble_total iguais | 2000/5029 pregões
+2026-12-09 00:32:20,577 Série 28/36 ensemble_total iguais | 2100/5029 pregões
+2026-12-09 00:32:20,578 Série 28/36 ensemble_total iguais | 2200/5029 pregões
+2026-12-09 00:32:20,579 Série 28/36 ensemble_total iguais | 2300/5029 pregões
+2026-12-09 00:32:20,580 Série 28/36 ensemble_total iguais | 2400/5029 pregões
+2026-12-09 00:32:20,581 Série 28/36 ensemble_total iguais | 2500/5029 pregões
+2026-12-09 00:32:20,582 Série 28/36 ensemble_total iguais | 2600/5029 pregões
+2026-12-09 00:32:20,583 Série 28/36 ensemble_total iguais | 2700/5029 pregões
+2026-12-09 00:32:20,584 Série 28/36 ensemble_total iguais | 2800/5029 pregões
+2026-12-09 00:32:20,585 Série 28/36 ensemble_total iguais | 2900/5029 pregões
+2026-12-09 00:32:20,586 Série 28/36 ensemble_total iguais | 3000/5029 pregões
+2026-12-09 00:32:20,587 Série 28/36 ensemble_total iguais | 3100/5029 pregões
+2026-12-09 00:32:20,587 Série 28/36 ensemble_total iguais | 3200/5029 pregões
+2026-12-09 00:32:20,588 Série 28/36 ensemble_total iguais | 3300/5029 pregões
+2026-12-09 00:32:20,589 Série 28/36 ensemble_total iguais | 3400/5029 pregões
+2026-12-09 00:32:20,590 Série 28/36 ensemble_total iguais | 3500/5029 pregões
+2026-12-09 00:32:20,591 Série 28/36 ensemble_total iguais | 3600/5029 pregões
+2026-12-09 00:32:20,591 Série 28/36 ensemble_total iguais | 3700/5029 pregões
+2026-12-09 00:32:20,593 Série 28/36 ensemble_total iguais | 3800/5029 pregões
+2026-12-09 00:32:20,594 Série 28/36 ensemble_total iguais | 3900/5029 pregões
+2026-12-09 00:32:20,594 Série 28/36 ensemble_total iguais | 4000/5029 pregões
+2026-12-09 00:32:20,611 Série 28/36 ensemble_total iguais | 4100/5029 pregões
+2026-12-09 00:32:20,612 Série 28/36 ensemble_total iguais | 4200/5029 pregões
+2026-12-09 00:32:20,613 Série 28/36 ensemble_total iguais | 4300/5029 pregões
+2026-12-09 00:32:20,613 Série 28/36 ensemble_total iguais | 4400/5029 pregões
+2026-12-09 00:32:20,614 Série 28/36 ensemble_total iguais | 4500/5029 pregões
+2026-12-09 00:32:20,615 Série 28/36 ensemble_total iguais | 4600/5029 pregões
+2026-12-09 00:32:20,615 Série 28/36 ensemble_total iguais | 4700/5029 pregões
+2026-12-09 00:32:20,616 Série 28/36 ensemble_total iguais | 4800/5029 pregões
+2026-12-09 00:32:20,617 Série 28/36 ensemble_total iguais | 4900/5029 pregões
+2026-12-09 00:32:20,617 Série 28/36 ensemble_total iguais | 5000/5029 pregões
+2026-12-09 00:32:20,617 Série 28/36 ensemble_total iguais | 5029/5029 pregões
+2026-12-09 00:32:20,627 Concluída 28/36 | ensemble_total iguais | capital 115.88 | caixa 0.00
+2026-12-09 00:32:20,678 Série 29/36 ensemble_total minima_variancia | 100/5029 pregões
+2026-12-09 00:32:20,787 Série 29/36 ensemble_total minima_variancia | 200/5029 pregões
+2026-12-09 00:32:20,873 Série 29/36 ensemble_total minima_variancia | 300/5029 pregões
+2026-12-09 00:32:20,943 Série 29/36 ensemble_total minima_variancia | 400/5029 pregões
+2026-12-09 00:32:20,973 Série 29/36 ensemble_total minima_variancia | 500/5029 pregões
+2026-12-09 00:32:21,001 Série 29/36 ensemble_total minima_variancia | 600/5029 pregões
+2026-12-09 00:32:21,046 Série 29/36 ensemble_total minima_variancia | 700/5029 pregões
+2026-12-09 00:32:21,162 Série 29/36 ensemble_total minima_variancia | 800/5029 pregões
+2026-12-09 00:32:21,268 Série 29/36 ensemble_total minima_variancia | 900/5029 pregões
+2026-12-09 00:32:21,725 Série 29/36 ensemble_total minima_variancia | 1000/5029 pregões
+2026-12-09 00:32:22,074 Série 29/36 ensemble_total minima_variancia | 1100/5029 pregões
+2026-12-09 00:32:22,165 Série 29/36 ensemble_total minima_variancia | 1200/5029 pregões
+2026-12-09 00:32:22,199 Série 29/36 ensemble_total minima_variancia | 1300/5029 pregões
+2026-12-09 00:32:22,219 Série 29/36 ensemble_total minima_variancia | 1400/5029 pregões
+2026-12-09 00:32:22,231 Série 29/36 ensemble_total minima_variancia | 1500/5029 pregões
+2026-12-09 00:32:22,244 Série 29/36 ensemble_total minima_variancia | 1600/5029 pregões
+2026-12-09 00:32:22,344 Série 29/36 ensemble_total minima_variancia | 1700/5029 pregões
+2026-12-09 00:32:22,416 Série 29/36 ensemble_total minima_variancia | 1800/5029 pregões
+2026-12-09 00:32:22,571 Série 29/36 ensemble_total minima_variancia | 1900/5029 pregões
+2026-12-09 00:32:22,721 Série 29/36 ensemble_total minima_variancia | 2000/5029 pregões
+2026-12-09 00:32:22,857 Série 29/36 ensemble_total minima_variancia | 2100/5029 pregões
+2026-12-09 00:32:23,037 Série 29/36 ensemble_total minima_variancia | 2200/5029 pregões
+2026-12-09 00:32:23,094 Série 29/36 ensemble_total minima_variancia | 2300/5029 pregões
+2026-12-09 00:32:23,118 Série 29/36 ensemble_total minima_variancia | 2400/5029 pregões
+2026-12-09 00:32:23,259 Série 29/36 ensemble_total minima_variancia | 2500/5029 pregões
+2026-12-09 00:32:23,473 Série 29/36 ensemble_total minima_variancia | 2600/5029 pregões
+2026-12-09 00:32:23,630 Série 29/36 ensemble_total minima_variancia | 2700/5029 pregões
+2026-12-09 00:32:23,871 Série 29/36 ensemble_total minima_variancia | 2800/5029 pregões
+2026-12-09 00:32:24,065 Série 29/36 ensemble_total minima_variancia | 2900/5029 pregões
+2026-12-09 00:32:24,124 Série 29/36 ensemble_total minima_variancia | 3000/5029 pregões
+2026-12-09 00:32:24,150 Série 29/36 ensemble_total minima_variancia | 3100/5029 pregões
+2026-12-09 00:32:24,161 Série 29/36 ensemble_total minima_variancia | 3200/5029 pregões
+2026-12-09 00:32:24,179 Série 29/36 ensemble_total minima_variancia | 3300/5029 pregões
+2026-12-09 00:32:24,227 Série 29/36 ensemble_total minima_variancia | 3400/5029 pregões
+2026-12-09 00:32:24,308 Série 29/36 ensemble_total minima_variancia | 3500/5029 pregões
+2026-12-09 00:32:24,337 Série 29/36 ensemble_total minima_variancia | 3600/5029 pregões
+2026-12-09 00:32:24,353 Série 29/36 ensemble_total minima_variancia | 3700/5029 pregões
+2026-12-09 00:32:24,584 Série 29/36 ensemble_total minima_variancia | 3800/5029 pregões
+2026-12-09 00:32:24,832 Série 29/36 ensemble_total minima_variancia | 3900/5029 pregões
+2026-12-09 00:32:24,957 Série 29/36 ensemble_total minima_variancia | 4000/5029 pregões
+2026-12-09 00:32:25,046 Série 29/36 ensemble_total minima_variancia | 4100/5029 pregões
+2026-12-09 00:32:25,145 Série 29/36 ensemble_total minima_variancia | 4200/5029 pregões
+2026-12-09 00:32:25,333 Série 29/36 ensemble_total minima_variancia | 4300/5029 pregões
+2026-12-09 00:32:25,493 Série 29/36 ensemble_total minima_variancia | 4400/5029 pregões
+2026-12-09 00:32:25,687 Série 29/36 ensemble_total minima_variancia | 4500/5029 pregões
+2026-12-09 00:32:25,846 Série 29/36 ensemble_total minima_variancia | 4600/5029 pregões
+2026-12-09 00:32:25,927 Série 29/36 ensemble_total minima_variancia | 4700/5029 pregões
+2026-12-09 00:32:26,018 Série 29/36 ensemble_total minima_variancia | 4800/5029 pregões
+2026-12-09 00:32:26,081 Série 29/36 ensemble_total minima_variancia | 4900/5029 pregões
+2026-12-09 00:32:26,152 Série 29/36 ensemble_total minima_variancia | 5000/5029 pregões
+2026-12-09 00:32:26,184 Série 29/36 ensemble_total minima_variancia | 5029/5029 pregões
+2026-12-09 00:32:26,194 Concluída 29/36 | ensemble_total minima_variancia | capital 118.71 | caixa 0.00
+2026-12-09 00:32:26,243 Série 30/36 ensemble_total max_sharpe | 100/5029 pregões
+2026-12-09 00:32:26,333 Série 30/36 ensemble_total max_sharpe | 200/5029 pregões
+2026-12-09 00:32:26,422 Série 30/36 ensemble_total max_sharpe | 300/5029 pregões
+2026-12-09 00:32:26,502 Série 30/36 ensemble_total max_sharpe | 400/5029 pregões
+2026-12-09 00:32:26,574 Série 30/36 ensemble_total max_sharpe | 500/5029 pregões
+2026-12-09 00:32:26,618 Série 30/36 ensemble_total max_sharpe | 600/5029 pregões
+2026-12-09 00:32:26,663 Série 30/36 ensemble_total max_sharpe | 700/5029 pregões
+2026-12-09 00:32:26,752 Série 30/36 ensemble_total max_sharpe | 800/5029 pregões
+2026-12-09 00:32:26,840 Série 30/36 ensemble_total max_sharpe | 900/5029 pregões
+2026-12-09 00:32:27,066 Série 30/36 ensemble_total max_sharpe | 1000/5029 pregões
+2026-12-09 00:32:27,324 Série 30/36 ensemble_total max_sharpe | 1100/5029 pregões
+2026-12-09 00:32:27,408 Série 30/36 ensemble_total max_sharpe | 1200/5029 pregões
+2026-12-09 00:32:27,458 Série 30/36 ensemble_total max_sharpe | 1300/5029 pregões
+2026-12-09 00:32:27,476 Série 30/36 ensemble_total max_sharpe | 1400/5029 pregões
+2026-12-09 00:32:27,489 Série 30/36 ensemble_total max_sharpe | 1500/5029 pregões
+2026-12-09 00:32:27,502 Série 30/36 ensemble_total max_sharpe | 1600/5029 pregões
+2026-12-09 00:32:27,564 Série 30/36 ensemble_total max_sharpe | 1700/5029 pregões
+2026-12-09 00:32:27,642 Série 30/36 ensemble_total max_sharpe | 1800/5029 pregões
+2026-12-09 00:32:27,740 Série 30/36 ensemble_total max_sharpe | 1900/5029 pregões
+2026-12-09 00:32:27,882 Série 30/36 ensemble_total max_sharpe | 2000/5029 pregões
+2026-12-09 00:32:27,976 Série 30/36 ensemble_total max_sharpe | 2100/5029 pregões
+2026-12-09 00:32:28,118 Série 30/36 ensemble_total max_sharpe | 2200/5029 pregões
+2026-12-09 00:32:28,162 Série 30/36 ensemble_total max_sharpe | 2300/5029 pregões
+2026-12-09 00:32:28,185 Série 30/36 ensemble_total max_sharpe | 2400/5029 pregões
+2026-12-09 00:32:28,270 Série 30/36 ensemble_total max_sharpe | 2500/5029 pregões
+2026-12-09 00:32:28,447 Série 30/36 ensemble_total max_sharpe | 2600/5029 pregões
+2026-12-09 00:32:28,552 Série 30/36 ensemble_total max_sharpe | 2700/5029 pregões
+2026-12-09 00:32:28,713 Série 30/36 ensemble_total max_sharpe | 2800/5029 pregões
+2026-12-09 00:32:28,880 Série 30/36 ensemble_total max_sharpe | 2900/5029 pregões
+2026-12-09 00:32:28,943 Série 30/36 ensemble_total max_sharpe | 3000/5029 pregões
+2026-12-09 00:32:28,966 Série 30/36 ensemble_total max_sharpe | 3100/5029 pregões
+2026-12-09 00:32:28,976 Série 30/36 ensemble_total max_sharpe | 3200/5029 pregões
+2026-12-09 00:32:28,994 Série 30/36 ensemble_total max_sharpe | 3300/5029 pregões
+2026-12-09 00:32:29,023 Série 30/36 ensemble_total max_sharpe | 3400/5029 pregões
+2026-12-09 00:32:29,089 Série 30/36 ensemble_total max_sharpe | 3500/5029 pregões
+2026-12-09 00:32:29,114 Série 30/36 ensemble_total max_sharpe | 3600/5029 pregões
+2026-12-09 00:32:29,148 Série 30/36 ensemble_total max_sharpe | 3700/5029 pregões
+2026-12-09 00:32:29,231 Série 30/36 ensemble_total max_sharpe | 3800/5029 pregões
+2026-12-09 00:32:29,382 Série 30/36 ensemble_total max_sharpe | 3900/5029 pregões
+2026-12-09 00:32:29,478 Série 30/36 ensemble_total max_sharpe | 4000/5029 pregões
+2026-12-09 00:32:29,561 Série 30/36 ensemble_total max_sharpe | 4100/5029 pregões
+2026-12-09 00:32:29,619 Série 30/36 ensemble_total max_sharpe | 4200/5029 pregões
+2026-12-09 00:32:29,738 Série 30/36 ensemble_total max_sharpe | 4300/5029 pregões
+2026-12-09 00:32:29,840 Série 30/36 ensemble_total max_sharpe | 4400/5029 pregões
+2026-12-09 00:32:29,939 Série 30/36 ensemble_total max_sharpe | 4500/5029 pregões
+2026-12-09 00:32:30,080 Série 30/36 ensemble_total max_sharpe | 4600/5029 pregões
+2026-12-09 00:32:30,157 Série 30/36 ensemble_total max_sharpe | 4700/5029 pregões
+2026-12-09 00:32:30,245 Série 30/36 ensemble_total max_sharpe | 4800/5029 pregões
+2026-12-09 00:32:30,302 Série 30/36 ensemble_total max_sharpe | 4900/5029 pregões
+2026-12-09 00:32:30,363 Série 30/36 ensemble_total max_sharpe | 5000/5029 pregões
+2026-12-09 00:32:30,396 Série 30/36 ensemble_total max_sharpe | 5029/5029 pregões
+2026-12-09 00:32:30,406 Concluída 30/36 | ensemble_total max_sharpe | capital 107.71 | caixa 0.00
+2026-12-09 00:32:30,409 Série 31/36 ensemble_parcial iguais | 100/5029 pregões
+2026-12-09 00:32:30,411 Série 31/36 ensemble_parcial iguais | 200/5029 pregões
+2026-12-09 00:32:30,413 Série 31/36 ensemble_parcial iguais | 300/5029 pregões
+2026-12-09 00:32:30,414 Série 31/36 ensemble_parcial iguais | 400/5029 pregões
+2026-12-09 00:32:30,415 Série 31/36 ensemble_parcial iguais | 500/5029 pregões
+2026-12-09 00:32:30,416 Série 31/36 ensemble_parcial iguais | 600/5029 pregões
+2026-12-09 00:32:30,418 Série 31/36 ensemble_parcial iguais | 700/5029 pregões
+2026-12-09 00:32:30,420 Série 31/36 ensemble_parcial iguais | 800/5029 pregões
+2026-12-09 00:32:30,422 Série 31/36 ensemble_parcial iguais | 900/5029 pregões
+2026-12-09 00:32:30,427 Série 31/36 ensemble_parcial iguais | 1000/5029 pregões
+2026-12-09 00:32:30,432 Série 31/36 ensemble_parcial iguais | 1100/5029 pregões
+2026-12-09 00:32:30,434 Série 31/36 ensemble_parcial iguais | 1200/5029 pregões
+2026-12-09 00:32:30,436 Série 31/36 ensemble_parcial iguais | 1300/5029 pregões
+2026-12-09 00:32:30,437 Série 31/36 ensemble_parcial iguais | 1400/5029 pregões
+2026-12-09 00:32:30,438 Série 31/36 ensemble_parcial iguais | 1500/5029 pregões
+2026-12-09 00:32:30,439 Série 31/36 ensemble_parcial iguais | 1600/5029 pregões
+2026-12-09 00:32:30,441 Série 31/36 ensemble_parcial iguais | 1700/5029 pregões
+2026-12-09 00:32:30,443 Série 31/36 ensemble_parcial iguais | 1800/5029 pregões
+2026-12-09 00:32:30,445 Série 31/36 ensemble_parcial iguais | 1900/5029 pregões
+2026-12-09 00:32:30,447 Série 31/36 ensemble_parcial iguais | 2000/5029 pregões
+2026-12-09 00:32:30,449 Série 31/36 ensemble_parcial iguais | 2100/5029 pregões
+2026-12-09 00:32:30,451 Série 31/36 ensemble_parcial iguais | 2200/5029 pregões
+2026-12-09 00:32:30,453 Série 31/36 ensemble_parcial iguais | 2300/5029 pregões
+2026-12-09 00:32:30,454 Série 31/36 ensemble_parcial iguais | 2400/5029 pregões
+2026-12-09 00:32:30,456 Série 31/36 ensemble_parcial iguais | 2500/5029 pregões
+2026-12-09 00:32:30,460 Série 31/36 ensemble_parcial iguais | 2600/5029 pregões
+2026-12-09 00:32:30,462 Série 31/36 ensemble_parcial iguais | 2700/5029 pregões
+2026-12-09 00:32:30,466 Série 31/36 ensemble_parcial iguais | 2800/5029 pregões
+2026-12-09 00:32:30,469 Série 31/36 ensemble_parcial iguais | 2900/5029 pregões
+2026-12-09 00:32:30,470 Série 31/36 ensemble_parcial iguais | 3000/5029 pregões
+2026-12-09 00:32:30,472 Série 31/36 ensemble_parcial iguais | 3100/5029 pregões
+2026-12-09 00:32:30,473 Série 31/36 ensemble_parcial iguais | 3200/5029 pregões
+2026-12-09 00:32:30,474 Série 31/36 ensemble_parcial iguais | 3300/5029 pregões
+2026-12-09 00:32:30,475 Série 31/36 ensemble_parcial iguais | 3400/5029 pregões
+2026-12-09 00:32:30,477 Série 31/36 ensemble_parcial iguais | 3500/5029 pregões
+2026-12-09 00:32:30,478 Série 31/36 ensemble_parcial iguais | 3600/5029 pregões
+2026-12-09 00:32:30,479 Série 31/36 ensemble_parcial iguais | 3700/5029 pregões
+2026-12-09 00:32:30,482 Série 31/36 ensemble_parcial iguais | 3800/5029 pregões
+2026-12-09 00:32:30,486 Série 31/36 ensemble_parcial iguais | 3900/5029 pregões
+2026-12-09 00:32:30,489 Série 31/36 ensemble_parcial iguais | 4000/5029 pregões
+2026-12-09 00:32:30,490 Série 31/36 ensemble_parcial iguais | 4100/5029 pregões
+2026-12-09 00:32:30,492 Série 31/36 ensemble_parcial iguais | 4200/5029 pregões
+2026-12-09 00:32:30,495 Série 31/36 ensemble_parcial iguais | 4300/5029 pregões
+2026-12-09 00:32:30,497 Série 31/36 ensemble_parcial iguais | 4400/5029 pregões
+2026-12-09 00:32:30,501 Série 31/36 ensemble_parcial iguais | 4500/5029 pregões
+2026-12-09 00:32:30,506 Série 31/36 ensemble_parcial iguais | 4600/5029 pregões
+2026-12-09 00:32:30,511 Série 31/36 ensemble_parcial iguais | 4700/5029 pregões
+2026-12-09 00:32:30,514 Série 31/36 ensemble_parcial iguais | 4800/5029 pregões
+2026-12-09 00:32:30,516 Série 31/36 ensemble_parcial iguais | 4900/5029 pregões
+2026-12-09 00:32:30,520 Série 31/36 ensemble_parcial iguais | 5000/5029 pregões
+2026-12-09 00:32:30,521 Série 31/36 ensemble_parcial iguais | 5029/5029 pregões
+2026-12-09 00:32:30,535 Concluída 31/36 | ensemble_parcial iguais | capital 98.50 | caixa 74.85
+2026-12-09 00:32:30,786 Série 32/36 ensemble_parcial minima_variancia | 100/5029 pregões
+2026-12-09 00:32:31,083 Série 32/36 ensemble_parcial minima_variancia | 200/5029 pregões
+2026-12-09 00:32:31,341 Série 32/36 ensemble_parcial minima_variancia | 300/5029 pregões
+2026-12-09 00:32:31,573 Série 32/36 ensemble_parcial minima_variancia | 400/5029 pregões
+2026-12-09 00:32:31,750 Série 32/36 ensemble_parcial minima_variancia | 500/5029 pregões
+2026-12-09 00:32:31,920 Série 32/36 ensemble_parcial minima_variancia | 600/5029 pregões
+2026-12-09 00:32:32,124 Série 32/36 ensemble_parcial minima_variancia | 700/5029 pregões
+2026-12-09 00:32:32,510 Série 32/36 ensemble_parcial minima_variancia | 800/5029 pregões
+2026-12-09 00:32:32,850 Série 32/36 ensemble_parcial minima_variancia | 900/5029 pregões
+2026-12-09 00:32:33,763 Série 32/36 ensemble_parcial minima_variancia | 1000/5029 pregões
+2026-12-09 00:32:34,448 Série 32/36 ensemble_parcial minima_variancia | 1100/5029 pregões
+2026-12-09 00:32:34,704 Série 32/36 ensemble_parcial minima_variancia | 1200/5029 pregões
+2026-12-09 00:32:34,872 Série 32/36 ensemble_parcial minima_variancia | 1300/5029 pregões
+2026-12-09 00:32:35,010 Série 32/36 ensemble_parcial minima_variancia | 1400/5029 pregões
+2026-12-09 00:32:35,067 Série 32/36 ensemble_parcial minima_variancia | 1500/5029 pregões
+2026-12-09 00:32:35,128 Série 32/36 ensemble_parcial minima_variancia | 1600/5029 pregões
+2026-12-09 00:32:35,374 Série 32/36 ensemble_parcial minima_variancia | 1700/5029 pregões
+2026-12-09 00:32:35,617 Série 32/36 ensemble_parcial minima_variancia | 1800/5029 pregões
+2026-12-09 00:32:35,957 Série 32/36 ensemble_parcial minima_variancia | 1900/5029 pregões
+2026-12-09 00:32:36,282 Série 32/36 ensemble_parcial minima_variancia | 2000/5029 pregões
+2026-12-09 00:32:36,522 Série 32/36 ensemble_parcial minima_variancia | 2100/5029 pregões
+2026-12-09 00:32:36,805 Série 32/36 ensemble_parcial minima_variancia | 2200/5029 pregões
+2026-12-09 00:32:36,952 Série 32/36 ensemble_parcial minima_variancia | 2300/5029 pregões
+2026-12-09 00:32:37,061 Série 32/36 ensemble_parcial minima_variancia | 2400/5029 pregões
+2026-12-09 00:32:37,406 Série 32/36 ensemble_parcial minima_variancia | 2500/5029 pregões
+2026-12-09 00:32:37,948 Série 32/36 ensemble_parcial minima_variancia | 2600/5029 pregões
+2026-12-09 00:32:38,375 Série 32/36 ensemble_parcial minima_variancia | 2700/5029 pregões
+2026-12-09 00:32:39,015 Série 32/36 ensemble_parcial minima_variancia | 2800/5029 pregões
+2026-12-09 00:32:39,374 Série 32/36 ensemble_parcial minima_variancia | 2900/5029 pregões
+2026-12-09 00:32:39,551 Série 32/36 ensemble_parcial minima_variancia | 3000/5029 pregões
+2026-12-09 00:32:39,678 Série 32/36 ensemble_parcial minima_variancia | 3100/5029 pregões
+2026-12-09 00:32:39,728 Série 32/36 ensemble_parcial minima_variancia | 3200/5029 pregões
+2026-12-09 00:32:39,805 Série 32/36 ensemble_parcial minima_variancia | 3300/5029 pregões
+2026-12-09 00:32:39,973 Série 32/36 ensemble_parcial minima_variancia | 3400/5029 pregões
+2026-12-09 00:32:40,200 Série 32/36 ensemble_parcial minima_variancia | 3500/5029 pregões
+2026-12-09 00:32:40,351 Série 32/36 ensemble_parcial minima_variancia | 3600/5029 pregões
+2026-12-09 00:32:40,440 Série 32/36 ensemble_parcial minima_variancia | 3700/5029 pregões
+2026-12-09 00:32:40,849 Série 32/36 ensemble_parcial minima_variancia | 3800/5029 pregões
+2026-12-09 00:32:41,422 Série 32/36 ensemble_parcial minima_variancia | 3900/5029 pregões
+2026-12-09 00:32:41,758 Série 32/36 ensemble_parcial minima_variancia | 4000/5029 pregões
+2026-12-09 00:32:41,996 Série 32/36 ensemble_parcial minima_variancia | 4100/5029 pregões
+2026-12-09 00:32:42,191 Série 32/36 ensemble_parcial minima_variancia | 4200/5029 pregões
+2026-12-09 00:32:42,573 Série 32/36 ensemble_parcial minima_variancia | 4300/5029 pregões
+2026-12-09 00:32:42,914 Série 32/36 ensemble_parcial minima_variancia | 4400/5029 pregões
+2026-12-09 00:32:43,296 Série 32/36 ensemble_parcial minima_variancia | 4500/5029 pregões
+2026-12-09 00:32:43,666 Série 32/36 ensemble_parcial minima_variancia | 4600/5029 pregões
+2026-12-09 00:32:43,925 Série 32/36 ensemble_parcial minima_variancia | 4700/5029 pregões
+2026-12-09 00:32:44,197 Série 32/36 ensemble_parcial minima_variancia | 4800/5029 pregões
+2026-12-09 00:32:44,408 Série 32/36 ensemble_parcial minima_variancia | 4900/5029 pregões
+2026-12-09 00:32:44,603 Série 32/36 ensemble_parcial minima_variancia | 5000/5029 pregões
+2026-12-09 00:32:44,677 Série 32/36 ensemble_parcial minima_variancia | 5029/5029 pregões
+2026-12-09 00:32:44,688 Concluída 32/36 | ensemble_parcial minima_variancia | capital 1594.89 | caixa 1587.86
+2026-12-09 00:32:44,851 Série 33/36 ensemble_parcial max_sharpe | 100/5029 pregões
+2026-12-09 00:32:45,018 Série 33/36 ensemble_parcial max_sharpe | 200/5029 pregões
+2026-12-09 00:32:45,260 Série 33/36 ensemble_parcial max_sharpe | 300/5029 pregões
+2026-12-09 00:32:45,434 Série 33/36 ensemble_parcial max_sharpe | 400/5029 pregões
+2026-12-09 00:32:45,592 Série 33/36 ensemble_parcial max_sharpe | 500/5029 pregões
+2026-12-09 00:32:45,789 Série 33/36 ensemble_parcial max_sharpe | 600/5029 pregões
+2026-12-09 00:32:45,953 Série 33/36 ensemble_parcial max_sharpe | 700/5029 pregões
+2026-12-09 00:32:46,138 Série 33/36 ensemble_parcial max_sharpe | 800/5029 pregões
+2026-12-09 00:32:46,341 Série 33/36 ensemble_parcial max_sharpe | 900/5029 pregões
+2026-12-09 00:32:46,819 Série 33/36 ensemble_parcial max_sharpe | 1000/5029 pregões
+2026-12-09 00:32:47,296 Série 33/36 ensemble_parcial max_sharpe | 1100/5029 pregões
+2026-12-09 00:32:47,456 Série 33/36 ensemble_parcial max_sharpe | 1200/5029 pregões
+2026-12-09 00:32:47,621 Série 33/36 ensemble_parcial max_sharpe | 1300/5029 pregões
+2026-12-09 00:32:47,704 Série 33/36 ensemble_parcial max_sharpe | 1400/5029 pregões
+2026-12-09 00:32:47,758 Série 33/36 ensemble_parcial max_sharpe | 1500/5029 pregões
+2026-12-09 00:32:47,803 Série 33/36 ensemble_parcial max_sharpe | 1600/5029 pregões
+2026-12-09 00:32:47,900 Série 33/36 ensemble_parcial max_sharpe | 1700/5029 pregões
+2026-12-09 00:32:48,085 Série 33/36 ensemble_parcial max_sharpe | 1800/5029 pregões
+2026-12-09 00:32:48,253 Série 33/36 ensemble_parcial max_sharpe | 1900/5029 pregões
+2026-12-09 00:32:48,504 Série 33/36 ensemble_parcial max_sharpe | 2000/5029 pregões
+2026-12-09 00:32:48,659 Série 33/36 ensemble_parcial max_sharpe | 2100/5029 pregões
+2026-12-09 00:32:48,894 Série 33/36 ensemble_parcial max_sharpe | 2200/5029 pregões
+2026-12-09 00:32:49,015 Série 33/36 ensemble_parcial max_sharpe | 2300/5029 pregões
+2026-12-09 00:32:49,125 Série 33/36 ensemble_parcial max_sharpe | 2400/5029 pregões
+2026-12-09 00:32:49,355 Série 33/36 ensemble_parcial max_sharpe | 2500/5029 pregões
+2026-12-09 00:32:49,697 Série 33/36 ensemble_parcial max_sharpe | 2600/5029 pregões
+2026-12-09 00:32:49,864 Série 33/36 ensemble_parcial max_sharpe | 2700/5029 pregões
+2026-12-09 00:32:50,150 Série 33/36 ensemble_parcial max_sharpe | 2800/5029 pregões
+2026-12-09 00:32:50,474 Série 33/36 ensemble_parcial max_sharpe | 2900/5029 pregões
+2026-12-09 00:32:50,637 Série 33/36 ensemble_parcial max_sharpe | 3000/5029 pregões
+2026-12-09 00:32:50,768 Série 33/36 ensemble_parcial max_sharpe | 3100/5029 pregões
+2026-12-09 00:32:50,834 Série 33/36 ensemble_parcial max_sharpe | 3200/5029 pregões
+2026-12-09 00:32:50,968 Série 33/36 ensemble_parcial max_sharpe | 3300/5029 pregões
+2026-12-09 00:32:51,090 Série 33/36 ensemble_parcial max_sharpe | 3400/5029 pregões
+2026-12-09 00:32:51,286 Série 33/36 ensemble_parcial max_sharpe | 3500/5029 pregões
+2026-12-09 00:32:51,427 Série 33/36 ensemble_parcial max_sharpe | 3600/5029 pregões
+2026-12-09 00:32:51,530 Série 33/36 ensemble_parcial max_sharpe | 3700/5029 pregões
+2026-12-09 00:32:51,729 Série 33/36 ensemble_parcial max_sharpe | 3800/5029 pregões
+2026-12-09 00:32:52,040 Série 33/36 ensemble_parcial max_sharpe | 3900/5029 pregões
+2026-12-09 00:32:52,282 Série 33/36 ensemble_parcial max_sharpe | 4000/5029 pregões
+2026-12-09 00:32:52,461 Série 33/36 ensemble_parcial max_sharpe | 4100/5029 pregões
+2026-12-09 00:32:52,547 Série 33/36 ensemble_parcial max_sharpe | 4200/5029 pregões
+2026-12-09 00:32:52,725 Série 33/36 ensemble_parcial max_sharpe | 4300/5029 pregões
+2026-12-09 00:32:52,877 Série 33/36 ensemble_parcial max_sharpe | 4400/5029 pregões
+2026-12-09 00:32:53,019 Série 33/36 ensemble_parcial max_sharpe | 4500/5029 pregões
+2026-12-09 00:32:53,227 Série 33/36 ensemble_parcial max_sharpe | 4600/5029 pregões
+2026-12-09 00:32:53,368 Série 33/36 ensemble_parcial max_sharpe | 4700/5029 pregões
+2026-12-09 00:32:53,547 Série 33/36 ensemble_parcial max_sharpe | 4800/5029 pregões
+2026-12-09 00:32:53,686 Série 33/36 ensemble_parcial max_sharpe | 4900/5029 pregões
+2026-12-09 00:32:53,811 Série 33/36 ensemble_parcial max_sharpe | 5000/5029 pregões
+2026-12-09 00:32:53,860 Série 33/36 ensemble_parcial max_sharpe | 5029/5029 pregões
+2026-12-09 00:32:53,872 Concluída 33/36 | ensemble_parcial max_sharpe | capital 138.73 | caixa 138.73
+2026-12-09 00:32:53,875 Série 34/36 ensemble_precisao iguais | 100/5029 pregões
+2026-12-09 00:32:53,876 Série 34/36 ensemble_precisao iguais | 200/5029 pregões
+2026-12-09 00:32:53,877 Série 34/36 ensemble_precisao iguais | 300/5029 pregões
+2026-12-09 00:32:53,878 Série 34/36 ensemble_precisao iguais | 400/5029 pregões
+2026-12-09 00:32:53,879 Série 34/36 ensemble_precisao iguais | 500/5029 pregões
+2026-12-09 00:32:53,880 Série 34/36 ensemble_precisao iguais | 600/5029 pregões
+2026-12-09 00:32:53,882 Série 34/36 ensemble_precisao iguais | 700/5029 pregões
+2026-12-09 00:32:53,884 Série 34/36 ensemble_precisao iguais | 800/5029 pregões
+2026-12-09 00:32:53,885 Série 34/36 ensemble_precisao iguais | 900/5029 pregões
+2026-12-09 00:32:53,890 Série 34/36 ensemble_precisao iguais | 1000/5029 pregões
+2026-12-09 00:32:53,894 Série 34/36 ensemble_precisao iguais | 1100/5029 pregões
+2026-12-09 00:32:53,896 Série 34/36 ensemble_precisao iguais | 1200/5029 pregões
+2026-12-09 00:32:53,897 Série 34/36 ensemble_precisao iguais | 1300/5029 pregões
+2026-12-09 00:32:53,898 Série 34/36 ensemble_precisao iguais | 1400/5029 pregões
+2026-12-09 00:32:53,899 Série 34/36 ensemble_precisao iguais | 1500/5029 pregões
+2026-12-09 00:32:53,900 Série 34/36 ensemble_precisao iguais | 1600/5029 pregões
+2026-12-09 00:32:53,901 Série 34/36 ensemble_precisao iguais | 1700/5029 pregões
+2026-12-09 00:32:53,902 Série 34/36 ensemble_precisao iguais | 1800/5029 pregões
+2026-12-09 00:32:53,904 Série 34/36 ensemble_precisao iguais | 1900/5029 pregões
+2026-12-09 00:32:53,906 Série 34/36 ensemble_precisao iguais | 2000/5029 pregões
+2026-12-09 00:32:53,907 Série 34/36 ensemble_precisao iguais | 2100/5029 pregões
+2026-12-09 00:32:53,909 Série 34/36 ensemble_precisao iguais | 2200/5029 pregões
+2026-12-09 00:32:53,910 Série 34/36 ensemble_precisao iguais | 2300/5029 pregões
+2026-12-09 00:32:53,912 Série 34/36 ensemble_precisao iguais | 2400/5029 pregões
+2026-12-09 00:32:53,913 Série 34/36 ensemble_precisao iguais | 2500/5029 pregões
+2026-12-09 00:32:53,915 Série 34/36 ensemble_precisao iguais | 2600/5029 pregões
+2026-12-09 00:32:53,917 Série 34/36 ensemble_precisao iguais | 2700/5029 pregões
+2026-12-09 00:32:53,920 Série 34/36 ensemble_precisao iguais | 2800/5029 pregões
+2026-12-09 00:32:53,923 Série 34/36 ensemble_precisao iguais | 2900/5029 pregões
+2026-12-09 00:32:53,924 Série 34/36 ensemble_precisao iguais | 3000/5029 pregões
+2026-12-09 00:32:53,925 Série 34/36 ensemble_precisao iguais | 3100/5029 pregões
+2026-12-09 00:32:53,926 Série 34/36 ensemble_precisao iguais | 3200/5029 pregões
+2026-12-09 00:32:53,927 Série 34/36 ensemble_precisao iguais | 3300/5029 pregões
+2026-12-09 00:32:53,928 Série 34/36 ensemble_precisao iguais | 3400/5029 pregões
+2026-12-09 00:32:53,930 Série 34/36 ensemble_precisao iguais | 3500/5029 pregões
+2026-12-09 00:32:53,931 Série 34/36 ensemble_precisao iguais | 3600/5029 pregões
+2026-12-09 00:32:53,931 Série 34/36 ensemble_precisao iguais | 3700/5029 pregões
+2026-12-09 00:32:53,934 Série 34/36 ensemble_precisao iguais | 3800/5029 pregões
+2026-12-09 00:32:53,937 Série 34/36 ensemble_precisao iguais | 3900/5029 pregões
+2026-12-09 00:32:53,938 Série 34/36 ensemble_precisao iguais | 4000/5029 pregões
+2026-12-09 00:32:53,940 Série 34/36 ensemble_precisao iguais | 4100/5029 pregões
+2026-12-09 00:32:53,941 Série 34/36 ensemble_precisao iguais | 4200/5029 pregões
+2026-12-09 00:32:53,943 Série 34/36 ensemble_precisao iguais | 4300/5029 pregões
+2026-12-09 00:32:53,945 Série 34/36 ensemble_precisao iguais | 4400/5029 pregões
+2026-12-09 00:32:53,947 Série 34/36 ensemble_precisao iguais | 4500/5029 pregões
+2026-12-09 00:32:53,949 Série 34/36 ensemble_precisao iguais | 4600/5029 pregões
+2026-12-09 00:32:53,950 Série 34/36 ensemble_precisao iguais | 4700/5029 pregões
+2026-12-09 00:32:53,951 Série 34/36 ensemble_precisao iguais | 4800/5029 pregões
+2026-12-09 00:32:53,953 Série 34/36 ensemble_precisao iguais | 4900/5029 pregões
+2026-12-09 00:32:53,954 Série 34/36 ensemble_precisao iguais | 5000/5029 pregões
+2026-12-09 00:32:53,955 Série 34/36 ensemble_precisao iguais | 5029/5029 pregões
+2026-12-09 00:32:53,967 Concluída 34/36 | ensemble_precisao iguais | capital 99.99 | caixa 18.73
+2026-12-09 00:32:54,081 Série 35/36 ensemble_precisao minima_variancia | 100/5029 pregões
+2026-12-09 00:32:54,291 Série 35/36 ensemble_precisao minima_variancia | 200/5029 pregões
+2026-12-09 00:32:54,477 Série 35/36 ensemble_precisao minima_variancia | 300/5029 pregões
+2026-12-09 00:32:54,634 Série 35/36 ensemble_precisao minima_variancia | 400/5029 pregões
+2026-12-09 00:32:54,707 Série 35/36 ensemble_precisao minima_variancia | 500/5029 pregões
+2026-12-09 00:32:54,778 Série 35/36 ensemble_precisao minima_variancia | 600/5029 pregões
+2026-12-09 00:32:54,877 Série 35/36 ensemble_precisao minima_variancia | 700/5029 pregões
+2026-12-09 00:32:55,084 Série 35/36 ensemble_precisao minima_variancia | 800/5029 pregões
+2026-12-09 00:32:55,251 Série 35/36 ensemble_precisao minima_variancia | 900/5029 pregões
+2026-12-09 00:32:55,854 Série 35/36 ensemble_precisao minima_variancia | 1000/5029 pregões
+2026-12-09 00:32:56,410 Série 35/36 ensemble_precisao minima_variancia | 1100/5029 pregões
+2026-12-09 00:32:56,559 Série 35/36 ensemble_precisao minima_variancia | 1200/5029 pregões
+2026-12-09 00:32:56,624 Série 35/36 ensemble_precisao minima_variancia | 1300/5029 pregões
+2026-12-09 00:32:56,666 Série 35/36 ensemble_precisao minima_variancia | 1400/5029 pregões
+2026-12-09 00:32:56,685 Série 35/36 ensemble_precisao minima_variancia | 1500/5029 pregões
+2026-12-09 00:32:56,703 Série 35/36 ensemble_precisao minima_variancia | 1600/5029 pregões
+2026-12-09 00:32:56,847 Série 35/36 ensemble_precisao minima_variancia | 1700/5029 pregões
+2026-12-09 00:32:56,975 Série 35/36 ensemble_precisao minima_variancia | 1800/5029 pregões
+2026-12-09 00:32:57,175 Série 35/36 ensemble_precisao minima_variancia | 1900/5029 pregões
+2026-12-09 00:32:57,404 Série 35/36 ensemble_precisao minima_variancia | 2000/5029 pregões
+2026-12-09 00:32:57,606 Série 35/36 ensemble_precisao minima_variancia | 2100/5029 pregões
+2026-12-09 00:32:57,817 Série 35/36 ensemble_precisao minima_variancia | 2200/5029 pregões
+2026-12-09 00:32:57,893 Série 35/36 ensemble_precisao minima_variancia | 2300/5029 pregões
+2026-12-09 00:32:57,939 Série 35/36 ensemble_precisao minima_variancia | 2400/5029 pregões
+2026-12-09 00:32:58,120 Série 35/36 ensemble_precisao minima_variancia | 2500/5029 pregões
+2026-12-09 00:32:58,439 Série 35/36 ensemble_precisao minima_variancia | 2600/5029 pregões
+2026-12-09 00:32:58,701 Série 35/36 ensemble_precisao minima_variancia | 2700/5029 pregões
+2026-12-09 00:32:59,120 Série 35/36 ensemble_precisao minima_variancia | 2800/5029 pregões
+2026-12-09 00:32:59,419 Série 35/36 ensemble_precisao minima_variancia | 2900/5029 pregões
+2026-12-09 00:32:59,541 Série 35/36 ensemble_precisao minima_variancia | 3000/5029 pregões
+2026-12-09 00:32:59,597 Série 35/36 ensemble_precisao minima_variancia | 3100/5029 pregões
+2026-12-09 00:32:59,616 Série 35/36 ensemble_precisao minima_variancia | 3200/5029 pregões
+2026-12-09 00:32:59,648 Série 35/36 ensemble_precisao minima_variancia | 3300/5029 pregões
+2026-12-09 00:32:59,739 Série 35/36 ensemble_precisao minima_variancia | 3400/5029 pregões
+2026-12-09 00:32:59,865 Série 35/36 ensemble_precisao minima_variancia | 3500/5029 pregões
+2026-12-09 00:32:59,927 Série 35/36 ensemble_precisao minima_variancia | 3600/5029 pregões
+2026-12-09 00:32:59,954 Série 35/36 ensemble_precisao minima_variancia | 3700/5029 pregões
+2026-12-09 00:33:00,263 Série 35/36 ensemble_precisao minima_variancia | 3800/5029 pregões
+2026-12-09 00:33:00,588 Série 35/36 ensemble_precisao minima_variancia | 3900/5029 pregões
+2026-12-09 00:33:00,757 Série 35/36 ensemble_precisao minima_variancia | 4000/5029 pregões
+2026-12-09 00:33:00,889 Série 35/36 ensemble_precisao minima_variancia | 4100/5029 pregões
+2026-12-09 00:33:01,018 Série 35/36 ensemble_precisao minima_variancia | 4200/5029 pregões
+2026-12-09 00:33:01,261 Série 35/36 ensemble_precisao minima_variancia | 4300/5029 pregões
+2026-12-09 00:33:01,512 Série 35/36 ensemble_precisao minima_variancia | 4400/5029 pregões
+2026-12-09 00:33:01,786 Série 35/36 ensemble_precisao minima_variancia | 4500/5029 pregões
+2026-12-09 00:33:02,051 Série 35/36 ensemble_precisao minima_variancia | 4600/5029 pregões
+2026-12-09 00:33:02,209 Série 35/36 ensemble_precisao minima_variancia | 4700/5029 pregões
+2026-12-09 00:33:02,389 Série 35/36 ensemble_precisao minima_variancia | 4800/5029 pregões
+2026-12-09 00:33:02,526 Série 35/36 ensemble_precisao minima_variancia | 4900/5029 pregões
+2026-12-09 00:33:02,673 Série 35/36 ensemble_precisao minima_variancia | 5000/5029 pregões
+2026-12-09 00:33:02,728 Série 35/36 ensemble_precisao minima_variancia | 5029/5029 pregões
+2026-12-09 00:33:02,740 Concluída 35/36 | ensemble_precisao minima_variancia | capital 373.52 | caixa 275.84
+2026-12-09 00:33:02,872 Série 36/36 ensemble_precisao max_sharpe | 100/5029 pregões
+2026-12-09 00:33:02,992 Série 36/36 ensemble_precisao max_sharpe | 200/5029 pregões
+2026-12-09 00:33:03,155 Série 36/36 ensemble_precisao max_sharpe | 300/5029 pregões
+2026-12-09 00:33:03,264 Série 36/36 ensemble_precisao max_sharpe | 400/5029 pregões
+2026-12-09 00:33:03,375 Série 36/36 ensemble_precisao max_sharpe | 500/5029 pregões
+2026-12-09 00:33:03,550 Série 36/36 ensemble_precisao max_sharpe | 600/5029 pregões
+2026-12-09 00:33:03,638 Série 36/36 ensemble_precisao max_sharpe | 700/5029 pregões
+2026-12-09 00:33:03,787 Série 36/36 ensemble_precisao max_sharpe | 800/5029 pregões
+2026-12-09 00:33:03,921 Série 36/36 ensemble_precisao max_sharpe | 900/5029 pregões
+2026-12-09 00:33:04,258 Série 36/36 ensemble_precisao max_sharpe | 1000/5029 pregões
+2026-12-09 00:33:04,611 Série 36/36 ensemble_precisao max_sharpe | 1100/5029 pregões
+2026-12-09 00:33:04,738 Série 36/36 ensemble_precisao max_sharpe | 1200/5029 pregões
+2026-12-09 00:33:04,862 Série 36/36 ensemble_precisao max_sharpe | 1300/5029 pregões
+2026-12-09 00:33:04,901 Série 36/36 ensemble_precisao max_sharpe | 1400/5029 pregões
+2026-12-09 00:33:04,950 Série 36/36 ensemble_precisao max_sharpe | 1500/5029 pregões
+2026-12-09 00:33:04,967 Série 36/36 ensemble_precisao max_sharpe | 1600/5029 pregões
+2026-12-09 00:33:05,045 Série 36/36 ensemble_precisao max_sharpe | 1700/5029 pregões
+2026-12-09 00:33:05,172 Série 36/36 ensemble_precisao max_sharpe | 1800/5029 pregões
+2026-12-09 00:33:05,288 Série 36/36 ensemble_precisao max_sharpe | 1900/5029 pregões
+2026-12-09 00:33:05,435 Série 36/36 ensemble_precisao max_sharpe | 2000/5029 pregões
+2026-12-09 00:33:05,531 Série 36/36 ensemble_precisao max_sharpe | 2100/5029 pregões
+2026-12-09 00:33:05,677 Série 36/36 ensemble_precisao max_sharpe | 2200/5029 pregões
+2026-12-09 00:33:05,733 Série 36/36 ensemble_precisao max_sharpe | 2300/5029 pregões
+2026-12-09 00:33:05,773 Série 36/36 ensemble_precisao max_sharpe | 2400/5029 pregões
+2026-12-09 00:33:05,867 Série 36/36 ensemble_precisao max_sharpe | 2500/5029 pregões
+2026-12-09 00:33:06,081 Série 36/36 ensemble_precisao max_sharpe | 2600/5029 pregões
+2026-12-09 00:33:06,205 Série 36/36 ensemble_precisao max_sharpe | 2700/5029 pregões
+2026-12-09 00:33:06,455 Série 36/36 ensemble_precisao max_sharpe | 2800/5029 pregões
+2026-12-09 00:33:06,710 Série 36/36 ensemble_precisao max_sharpe | 2900/5029 pregões
+2026-12-09 00:33:06,821 Série 36/36 ensemble_precisao max_sharpe | 3000/5029 pregões
+2026-12-09 00:33:06,873 Série 36/36 ensemble_precisao max_sharpe | 3100/5029 pregões
+2026-12-09 00:33:06,894 Série 36/36 ensemble_precisao max_sharpe | 3200/5029 pregões
+2026-12-09 00:33:06,929 Série 36/36 ensemble_precisao max_sharpe | 3300/5029 pregões
+2026-12-09 00:33:07,000 Série 36/36 ensemble_precisao max_sharpe | 3400/5029 pregões
+2026-12-09 00:33:07,127 Série 36/36 ensemble_precisao max_sharpe | 3500/5029 pregões
+2026-12-09 00:33:07,199 Série 36/36 ensemble_precisao max_sharpe | 3600/5029 pregões
+2026-12-09 00:33:07,249 Série 36/36 ensemble_precisao max_sharpe | 3700/5029 pregões
+2026-12-09 00:33:07,362 Série 36/36 ensemble_precisao max_sharpe | 3800/5029 pregões
+2026-12-09 00:33:07,558 Série 36/36 ensemble_precisao max_sharpe | 3900/5029 pregões
+2026-12-09 00:33:07,695 Série 36/36 ensemble_precisao max_sharpe | 4000/5029 pregões
+2026-12-09 00:33:07,802 Série 36/36 ensemble_precisao max_sharpe | 4100/5029 pregões
+2026-12-09 00:33:07,863 Série 36/36 ensemble_precisao max_sharpe | 4200/5029 pregões
+2026-12-09 00:33:07,988 Série 36/36 ensemble_precisao max_sharpe | 4300/5029 pregões
+2026-12-09 00:33:08,107 Série 36/36 ensemble_precisao max_sharpe | 4400/5029 pregões
+2026-12-09 00:33:08,215 Série 36/36 ensemble_precisao max_sharpe | 4500/5029 pregões
+2026-12-09 00:33:08,407 Série 36/36 ensemble_precisao max_sharpe | 4600/5029 pregões
+2026-12-09 00:33:08,533 Série 36/36 ensemble_precisao max_sharpe | 4700/5029 pregões
+2026-12-09 00:33:08,678 Série 36/36 ensemble_precisao max_sharpe | 4800/5029 pregões
+2026-12-09 00:33:08,772 Série 36/36 ensemble_precisao max_sharpe | 4900/5029 pregões
+2026-12-09 00:33:08,870 Série 36/36 ensemble_precisao max_sharpe | 5000/5029 pregões
+2026-12-09 00:33:08,915 Série 36/36 ensemble_precisao max_sharpe | 5029/5029 pregões
+2026-12-09 00:33:08,929 Concluída 36/36 | ensemble_precisao max_sharpe | capital 107.15 | caixa 61.09
