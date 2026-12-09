@@ -1,11 +1,11 @@
-*.csv
-*.parquet
-*.png
-.DS_Store
-.venv/
-__pycache__/
-*.py[cod]
-.gitkeep
-*.xlsx
-*.json
-*.drawio
+# *.csv
+# *.parquet
+# *.png
+# .DS_Store
+# .venv/
+# __pycache__/
+# *.py[cod]
+# .gitkeep
+# *.xlsx
+# *.json
+# *.drawio
